@@ -49,4 +49,4 @@ Get-Content signing/SHA256SUMS
 
 [证书指纹](signing/certificate.sha256) 取自签名证书的 DER 编码，直接计算 PEM 文本的文件哈希会得到不同的值。两款 APK 的证书都是 `CN=Railway Local Test, O=Anprophet`。仓库只提供[公开证书](signing/railway-0.50-cert.pem)，没有签名私钥或口令。
 
-引擎、字体、音效和美术的许可及署名见 [licenses](game/licenses/) 和[原工程资产记录](game/assets/ATTRIBUTION.md)。仓库仅供内部协作，第三方素材各自适用原许可。
+引擎、字体、音效和美术的许可及署名见 [licenses](game/licenses/) 和[原工程资产记录](game/assets/ATTRIBUTION.md)。自行编译、修改和参与社区创作须遵守[永久非商业使用条款](LICENSE.md)。第三方素材各自适用原许可。
