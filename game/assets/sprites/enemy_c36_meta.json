@@ -1,0 +1,41 @@
+{
+  "id": "enemy_c36",
+  "source_model": "procedural:enemy_c36",
+  "livery": "KR",
+  "directions": 32,
+  "grid": [
+    8,
+    4
+  ],
+  "portrait_rect": [
+    25,
+    38,
+    107,
+    85
+  ],
+  "cell_size": [
+    160,
+    160
+  ],
+  "anchor": [
+    80,
+    80
+  ],
+  "ortho_scale": 9.5808,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "enemy_c36_body.png",
+  "shadow_sheet": "enemy_c36_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset, Phase C).",
+  "animation": {
+    "pivot": [
+      -7.557,
+      0.0
+    ],
+    "muzzle": 55.861,
+    "dual": false,
+    "twin": false,
+    "file": "enemy_c36_parts.png"
+  }
+}

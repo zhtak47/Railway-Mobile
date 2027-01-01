@@ -1,0 +1,34 @@
+{
+  "id": "enemy_jeep",
+  "source_model": "procedural:enemy_jeep",
+  "livery": "US",
+  "directions": 32,
+  "grid": [
+    8,
+    4
+  ],
+  "portrait_rect": [
+    17,
+    23,
+    64,
+    50
+  ],
+  "cell_size": [
+    96,
+    96
+  ],
+  "anchor": [
+    48,
+    48
+  ],
+  "ortho_scale": 5.7485,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "enemy_jeep_body.png",
+  "shadow_sheet": "enemy_jeep_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset, Phase C).",
+  "animation": {
+    "file": "enemy_jeep_parts.png"
+  }
+}

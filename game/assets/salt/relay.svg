@@ -1,0 +1,505 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340">
+  <defs>
+    <linearGradient id="padConc" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#A8A093"/>
+      <stop offset="52%" stop-color="#948C7F"/>
+      <stop offset="100%" stop-color="#7D7568"/>
+    </linearGradient>
+    <linearGradient id="roofLeft" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#737D86"/>
+      <stop offset="60%" stop-color="#586169"/>
+      <stop offset="100%" stop-color="#444C53"/>
+    </linearGradient>
+    <linearGradient id="roofRight" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#576068"/>
+      <stop offset="55%" stop-color="#41484F"/>
+      <stop offset="100%" stop-color="#2D3338"/>
+    </linearGradient>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5D6872"/>
+      <stop offset="50%" stop-color="#3B434B"/>
+      <stop offset="100%" stop-color="#22272C"/>
+    </linearGradient>
+    <linearGradient id="steelCyl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7D8892"/>
+      <stop offset="28%" stop-color="#5B656E"/>
+      <stop offset="72%" stop-color="#343C43"/>
+      <stop offset="100%" stop-color="#1E2328"/>
+    </linearGradient>
+    <linearGradient id="cableCyl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8A9299"/>
+      <stop offset="30%" stop-color="#626B73"/>
+      <stop offset="75%" stop-color="#363D44"/>
+      <stop offset="100%" stop-color="#1D2226"/>
+    </linearGradient>
+    <linearGradient id="hazYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2C85B"/>
+      <stop offset="55%" stop-color="#D49E32"/>
+      <stop offset="100%" stop-color="#9F721D"/>
+    </linearGradient>
+    <linearGradient id="antRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E55844"/>
+      <stop offset="55%" stop-color="#BE3424"/>
+      <stop offset="100%" stop-color="#841C12"/>
+    </linearGradient>
+    <linearGradient id="antWhite" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF6ED"/>
+      <stop offset="60%" stop-color="#DFD8C8"/>
+      <stop offset="100%" stop-color="#B0A694"/>
+    </linearGradient>
+    <linearGradient id="rustPatch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8A4531"/>
+      <stop offset="100%" stop-color="#5B2C1F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- GROUND CONTACT & CAST SHADOWS (top-left light -> bottom-right shadow) -->
+  <g id="ground-shadows">
+    <polygon points="38,52 396,52 400,58 400,305 344,305 344,324 308,324 308,305 258,305 258,324 222,324 222,305 38,305 34,298" fill="#1D1A15" opacity="0.26"/>
+    <polygon points="35,48 392,48 394,53 394,300 340,300 340,320 306,320 306,300 254,300 254,320 220,320 220,300 35,300" fill="#191612" opacity="0.34"/>
+  </g>
+
+  <!-- CONCRETE APRON FOUNDATION -->
+  <g id="concrete-pad">
+    <!-- Outer beveled curb -->
+    <polygon points="32,46 384,46 390,52 390,292 384,297 32,297 28,292 28,52" fill="#6F685C" stroke="#3E3931" stroke-width="1.4"/>
+    <line x1="32" y1="47.2" x2="384" y2="47.2" stroke="#C5BEB0" stroke-width="1.1" opacity="0.65"/>
+    <line x1="29.2" y1="52" x2="29.2" y2="291" stroke="#B7B0A2" stroke-width="1" opacity="0.55"/>
+
+    <!-- Recessed concrete deck slabs -->
+    <rect x="36" y="52" width="346" height="238" rx="2" fill="url(#padConc)" stroke="#4C463D" stroke-width="1.2"/>
+    <g stroke="#5E574D" stroke-width="1">
+      <line x1="184" y1="52" x2="184" y2="290"/>
+      <line x1="280" y1="52" x2="280" y2="290"/>
+      <line x1="36" y1="168" x2="382" y2="168"/>
+      <line x1="36" y1="264" x2="382" y2="264"/>
+    </g>
+    <!-- Slab upper highlight edges -->
+    <g stroke="#BEB7A8" stroke-width="0.8" opacity="0.55">
+      <line x1="37" y1="53" x2="183" y2="53"/>
+      <line x1="185" y1="53" x2="279" y2="53"/>
+      <line x1="281" y1="53" x2="381" y2="53"/>
+      <line x1="37" y1="169" x2="183" y2="169"/>
+      <line x1="37" y1="265" x2="381" y2="265"/>
+    </g>
+
+    <!-- Concrete cracks, salt-dust drifts & oil stains -->
+    <g id="pad-weathering">
+      <path d="M52,250 L64,258 L60,268 L71,276" fill="none" stroke="#4D463D" stroke-width="1.1" stroke-linecap="round"/>
+      <path d="M52,250 L64,258 L60,268 L71,276" fill="none" stroke="#C5BEB0" stroke-width="0.6" transform="translate(0.8,0.8)" opacity="0.5"/>
+      <path d="M352,64 L344,75 L350,86" fill="none" stroke="#4D463D" stroke-width="1.0" stroke-linecap="round"/>
+      <path d="M196,256 L207,264 L203,273" fill="none" stroke="#4D463D" stroke-width="1.0" stroke-linecap="round"/>
+      <!-- Grey-brown salt dust accumulation -->
+      <polygon points="36,52 96,52 82,66 48,74 36,68" fill="#8C7B63" opacity="0.34"/>
+      <polygon points="338,52 382,52 382,88 364,76 346,62" fill="#8C7B63" opacity="0.30"/>
+      <polygon points="36,244 74,264 62,289 36,289" fill="#88775F" opacity="0.32"/>
+      <polygon points="348,252 382,240 382,289 354,289" fill="#88775F" opacity="0.30"/>
+      <!-- Grease / oil patches near fairleads -->
+      <ellipse cx="236" cy="248" rx="18" ry="11" fill="#2A2621" opacity="0.22"/>
+      <ellipse cx="322" cy="246" rx="17" ry="10" fill="#2A2621" opacity="0.20"/>
+    </g>
+
+    <!-- Corner anchor bolt plates -->
+    <g fill="#464E55" stroke="#22262A" stroke-width="0.9">
+      <rect x="38" y="54" width="10" height="10" rx="1"/>
+      <rect x="370" y="54" width="10" height="10" rx="1"/>
+      <rect x="38" y="278" width="10" height="10" rx="1"/>
+      <rect x="370" y="278" width="10" height="10" rx="1"/>
+    </g>
+    <g fill="#D7D0C2">
+      <circle cx="43" cy="59" r="1.4"/>
+      <circle cx="375" cy="59" r="1.4"/>
+      <circle cx="43" cy="283" r="1.4"/>
+      <circle cx="375" cy="283" r="1.4"/>
+    </g>
+  </g>
+
+  <!-- TRACKSIDE YELLOW-BLACK HAZARD CURB & FAIRLEAD CHUTES -->
+  <g id="trackside-hazard-and-fairleads">
+    <!-- Front safety curb (y = 276..289) -->
+    <rect x="52" y="276" width="314" height="13" fill="#23272B" stroke="#16191C" stroke-width="1.2"/>
+    <g fill="url(#hazYellow)">
+      <polygon points="54,277 70,277 62,288 54,288"/>
+      <polygon points="84,277 100,277 92,288 76,288"/>
+      <polygon points="114,277 130,277 122,288 106,288"/>
+      <polygon points="144,277 160,277 152,288 136,288"/>
+      <polygon points="174,277 190,277 182,288 166,288"/>
+      <polygon points="204,277 214,277 214,288 196,288"/>
+      <polygon points="258,277 274,277 266,288 254,288"/>
+      <polygon points="288,277 302,277 294,288 280,288"/>
+      <polygon points="342,277 358,277 350,288 338,288"/>
+    </g>
+    <!-- Scuff wear over front hazard curb -->
+    <polygon points="116,277 134,277 128,288 112,288" fill="#7D7262" opacity="0.28"/>
+    <polygon points="262,277 276,277 270,288 258,288" fill="#7D7262" opacity="0.32"/>
+
+    <!-- Left & Right Fairlead Roller Housings (extending toward track at bottom) -->
+    <g id="fairlead-left">
+      <rect x="216" y="274" width="36" height="42" rx="2" fill="url(#steelDark)" stroke="#181C20" stroke-width="1.4"/>
+      <rect x="222" y="280" width="24" height="28" fill="#1C2024" stroke="#4D5760" stroke-width="1"/>
+      <!-- Twin horizontal guide rollers -->
+      <rect x="224" y="284" width="20" height="7" rx="2" fill="url(#steelCyl)" stroke="#191D21" stroke-width="0.9"/>
+      <rect x="224" y="299" width="20" height="7" rx="2" fill="url(#steelCyl)" stroke="#191D21" stroke-width="0.9"/>
+      <!-- Rust & rivets -->
+      <circle cx="219" cy="278" r="1.3" fill="#D5CEC0"/>
+      <circle cx="249" cy="278" r="1.3" fill="#D5CEC0"/>
+      <circle cx="219" cy="312" r="1.3" fill="#D5CEC0"/>
+      <circle cx="249" cy="312" r="1.3" fill="#D5CEC0"/>
+      <rect x="217" y="294" width="4" height="10" fill="url(#rustPatch)" opacity="0.65"/>
+    </g>
+    <g id="fairlead-right">
+      <rect x="302" y="274" width="36" height="42" rx="2" fill="url(#steelDark)" stroke="#181C20" stroke-width="1.4"/>
+      <rect x="308" y="280" width="24" height="28" fill="#1C2024" stroke="#4D5760" stroke-width="1"/>
+      <rect x="310" y="284" width="20" height="7" rx="2" fill="url(#steelCyl)" stroke="#191D21" stroke-width="0.9"/>
+      <rect x="310" y="299" width="20" height="7" rx="2" fill="url(#steelCyl)" stroke="#191D21" stroke-width="0.9"/>
+      <circle cx="305" cy="278" r="1.3" fill="#D5CEC0"/>
+      <circle cx="335" cy="278" r="1.3" fill="#D5CEC0"/>
+      <circle cx="305" cy="312" r="1.3" fill="#D5CEC0"/>
+      <circle cx="335" cy="312" r="1.3" fill="#D5CEC0"/>
+      <rect x="333" y="290" width="4" height="11" fill="url(#rustPatch)" opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- WINCH BAY PIT, HAZARD BORDER & TWIN CABLE DRUMS -->
+  <g id="winch-bay">
+    <!-- Cast shadow of bay frame -->
+    <rect x="193" y="72" width="180" height="186" rx="3" fill="#1B1814" opacity="0.30"/>
+
+    <!-- Yellow-black hazard frame surrounding winch pit -->
+    <rect x="188" y="66" width="180" height="186" rx="3" fill="#23272B" stroke="#16191C" stroke-width="1.5"/>
+    <g fill="url(#hazYellow)">
+      <!-- Top edge hazard chevrons -->
+      <polygon points="192,68 206,68 200,76 190,76"/>
+      <polygon points="218,68 232,68 226,76 212,76"/>
+      <polygon points="244,68 258,68 252,76 238,76"/>
+      <polygon points="270,68 284,68 278,76 264,76"/>
+      <polygon points="296,68 310,68 304,76 290,76"/>
+      <polygon points="322,68 336,68 330,76 316,76"/>
+      <polygon points="348,68 362,68 356,76 342,76"/>
+      <!-- Bottom guard-beam hazard chevrons -->
+      <polygon points="192,242 206,242 200,250 190,250"/>
+      <polygon points="218,242 232,242 226,250 212,250"/>
+      <polygon points="244,242 258,242 252,250 238,250"/>
+      <polygon points="270,242 284,242 278,250 264,250"/>
+      <polygon points="296,242 310,242 304,250 290,250"/>
+      <polygon points="322,242 336,242 330,250 316,250"/>
+      <polygon points="348,242 362,242 356,250 342,250"/>
+    </g>
+
+    <!-- Recessed steel winch pit floor -->
+    <rect x="197" y="77" width="162" height="164" fill="#23282D" stroke="#15181B" stroke-width="1.2"/>
+    <!-- Pit steel floor grating lines -->
+    <g stroke="#323940" stroke-width="1.1">
+      <line x1="200" y1="84" x2="356" y2="84"/>
+      <line x1="200" y1="91" x2="356" y2="91"/>
+      <line x1="200" y1="218" x2="356" y2="218"/>
+      <line x1="200" y1="225" x2="356" y2="225"/>
+      <line x1="200" y1="232" x2="356" y2="232"/>
+    </g>
+
+    <!-- Traction steel cables running from drums through guide sheaves to fairleads -->
+    <g id="traction-cables">
+      <!-- Cable shadows -->
+      <line x1="238" y1="186" x2="238" y2="310" stroke="#121417" stroke-width="5" opacity="0.55"/>
+      <line x1="324" y1="186" x2="324" y2="310" stroke="#121417" stroke-width="5" opacity="0.55"/>
+      <!-- Tensioned braided wire ropes -->
+      <line x1="234" y1="184" x2="234" y2="312" stroke="#5F6972" stroke-width="3.4"/>
+      <line x1="233" y1="184" x2="233" y2="312" stroke="#AAB4BC" stroke-width="1.0" opacity="0.75"/>
+      <line x1="320" y1="184" x2="320" y2="312" stroke="#5F6972" stroke-width="3.4"/>
+      <line x1="319" y1="184" x2="319" y2="312" stroke="#AAB4BC" stroke-width="1.0" opacity="0.75"/>
+    </g>
+
+    <!-- Guide sheave pulleys inside lower bay -->
+    <g id="guide-sheaves">
+      <circle cx="236" cy="226" r="9.5" fill="#181C20" opacity="0.5" transform="translate(2,2)"/>
+      <circle cx="234" cy="224" r="9" fill="url(#steelDark)" stroke="#16191D" stroke-width="1.2"/>
+      <circle cx="234" cy="224" r="4.5" fill="#78828B" stroke="#22272B" stroke-width="0.9"/>
+      <circle cx="234" cy="224" r="1.8" fill="#DED7C8"/>
+
+      <circle cx="322" cy="226" r="9.5" fill="#181C20" opacity="0.5" transform="translate(2,2)"/>
+      <circle cx="320" cy="224" r="9" fill="url(#steelDark)" stroke="#16191D" stroke-width="1.2"/>
+      <circle cx="320" cy="224" r="4.5" fill="#78828B" stroke="#22272B" stroke-width="0.9"/>
+      <circle cx="320" cy="224" r="1.8" fill="#DED7C8"/>
+    </g>
+
+    <!-- Rear electric drive motor & cooling housing (north of gearbox) -->
+    <g id="drive-motor">
+      <rect x="256" y="84" width="48" height="32" rx="3" fill="#15181C" opacity="0.48" transform="translate(3,3)"/>
+      <rect x="254" y="82" width="48" height="32" rx="3" fill="url(#steelCyl)" stroke="#181C20" stroke-width="1.3"/>
+      <!-- Cooling fins -->
+      <g stroke="#24292E" stroke-width="1.5">
+        <line x1="260" y1="84" x2="260" y2="112"/>
+        <line x1="265" y1="84" x2="265" y2="112"/>
+        <line x1="270" y1="84" x2="270" y2="112"/>
+        <line x1="275" y1="84" x2="275" y2="112"/>
+        <line x1="280" y1="84" x2="280" y2="112"/>
+        <line x1="285" y1="84" x2="285" y2="112"/>
+        <line x1="290" y1="84" x2="290" y2="112"/>
+        <line x1="295" y1="84" x2="295" y2="112"/>
+      </g>
+      <line x1="256" y1="84" x2="300" y2="84" stroke="#A7B2BC" stroke-width="1" opacity="0.65"/>
+      <!-- Motor terminal box -->
+      <rect x="268" y="89" width="18" height="14" rx="1.5" fill="#465059" stroke="#1E2328" stroke-width="1"/>
+      <circle cx="277" cy="96" r="2.2" fill="#D49E32"/>
+    </g>
+
+    <!-- Twin Winch Drums Shadow -->
+    <rect x="206" y="132" width="150" height="62" rx="3" fill="#131619" opacity="0.52"/>
+
+    <!-- LEFT WINCH DRUM (Cable Drum 1) -->
+    <g id="winch-drum-left">
+      <!-- Outer & inner pillow-block bearing frames -->
+      <rect x="201" y="124" width="9" height="68" rx="1.5" fill="url(#steelDark)" stroke="#161A1E" stroke-width="1.2"/>
+      <rect x="259" y="124" width="9" height="68" rx="1.5" fill="url(#steelDark)" stroke="#161A1E" stroke-width="1.2"/>
+      <!-- Drum flanges (steel end cheeks) -->
+      <rect x="210" y="126" width="5" height="64" rx="1" fill="#636E78" stroke="#1F2429" stroke-width="1"/>
+      <rect x="254" y="126" width="5" height="64" rx="1" fill="#636E78" stroke="#1F2429" stroke-width="1"/>
+      <!-- Spooling barrel with coiled steel cable -->
+      <rect x="215" y="131" width="39" height="54" fill="url(#cableCyl)" stroke="#1C2126" stroke-width="1"/>
+      <!-- Dense coiled cable wraps -->
+      <g stroke="#24292E" stroke-width="1.3">
+        <line x1="218" y1="131" x2="218" y2="185"/>
+        <line x1="221" y1="131" x2="221" y2="185"/>
+        <line x1="224" y1="131" x2="224" y2="185"/>
+        <line x1="227" y1="131" x2="227" y2="185"/>
+        <line x1="230" y1="131" x2="230" y2="185"/>
+        <line x1="233" y1="131" x2="233" y2="185"/>
+        <line x1="236" y1="131" x2="236" y2="185"/>
+        <line x1="239" y1="131" x2="239" y2="185"/>
+        <line x1="242" y1="131" x2="242" y2="185"/>
+        <line x1="245" y1="131" x2="245" y2="185"/>
+        <line x1="248" y1="131" x2="248" y2="185"/>
+        <line x1="251" y1="131" x2="251" y2="185"/>
+      </g>
+      <!-- Top-left metallic highlight on coils -->
+      <line x1="216" y1="137" x2="253" y2="137" stroke="#BAC4CC" stroke-width="2.2" opacity="0.55"/>
+      <!-- Rust/dust wear band on drum -->
+      <rect x="225" y="133" width="18" height="50" fill="url(#rustPatch)" opacity="0.24"/>
+      <!-- Brake band & rivets on bearing blocks -->
+      <rect x="200" y="148" width="11" height="20" rx="1" fill="#8C3D2D" stroke="#231410" stroke-width="0.9"/>
+      <g fill="#DDD6C7">
+        <circle cx="205.5" cy="129" r="1.2"/>
+        <circle cx="205.5" cy="187" r="1.2"/>
+        <circle cx="263.5" cy="129" r="1.2"/>
+        <circle cx="263.5" cy="187" r="1.2"/>
+      </g>
+    </g>
+
+    <!-- CENTRAL REDUCTION GEARBOX -->
+    <g id="center-gearbox">
+      <rect x="268" y="114" width="26" height="84" rx="2" fill="url(#steelDark)" stroke="#15191D" stroke-width="1.3"/>
+      <line x1="270" y1="116" x2="292" y2="116" stroke="#9AA6B0" stroke-width="1" opacity="0.65"/>
+      <!-- Bolted top inspection plate -->
+      <rect x="272" y="132" width="18" height="46" rx="1.5" fill="#4E5861" stroke="#21262B" stroke-width="1"/>
+      <circle cx="281" cy="155" r="5" fill="#323940" stroke="#1B2024" stroke-width="1"/>
+      <circle cx="281" cy="155" r="2.2" fill="#D49E32"/>
+      <!-- Gearbox flange rivets -->
+      <g fill="#D7D0C2">
+        <circle cx="274" cy="135" r="1.1"/>
+        <circle cx="288" cy="135" r="1.1"/>
+        <circle cx="274" cy="175" r="1.1"/>
+        <circle cx="288" cy="175" r="1.1"/>
+      </g>
+      <rect x="270" y="182" width="22" height="10" fill="url(#rustPatch)" opacity="0.40"/>
+    </g>
+
+    <!-- RIGHT WINCH DRUM (Cable Drum 2) -->
+    <g id="winch-drum-right">
+      <rect x="294" y="124" width="9" height="68" rx="1.5" fill="url(#steelDark)" stroke="#161A1E" stroke-width="1.2"/>
+      <rect x="352" y="124" width="9" height="68" rx="1.5" fill="url(#steelDark)" stroke="#161A1E" stroke-width="1.2"/>
+      <rect x="303" y="126" width="5" height="64" rx="1" fill="#636E78" stroke="#1F2429" stroke-width="1"/>
+      <rect x="347" y="126" width="5" height="64" rx="1" fill="#636E78" stroke="#1F2429" stroke-width="1"/>
+      <rect x="308" y="131" width="39" height="54" fill="url(#cableCyl)" stroke="#1C2126" stroke-width="1"/>
+      <g stroke="#24292E" stroke-width="1.3">
+        <line x1="311" y1="131" x2="311" y2="185"/>
+        <line x1="314" y1="131" x2="314" y2="185"/>
+        <line x1="317" y1="131" x2="317" y2="185"/>
+        <line x1="320" y1="131" x2="320" y2="185"/>
+        <line x1="323" y1="131" x2="323" y2="185"/>
+        <line x1="326" y1="131" x2="326" y2="185"/>
+        <line x1="329" y1="131" x2="329" y2="185"/>
+        <line x1="332" y1="131" x2="332" y2="185"/>
+        <line x1="335" y1="131" x2="335" y2="185"/>
+        <line x1="338" y1="131" x2="338" y2="185"/>
+        <line x1="341" y1="131" x2="341" y2="185"/>
+        <line x1="344" y1="131" x2="344" y2="185"/>
+      </g>
+      <line x1="309" y1="137" x2="346" y2="137" stroke="#BAC4CC" stroke-width="2.2" opacity="0.55"/>
+      <rect x="319" y="133" width="16" height="50" fill="url(#rustPatch)" opacity="0.22"/>
+      <rect x="351" y="148" width="11" height="20" rx="1" fill="#8C3D2D" stroke="#231410" stroke-width="0.9"/>
+      <g fill="#DDD6C7">
+        <circle cx="298.5" cy="129" r="1.2"/>
+        <circle cx="298.5" cy="187" r="1.2"/>
+        <circle cx="356.5" cy="129" r="1.2"/>
+        <circle cx="356.5" cy="187" r="1.2"/>
+      </g>
+    </g>
+
+    <!-- Front cross-tie beam & warning plate over pit -->
+    <rect x="195" y="196" width="166" height="10" rx="1" fill="url(#steelDark)" stroke="#171B1F" stroke-width="1"/>
+    <line x1="196" y1="197.2" x2="360" y2="197.2" stroke="#9AA6B0" stroke-width="0.9" opacity="0.6"/>
+  </g>
+
+  <!-- ARMORED POWER CONDUITS & CONTROL CABINET (linking Machine House to Winch Bay) -->
+  <g id="conduits-and-cabinet">
+    <!-- Conduit pipes along concrete floor -->
+    <path d="M168,128 H188" fill="none" stroke="#181C20" stroke-width="6"/>
+    <path d="M168,128 H188" fill="none" stroke="#6E7880" stroke-width="3"/>
+    <path d="M168,140 H188" fill="none" stroke="#181C20" stroke-width="5"/>
+    <path d="M168,140 H188" fill="none" stroke="#5A636B" stroke-width="2.4"/>
+
+    <!-- Control relay box south of machine house -->
+    <rect x="88" y="238" width="60" height="22" rx="2" fill="#1C1915" opacity="0.4"/>
+    <rect x="85" y="235" width="60" height="22" rx="2" fill="url(#steelDark)" stroke="#191D21" stroke-width="1.2"/>
+    <line x1="87" y1="236.5" x2="143" y2="236.5" stroke="#9CA7B0" stroke-width="1" opacity="0.65"/>
+    <rect x="91" y="240" width="22" height="12" fill="#323A41" stroke="#1B2024" stroke-width="0.8"/>
+    <circle cx="122" cy="246" r="2.2" fill="#D49E32"/>
+    <circle cx="130" cy="246" r="2.2" fill="#C73B2B"/>
+    <circle cx="138" cy="246" r="2.2" fill="#708F6A"/>
+    <!-- Conduit to winch pit -->
+    <path d="M145,246 H188" fill="none" stroke="#1A1E22" stroke-width="4.5"/>
+    <path d="M145,246 H188" fill="none" stroke="#7A848D" stroke-width="2"/>
+  </g>
+
+  <!-- LOW MACHINE HOUSE (矮机房, left side x=48..172, y=68..234) -->
+  <g id="machine-house">
+    <!-- Building drop shadow -->
+    <rect x="54" y="75" width="124" height="166" rx="2" fill="#1B1814" opacity="0.38"/>
+    <!-- Steel-brick foundation skirt -->
+    <rect x="46" y="66" width="128" height="170" rx="2" fill="#3E454C" stroke="#1B2024" stroke-width="1.4"/>
+    <!-- Left-slope roof (lit) & Right-slope roof (shaded) -->
+    <rect x="49" y="69" width="61" height="164" fill="url(#roofLeft)" stroke="#242A2F" stroke-width="1"/>
+    <rect x="110" y="69" width="61" height="164" fill="url(#roofRight)" stroke="#242A2F" stroke-width="1"/>
+
+    <!-- Corrugated metal ribs across roof -->
+    <g stroke="#293036" stroke-width="1.2" opacity="0.72">
+      <line x1="50" y1="84" x2="170" y2="84"/>
+      <line x1="50" y1="99" x2="170" y2="99"/>
+      <line x1="50" y1="114" x2="170" y2="114"/>
+      <line x1="50" y1="129" x2="170" y2="129"/>
+      <line x1="50" y1="144" x2="170" y2="144"/>
+      <line x1="50" y1="159" x2="170" y2="159"/>
+      <line x1="50" y1="174" x2="170" y2="174"/>
+      <line x1="50" y1="189" x2="170" y2="189"/>
+      <line x1="50" y1="204" x2="170" y2="204"/>
+      <line x1="50" y1="219" x2="170" y2="219"/>
+    </g>
+    <!-- Top-left rib specular highlights -->
+    <g stroke="#909CA6" stroke-width="0.7" opacity="0.45">
+      <line x1="50" y1="85.2" x2="110" y2="85.2"/>
+      <line x1="50" y1="100.2" x2="110" y2="100.2"/>
+      <line x1="50" y1="115.2" x2="110" y2="115.2"/>
+      <line x1="50" y1="130.2" x2="110" y2="130.2"/>
+      <line x1="50" y1="145.2" x2="110" y2="145.2"/>
+      <line x1="50" y1="160.2" x2="110" y2="160.2"/>
+      <line x1="50" y1="175.2" x2="110" y2="175.2"/>
+      <line x1="50" y1="190.2" x2="110" y2="190.2"/>
+      <line x1="50" y1="205.2" x2="110" y2="205.2"/>
+      <line x1="50" y1="220.2" x2="110" y2="220.2"/>
+    </g>
+
+    <!-- Center ridge cap -->
+    <rect x="106" y="68" width="8" height="166" fill="#636D76" stroke="#22272C" stroke-width="1"/>
+    <line x1="107.5" y1="69" x2="107.5" y2="233" stroke="#AEB9C2" stroke-width="1" opacity="0.7"/>
+
+    <!-- Rust patches & dust weathering on roof -->
+    <polygon points="56,112 88,108 94,126 62,130" fill="url(#rustPatch)" opacity="0.34"/>
+    <polygon points="124,188 162,182 166,214 132,218" fill="url(#rustPatch)" opacity="0.38"/>
+    <polygon points="50,196 86,204 78,230 50,230" fill="#8C7A61" opacity="0.28"/>
+
+    <!-- Roof access hatch (left slope) -->
+    <rect x="64" y="148" width="32" height="36" rx="1.5" fill="#1C2024" opacity="0.45" transform="translate(2,2)"/>
+    <rect x="62" y="146" width="32" height="36" rx="1.5" fill="url(#steelDark)" stroke="#1B2024" stroke-width="1.2"/>
+    <line x1="63" y1="147.2" x2="93" y2="147.2" stroke="#9AA6B0" stroke-width="0.9" opacity="0.65"/>
+    <rect x="85" y="160" width="5" height="8" rx="1" fill="#D49E32"/>
+    <g fill="#D7D0C2">
+      <circle cx="66" cy="150" r="1.2"/>
+      <circle cx="66" cy="178" r="1.2"/>
+      <circle cx="90" cy="150" r="1.2"/>
+      <circle cx="90" cy="178" r="1.2"/>
+    </g>
+
+    <!-- Cooling louver vent hood (right slope) -->
+    <rect x="126" y="138" width="34" height="44" rx="2" fill="#1A1D21" opacity="0.45" transform="translate(2,2)"/>
+    <rect x="124" y="136" width="34" height="44" rx="2" fill="#465058" stroke="#1C2126" stroke-width="1.2"/>
+    <g stroke="#20252A" stroke-width="2">
+      <line x1="128" y1="143" x2="154" y2="143"/>
+      <line x1="128" y1="150" x2="154" y2="150"/>
+      <line x1="128" y1="157" x2="154" y2="157"/>
+      <line x1="128" y1="164" x2="154" y2="164"/>
+      <line x1="128" y1="171" x2="154" y2="171"/>
+    </g>
+
+    <!-- Diesel exhaust muffler stack -->
+    <circle cx="148" cy="100" r="9.5" fill="#181B1F" opacity="0.48" transform="translate(4,4)"/>
+    <circle cx="146" cy="98" r="9" fill="#4E565E" stroke="#1D2227" stroke-width="1.3"/>
+    <circle cx="146" cy="98" r="5" fill="#1D2024" stroke="#6E4435" stroke-width="1.4"/>
+    <circle cx="143.5" cy="95.5" r="1.8" fill="#8B96A0" opacity="0.7"/>
+
+    <!-- Roof corner & ridge rivets -->
+    <g fill="#D5CEC0">
+      <circle cx="53" cy="73" r="1.3"/>
+      <circle cx="167" cy="73" r="1.3"/>
+      <circle cx="53" cy="229" r="1.3"/>
+      <circle cx="167" cy="229" r="1.3"/>
+      <circle cx="110" cy="76" r="1.3"/>
+      <circle cx="110" cy="120" r="1.3"/>
+      <circle cx="110" cy="170" r="1.3"/>
+      <circle cx="110" cy="224" r="1.3"/>
+    </g>
+    <!-- Crisp top-left roof highlight -->
+    <line x1="48" y1="68" x2="171" y2="68" stroke="#BAC4CC" stroke-width="1.2" opacity="0.65"/>
+    <line x1="48" y1="68" x2="48" y2="234" stroke="#AEB9C2" stroke-width="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- TRACKSIDE ACCESSORY PROPS ON PAD (spare cable coil + wooden chocks) -->
+  <g id="pad-props">
+    <!-- Coiled spare steel cable (bottom-left of concrete pad) -->
+    <circle cx="62" cy="259" r="11" fill="#1D1A15" opacity="0.35" transform="translate(2.5,2.5)"/>
+    <circle cx="61" cy="258" r="10.5" fill="none" stroke="#4D5760" stroke-width="3.6"/>
+    <circle cx="61" cy="258" r="6.8" fill="none" stroke="#758089" stroke-width="2.2"/>
+    <circle cx="61" cy="258" r="3.4" fill="none" stroke="#363D44" stroke-width="1.6"/>
+  </g>
+
+  <!-- RED-AND-WHITE RADIO ANTENNA (红白天线, top-left mast + long diagonal shadow) -->
+  <g id="red-white-antenna">
+    <!-- Long cast shadow down-right across the machine house roof -->
+    <line x1="72" y1="88" x2="132" y2="150" stroke="#181511" stroke-width="4.2" stroke-linecap="round" opacity="0.38"/>
+    <line x1="112" y1="138" x2="128" y2="122" stroke="#181511" stroke-width="2.4" stroke-linecap="round" opacity="0.35"/>
+
+    <!-- Guy-wires from base plate to roof corners -->
+    <g stroke="#2B3136" stroke-width="1" opacity="0.8">
+      <line x1="72" y1="88" x2="54" y2="74"/>
+      <line x1="72" y1="88" x2="104" y2="76"/>
+      <line x1="72" y1="88" x2="54" y2="112"/>
+    </g>
+
+    <!-- Bolted steel pedestal base on roof -->
+    <rect x="61" y="77" width="22" height="22" rx="2" fill="url(#steelDark)" stroke="#181C20" stroke-width="1.3"/>
+    <circle cx="72" cy="88" r="6.5" fill="#465058" stroke="#1F2429" stroke-width="1.1"/>
+    <g fill="#E0D9CA">
+      <circle cx="64.5" cy="80.5" r="1.3"/>
+      <circle cx="79.5" cy="80.5" r="1.3"/>
+      <circle cx="64.5" cy="95.5" r="1.3"/>
+      <circle cx="79.5" cy="95.5" r="1.3"/>
+    </g>
+
+    <!-- Foreshortened top-down antenna mast (angled up-left for unmistakable verticality) -->
+    <!-- Mast dark outer casing -->
+    <line x1="72" y1="88" x2="36" y2="26" stroke="#1C2024" stroke-width="6.4" stroke-linecap="round"/>
+    <!-- Alternating Red & White mast segments -->
+    <line x1="72" y1="88" x2="66" y2="78" stroke="url(#antRed)" stroke-width="4.4"/>
+    <line x1="66" y1="78" x2="60" y2="67.5" stroke="url(#antWhite)" stroke-width="4.4"/>
+    <line x1="60" y1="67.5" x2="54" y2="57" stroke="url(#antRed)" stroke-width="4.1"/>
+    <line x1="54" y1="57" x2="48" y2="46.5" stroke="url(#antWhite)" stroke-width="3.8"/>
+    <line x1="48" y1="46.5" x2="42" y2="36" stroke="url(#antRed)" stroke-width="3.5"/>
+    <line x1="42" y1="36" x2="36" y2="26" stroke="url(#antWhite)" stroke-width="3.2"/>
+    <!-- Cross-dipole arms near top -->
+    <line x1="33" y1="43" x2="51" y2="31" stroke="#22272C" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="33" y1="43" x2="51" y2="31" stroke="#DFD8C8" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Tip whip & red warning beacon -->
+    <line x1="36" y1="26" x2="30" y2="16" stroke="#30373D" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="36" cy="26" r="3.4" fill="url(#antRed)" stroke="#23120F" stroke-width="1"/>
+    <circle cx="35" cy="25" r="1.2" fill="#FFD1C2"/>
+  </g>
+</svg>

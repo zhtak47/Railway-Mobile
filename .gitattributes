@@ -1,0 +1,13 @@
+* -text
+*.gd diff
+*.gdshader diff
+*.py diff
+*.tscn diff
+*.tres diff
+*.md diff
+*.png binary
+*.webp binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary

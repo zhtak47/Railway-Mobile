@@ -1,0 +1,41 @@
+{
+  "id": "enemy_gun_truck",
+  "source_model": "procedural:enemy_gun_truck",
+  "livery": "JP",
+  "directions": 32,
+  "grid": [
+    8,
+    4
+  ],
+  "portrait_rect": [
+    16,
+    26,
+    80,
+    60
+  ],
+  "cell_size": [
+    112,
+    112
+  ],
+  "anchor": [
+    56,
+    56
+  ],
+  "ortho_scale": 6.7066,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "enemy_gun_truck_body.png",
+  "shadow_sheet": "enemy_gun_truck_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset, Phase C).",
+  "animation": {
+    "pivot": [
+      -12.09,
+      0.0
+    ],
+    "muzzle": 28.343,
+    "dual": false,
+    "twin": false,
+    "file": "enemy_gun_truck_parts.png"
+  }
+}

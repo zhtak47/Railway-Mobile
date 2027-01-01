@@ -1,0 +1,3135 @@
+{
+ "units": [
+  {
+   "id": "PA2",
+   "name": "РА2 城郊联运",
+   "kind": "液力内燃",
+   "level": 0,
+   "look": "浮灰窄窗、双层红腰线、两头短舱",
+   "mass": 206,
+   "kw": 3300,
+   "force": 345,
+   "vmax": 104,
+   "oil": 3180,
+   "elec": 0,
+   "regen": 0,
+   "rise": 0.55,
+   "brake": 45,
+   "motors": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "note": "两端动力分置，低速接车平顺"
+  },
+  {
+   "id": "CRH2A",
+   "name": "CRH2A 干线",
+   "kind": "分散电力",
+   "level": 0,
+   "look": "白壳蓝带、短鸭嘴、青黑风挡",
+   "mass": 232,
+   "kw": 4200,
+   "force": 385,
+   "vmax": 138,
+   "oil": 0,
+   "elec": 2650,
+   "regen": 0.45,
+   "rise": 0.24,
+   "brake": 50,
+   "motors": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "反复启停有优势，蓄能较小"
+  },
+  {
+   "id": "ED4M",
+   "name": "ЭД4М 通勤",
+   "kind": "分散电力",
+   "level": 1,
+   "look": "墨绿方头、黄红警示带、压型侧板",
+   "mass": 268,
+   "kw": 4100,
+   "force": 438,
+   "vmax": 112,
+   "oil": 0,
+   "elec": 2900,
+   "regen": 0.28,
+   "rise": 0.3,
+   "brake": 48,
+   "motors": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "note": "较重，湿轨牵引余量大"
+  },
+  {
+   "id": "VT642",
+   "name": "642 支线快车",
+   "kind": "机械内燃",
+   "level": 1,
+   "look": "斜切方头、砖红侧板、短裙底置散热",
+   "mass": 192,
+   "kw": 3130,
+   "force": 365,
+   "vmax": 110,
+   "oil": 3000,
+   "elec": 0,
+   "regen": 0,
+   "rise": 0.44,
+   "brake": 46,
+   "motors": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "note": "起步敏捷，中速自动换挡"
+  },
+  {
+   "id": "E200",
+   "name": "キハE200 混合动力",
+   "kind": "油电混动",
+   "level": 1,
+   "look": "钢白底、绿环、驾驶室侧散热口",
+   "mass": 224,
+   "kw": 3820,
+   "force": 402,
+   "vmax": 114,
+   "oil": 2260,
+   "elec": 710,
+   "regen": 0.39,
+   "rise": 0.34,
+   "brake": 49,
+   "motors": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "note": "车站附近优先用电，空电可柴油自走"
+  },
+  {
+   "id": "E301",
+   "name": "EV-E301 蓄电",
+   "kind": "蓄电电力",
+   "level": 1,
+   "look": "矮方头、亮绿蓄电标、下挂电池箱",
+   "mass": 254,
+   "kw": 3670,
+   "force": 420,
+   "vmax": 109,
+   "oil": 0,
+   "elec": 3660,
+   "regen": 0.51,
+   "rise": 0.22,
+   "brake": 54,
+   "motors": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "离网储量大，起停制动最强"
+  },
+  {
+   "id": "VOY",
+   "name": "220 远行者",
+   "kind": "电传内燃",
+   "level": 2,
+   "look": "栗色折鼻、无弓、低位进气栅",
+   "mass": 252,
+   "kw": 4500,
+   "force": 401,
+   "vmax": 134,
+   "oil": 4040,
+   "elec": 0,
+   "regen": 0,
+   "rise": 0.42,
+   "brake": 47,
+   "motors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "长途与重载，电阻制动只散热"
+  },
+  {
+   "id": "B82500",
+   "name": "B 82500 双模",
+   "kind": "双源",
+   "level": 2,
+   "look": "圆弧大窗、银紫包边、偏置动力舱",
+   "mass": 256,
+   "kw": 4150,
+   "force": 387,
+   "vmax": 124,
+   "oil": 2520,
+   "elec": 1150,
+   "regen": 0.32,
+   "rise": 0.38,
+   "brake": 47,
+   "motors": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "note": "按有网与储量切换，两套可用能源"
+  },
+  {
+   "id": "C395",
+   "name": "395 标枪",
+   "kind": "多制式电力",
+   "level": 2,
+   "look": "海蓝窄头、暗金鼻锥、贯通折线",
+   "mass": 236,
+   "kw": 4490,
+   "force": 456,
+   "vmax": 126,
+   "oil": 0,
+   "elec": 2570,
+   "regen": 0.35,
+   "rise": 0.15,
+   "brake": 50,
+   "motors": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "note": "低速快速建压，短站间反复启停"
+  },
+  {
+   "id": "ICE",
+   "name": "407 高速干线",
+   "kind": "分散电力",
+   "level": 3,
+   "look": "压低弧线、浅灰红带、黑色风挡",
+   "mass": 274,
+   "kw": 5390,
+   "force": 374,
+   "vmax": 151,
+   "oil": 0,
+   "elec": 2930,
+   "regen": 0.46,
+   "rise": 0.28,
+   "brake": 48,
+   "motors": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "note": "高速功率充足，起步偏慢"
+  },
+  {
+   "id": "KTX",
+   "name": "KTX-I 端动力",
+   "kind": "集中电力",
+   "level": 3,
+   "look": "长斜鼻、蓝紫侧带、两端大百叶",
+   "mass": 305,
+   "kw": 6010,
+   "force": 371,
+   "vmax": 156,
+   "oil": 0,
+   "elec": 3150,
+   "regen": 0.31,
+   "rise": 0.36,
+   "brake": 44,
+   "motors": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "note": "端部功率集中，重载快，怕首尾受损"
+  },
+  {
+   "id": "CRH5",
+   "name": "CRH5 寒区联运",
+   "kind": "分散电力",
+   "level": 4,
+   "look": "灰绿圆顶、橙红挡雪裙、加厚侧墙",
+   "mass": 265,
+   "kw": 4750,
+   "force": 429,
+   "vmax": 133,
+   "oil": 0,
+   "elec": 3100,
+   "regen": 0.41,
+   "rise": 0.29,
+   "brake": 51,
+   "motors": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "note": "雨雪时减少一半的附着损失"
+  }
+ ],
+ "items": [
+  {
+   "id": "mg",
+   "name": "QJC2 双联机枪",
+   "size": 1,
+   "weight": 400,
+   "cost": 350,
+   "stock": 1,
+   "role": "护卫",
+   "note": "自动扫射近处目标，适合首次出车",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 1,
+   "xy": [
+    105,
+    73,
+    284,
+    151
+   ],
+   "pivot": [
+    100,
+    151
+   ],
+   "reach": 380,
+   "top": [
+    17,
+    30,
+    226,
+    139
+   ],
+   "pin": 82.0,
+   "breadth": 34.0
+  },
+  {
+   "id": "cannon",
+   "name": "P75 野战炮",
+   "size": 1,
+   "weight": 850,
+   "cost": 600,
+   "stock": 1,
+   "role": "主炮",
+   "note": "占用1个炮位，手动攻击小片区域",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 1,
+   "xy": [
+    560,
+    79,
+    440,
+    145
+   ],
+   "pivot": [
+    159,
+    145
+   ],
+   "reach": 760,
+   "top": [
+    273,
+    28,
+    222,
+    141
+   ],
+   "pin": 82.0,
+   "breadth": 39.0
+  },
+  {
+   "id": "flak",
+   "name": "PG40 高射炮",
+   "size": 1,
+   "weight": 750,
+   "cost": 650,
+   "stock": 1,
+   "role": "防空",
+   "note": "优先拦截飞机，也能攻击地面目标",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 1,
+   "xy": [
+    1172,
+    25,
+    268,
+    199
+   ],
+   "pivot": [
+    80,
+    199
+   ],
+   "reach": 560,
+   "top": [
+    526,
+    28,
+    227,
+    140
+   ],
+   "pin": 84.0,
+   "breadth": 36.0
+  },
+  {
+   "id": "twin_cannon",
+   "name": "PC2 双发速射炮",
+   "size": 2,
+   "weight": 1700,
+   "cost": 1250,
+   "stock": 2,
+   "role": "主炮",
+   "note": "点按一次连射两发，跟随准星转向",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 1,
+   "xy": [
+    25,
+    323,
+    460,
+    173
+   ],
+   "pivot": [
+    179,
+    173
+   ],
+   "reach": 780,
+   "top": [
+    780,
+    32,
+    239,
+    130
+   ],
+   "pin": 83.0,
+   "breadth": 39.0
+  },
+  {
+   "id": "bunker_buster",
+   "name": "PT86 穿甲攻坚炮",
+   "size": 1,
+   "weight": 2000,
+   "cost": 1900,
+   "stock": 3,
+   "role": "攻坚",
+   "note": "占用1个炮位，造价高，对建筑伤害翻倍",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 1,
+   "xy": [
+    563,
+    288,
+    320,
+    208
+   ],
+   "pivot": [
+    129,
+    208
+   ],
+   "reach": 820,
+   "top": [
+    1052,
+    31,
+    193,
+    137
+   ],
+   "pin": 74.0,
+   "breadth": 41.0
+  },
+  {
+   "id": "heavy_howitzer",
+   "name": "TL180 重列车炮",
+   "size": 3,
+   "weight": 4500,
+   "cost": 1500,
+   "stock": 3,
+   "role": "重炮",
+   "note": "占用3个炮位，打击范围广，装填最慢",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 1,
+   "xy": [
+    1012,
+    267,
+    495,
+    228
+   ],
+   "pivot": [
+    195,
+    228
+   ],
+   "reach": 920,
+   "top": [
+    1282,
+    15,
+    248,
+    166
+   ],
+   "pin": 102.0,
+   "breadth": 47.0
+  },
+  {
+   "id": "wren",
+   "name": "QJ56 轻机枪",
+   "size": 1,
+   "weight": 245,
+   "cost": 235,
+   "stock": 1,
+   "role": "护卫",
+   "note": "目标耐久上限≤50时，伤害翻倍",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 1,
+   "xy": [
+    117,
+    579,
+    251,
+    155
+   ],
+   "pivot": [
+    93,
+    155
+   ],
+   "reach": 305,
+   "top": [
+    10,
+    201,
+    233,
+    143
+   ],
+   "pin": 89.0,
+   "breadth": 30.0
+  },
+  {
+   "id": "escort",
+   "name": "QJ85 护航机枪",
+   "size": 1,
+   "weight": 470,
+   "cost": 430,
+   "stock": 1,
+   "role": "护卫",
+   "note": "客货车受损时，伤害提高60%",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 1,
+   "xy": [
+    584,
+    560,
+    322,
+    174
+   ],
+   "pivot": [
+    127,
+    174
+   ],
+   "reach": 400,
+   "top": [
+    265,
+    201,
+    234,
+    138
+   ],
+   "pin": 93.0,
+   "breadth": 36.0
+  },
+  {
+   "id": "tail",
+   "name": "QJ85W 尾卫机枪",
+   "size": 1,
+   "weight": 510,
+   "cost": 580,
+   "stock": 2,
+   "role": "护卫",
+   "note": "向车尾方向开火，伤害提高80%",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 1,
+   "xy": [
+    1082,
+    583,
+    395,
+    150
+   ],
+   "pivot": [
+    141,
+    150
+   ],
+   "reach": 509,
+   "top": [
+    515,
+    206,
+    238,
+    130
+   ],
+   "pin": 87.0,
+   "breadth": 34.0
+  },
+  {
+   "id": "shard",
+   "name": "PT85 首发加农炮",
+   "size": 1,
+   "weight": 1250,
+   "cost": 710,
+   "stock": 1,
+   "role": "主炮",
+   "note": "攻击未受损的目标，伤害提高60%",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 1,
+   "xy": [
+    45,
+    808,
+    457,
+    180
+   ],
+   "pivot": [
+    149,
+    180
+   ],
+   "reach": 755,
+   "top": [
+    770,
+    216,
+    262,
+    110
+   ],
+   "pin": 98.0,
+   "breadth": 34.0
+  },
+  {
+   "id": "star",
+   "name": "PC4 四连发机炮",
+   "size": 1,
+   "weight": 810,
+   "cost": 660,
+   "stock": 1,
+   "role": "主炮",
+   "note": "按住连射四发，最后一发伤害翻倍",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 1,
+   "xy": [
+    586,
+    798,
+    296,
+    190
+   ],
+   "pivot": [
+    108,
+    190
+   ],
+   "reach": 650,
+   "top": [
+    1043,
+    198,
+    214,
+    145
+   ],
+   "pin": 82.0,
+   "breadth": 43.0
+  },
+  {
+   "id": "kite",
+   "name": "PG23 轻型高炮",
+   "size": 1,
+   "weight": 390,
+   "cost": 380,
+   "stock": 1,
+   "role": "防空",
+   "note": "造价低，对空伤害翻倍",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 1,
+   "xy": [
+    1101,
+    803,
+    355,
+    185
+   ],
+   "pivot": [
+    106,
+    185
+   ],
+   "reach": 464,
+   "top": [
+    1281,
+    200,
+    246,
+    140
+   ],
+   "pin": 95.0,
+   "breadth": 35.0
+  },
+  {
+   "id": "wind",
+   "name": "PG37 拦截高炮",
+   "size": 1,
+   "weight": 880,
+   "cost": 720,
+   "stock": 1,
+   "role": "防空",
+   "note": "命中飞机后，飞行速度减半，持续2秒",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 2,
+   "xy": [
+    116,
+    6,
+    306,
+    237
+   ],
+   "pivot": [
+    123,
+    237
+   ],
+   "reach": 626,
+   "top": [
+    10,
+    373,
+    234,
+    136
+   ],
+   "pin": 93.0,
+   "breadth": 36.0
+  },
+  {
+   "id": "cloud",
+   "name": "PG57 双座高炮",
+   "size": 2,
+   "weight": 1480,
+   "cost": 1120,
+   "stock": 2,
+   "role": "防空",
+   "note": "占用2个炮位，范围广，对空伤害提高20%",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 2,
+   "xy": [
+    622,
+    7,
+    295,
+    236
+   ],
+   "pivot": [
+    112,
+    236
+   ],
+   "reach": 726,
+   "top": [
+    267,
+    364,
+    221,
+    155
+   ],
+   "pin": 89.0,
+   "breadth": 39.0
+  },
+  {
+   "id": "anvil",
+   "name": "PH122 压制榴炮",
+   "size": 1,
+   "weight": 1750,
+   "cost": 925,
+   "stock": 1,
+   "role": "重炮",
+   "note": "命中后推迟敌军下次攻击",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 2,
+   "xy": [
+    1088,
+    56,
+    424,
+    186
+   ],
+   "pivot": [
+    150,
+    186
+   ],
+   "reach": 717,
+   "top": [
+    516,
+    363,
+    249,
+    150
+   ],
+   "pin": 95.0,
+   "breadth": 43.0
+  },
+  {
+   "id": "hammer",
+   "name": "PT125 重穿甲炮",
+   "size": 2,
+   "weight": 1980,
+   "cost": 1190,
+   "stock": 2,
+   "role": "重炮",
+   "note": "目标装甲≥20%时，伤害提高70%",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 2,
+   "xy": [
+    61,
+    284,
+    424,
+    209
+   ],
+   "pivot": [
+    149,
+    209
+   ],
+   "reach": 855,
+   "top": [
+    785,
+    370,
+    221,
+    141
+   ],
+   "pin": 87.0,
+   "breadth": 45.0
+  },
+  {
+   "id": "echo",
+   "name": "TL2 双发列车炮",
+   "size": 3,
+   "weight": 3100,
+   "cost": 1190,
+   "stock": 2,
+   "role": "重炮",
+   "note": "占用3个炮位，连射两发，第二发范围更广",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 2,
+   "xy": [
+    568,
+    269,
+    417,
+    227
+   ],
+   "pivot": [
+    152,
+    227
+   ],
+   "reach": 922,
+   "top": [
+    1030,
+    373,
+    229,
+    137
+   ],
+   "pin": 88.0,
+   "breadth": 42.0
+  },
+  {
+   "id": "demolisher",
+   "name": "PZ30 自动拆障炮",
+   "size": 1,
+   "weight": 1300,
+   "cost": 850,
+   "stock": 1,
+   "role": "攻坚",
+   "note": "自动优先攻击敌方建筑，对建筑伤害翻倍",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 2,
+   "xy": [
+    1116,
+    284,
+    344,
+    212
+   ],
+   "pivot": [
+    147,
+    212
+   ],
+   "reach": 680,
+   "top": [
+    1283,
+    363,
+    245,
+    158
+   ],
+   "pin": 90.0,
+   "breadth": 42.0
+  },
+  {
+   "id": "quarry",
+   "name": "PZ80 工程爆破炮",
+   "size": 1,
+   "weight": 970,
+   "cost": 590,
+   "stock": 1,
+   "role": "攻坚",
+   "note": "对建筑造成三倍伤害，对其他目标威力较低",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 2,
+   "xy": [
+    68,
+    519,
+    395,
+    235
+   ],
+   "pivot": [
+    163,
+    235
+   ],
+   "reach": 783,
+   "top": [
+    10,
+    551,
+    236,
+    127
+   ],
+   "pin": 93.0,
+   "breadth": 39.0
+  },
+  {
+   "id": "breaker",
+   "name": "PZ2 双发破垒炮",
+   "size": 2,
+   "weight": 1800,
+   "cost": 1230,
+   "stock": 2,
+   "role": "攻坚",
+   "note": "连射两发，波及周围，对建筑伤害提高80%",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 2,
+   "xy": [
+    561,
+    537,
+    426,
+    217
+   ],
+   "pivot": [
+    160,
+    217
+   ],
+   "reach": 742,
+   "top": [
+    268,
+    544,
+    232,
+    140
+   ],
+   "pin": 97.0,
+   "breadth": 43.0
+  },
+  {
+   "id": "beacon",
+   "name": "PY11 阻滞炮",
+   "size": 1,
+   "weight": 630,
+   "cost": 545,
+   "stock": 1,
+   "role": "控场",
+   "note": "范围内受击目标减速一半，持续2秒",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 2,
+   "xy": [
+    1123,
+    520,
+    354,
+    234
+   ],
+   "pivot": [
+    128,
+    234
+   ],
+   "reach": 624,
+   "top": [
+    527,
+    545,
+    232,
+    139
+   ],
+   "pin": 94.0,
+   "breadth": 37.0
+  },
+  {
+   "id": "signal",
+   "name": "QJ86 指示机枪",
+   "size": 1,
+   "weight": 490,
+   "cost": 485,
+   "stock": 1,
+   "role": "控场",
+   "note": "标记单个目标，2秒内后续伤害提高30%",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 2,
+   "xy": [
+    100,
+    796,
+    305,
+    212
+   ],
+   "pivot": [
+    130,
+    212
+   ],
+   "reach": 542,
+   "top": [
+    780,
+    549,
+    226,
+    134
+   ],
+   "pin": 91.0,
+   "breadth": 33.0
+  },
+  {
+   "id": "jam",
+   "name": "PY12 干扰炮",
+   "size": 1,
+   "weight": 950,
+   "cost": 945,
+   "stock": 2,
+   "role": "控场",
+   "note": "命中后敌军装填速度减半，持续2秒",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 2,
+   "xy": [
+    613,
+    775,
+    295,
+    233
+   ],
+   "pivot": [
+    112,
+    233
+   ],
+   "reach": 660,
+   "top": [
+    1030,
+    546,
+    236,
+    140
+   ],
+   "pin": 88.0,
+   "breadth": 37.0
+  },
+  {
+   "id": "shunt",
+   "name": "PY13 制停炮",
+   "size": 1,
+   "weight": 730,
+   "cost": 595,
+   "stock": 1,
+   "role": "控场",
+   "note": "低速直击使地面敌军停1秒，3秒内不重复",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 2,
+   "xy": [
+    1129,
+    796,
+    320,
+    212
+   ],
+   "pivot": [
+    116,
+    212
+   ],
+   "reach": 416,
+   "top": [
+    1286,
+    544,
+    241,
+    140
+   ],
+   "pin": 93.0,
+   "breadth": 37.0
+  },
+  {
+   "id": "link",
+   "name": "PY21 区域校射炮",
+   "size": 2,
+   "weight": 1480,
+   "cost": 950,
+   "stock": 2,
+   "role": "控场",
+   "note": "成片标记敌军，2秒内后续伤害提高30%",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 3,
+   "xy": [
+    125,
+    15,
+    321,
+    229
+   ],
+   "pivot": [
+    114,
+    229
+   ],
+   "reach": 693,
+   "top": [
+    10,
+    704,
+    240,
+    141
+   ],
+   "pin": 91.0,
+   "breadth": 40.0
+  },
+  {
+   "id": "medic",
+   "name": "QJ85H 抢修机枪",
+   "size": 1,
+   "weight": 710,
+   "cost": 650,
+   "stock": 1,
+   "role": "勤务",
+   "note": "直接命中后，修复受损最重的客货车",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 3,
+   "xy": [
+    607,
+    841,
+    339,
+    166
+   ],
+   "pivot": [
+    129,
+    166
+   ],
+   "reach": 435,
+   "top": [
+    1030,
+    881,
+    230,
+    119
+   ],
+   "pin": 95.0,
+   "breadth": 32.0
+  },
+  {
+   "id": "patch",
+   "name": "PX12 抢修炮",
+   "size": 1,
+   "weight": 910,
+   "cost": 810,
+   "stock": 1,
+   "role": "勤务",
+   "note": "直接命中后修复机车，低速时修复量翻倍",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 3,
+   "xy": [
+    1120,
+    71,
+    370,
+    173
+   ],
+   "pivot": [
+    132,
+    173
+   ],
+   "reach": 636,
+   "top": [
+    514,
+    715,
+    243,
+    124
+   ],
+   "pin": 92.0,
+   "breadth": 37.0
+  },
+  {
+   "id": "dynamo",
+   "name": "PG37E 回能高炮",
+   "size": 1,
+   "weight": 880,
+   "cost": 765,
+   "stock": 2,
+   "role": "勤务",
+   "note": "直接命中后，回收少量列车能源",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 3,
+   "xy": [
+    98,
+    316,
+    360,
+    188
+   ],
+   "pivot": [
+    147,
+    188
+   ],
+   "reach": 516,
+   "top": [
+    771,
+    710,
+    245,
+    129
+   ],
+   "pin": 104.0,
+   "breadth": 37.0
+  },
+  {
+   "id": "rescue",
+   "name": "PX30 救援机炮",
+   "size": 1,
+   "weight": 1220,
+   "cost": 935,
+   "stock": 2,
+   "role": "勤务",
+   "note": "击毁敌军后，修复受损最重的车辆",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 3,
+   "xy": [
+    582,
+    295,
+    348,
+    208
+   ],
+   "pivot": [
+    135,
+    208
+   ],
+   "reach": 548,
+   "top": [
+    1031,
+    714,
+    237,
+    124
+   ],
+   "pin": 95.0,
+   "breadth": 38.0
+  },
+  {
+   "id": "drum",
+   "name": "QJ89 连击机枪",
+   "size": 1,
+   "weight": 630,
+   "cost": 515,
+   "stock": 1,
+   "role": "追击",
+   "note": "2秒内连续直击同一目标，第三击伤害翻倍",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 3,
+   "xy": [
+    1107,
+    314,
+    365,
+    189
+   ],
+   "pivot": [
+    141,
+    189
+   ],
+   "reach": 595,
+   "top": [
+    1286,
+    709,
+    240,
+    136
+   ],
+   "pin": 93.0,
+   "breadth": 34.0
+  },
+  {
+   "id": "rivet",
+   "name": "PC23 点射炮",
+   "size": 1,
+   "weight": 625,
+   "cost": 575,
+   "stock": 1,
+   "role": "追击",
+   "note": "2秒内连续直击同一目标，第二击伤害提高60%",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 3,
+   "xy": [
+    82,
+    577,
+    399,
+    176
+   ],
+   "pivot": [
+    137,
+    176
+   ],
+   "reach": 660,
+   "top": [
+    9,
+    870,
+    235,
+    142
+   ],
+   "pin": 88.0,
+   "breadth": 38.0
+  },
+  {
+   "id": "pace",
+   "name": "PC30 行进稳瞄炮",
+   "size": 1,
+   "weight": 1220,
+   "cost": 925,
+   "stock": 2,
+   "role": "追击",
+   "note": "车速达60 km/h时，伤害提高50%",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 3,
+   "xy": [
+    568,
+    586,
+    400,
+    167
+   ],
+   "pivot": [
+    163,
+    167
+   ],
+   "reach": 761,
+   "top": [
+    265,
+    875,
+    231,
+    132
+   ],
+   "pin": 89.0,
+   "breadth": 40.0
+  },
+  {
+   "id": "hunter",
+   "name": "PG30 追瞄高炮",
+   "size": 1,
+   "weight": 720,
+   "cost": 685,
+   "stock": 1,
+   "role": "追击",
+   "note": "目标移速≥90时，伤害提高70%",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 3,
+   "xy": [
+    1139,
+    530,
+    300,
+    223
+   ],
+   "pivot": [
+    111,
+    223
+   ],
+   "reach": 682,
+   "top": [
+    514,
+    884,
+    243,
+    114
+   ],
+   "pin": 95.0,
+   "breadth": 33.0
+  },
+  {
+   "id": "bell",
+   "name": "QJ12 近防机枪",
+   "size": 1,
+   "weight": 820,
+   "cost": 790,
+   "stock": 2,
+   "role": "追击",
+   "note": "目标耐久不足40%时，伤害翻倍",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 3,
+   "xy": [
+    111,
+    802,
+    301,
+    205
+   ],
+   "pivot": [
+    125,
+    205
+   ],
+   "reach": 496,
+   "top": [
+    769,
+    873,
+    241,
+    139
+   ],
+   "pin": 89.0,
+   "breadth": 33.0
+  },
+  {
+   "id": "wr6",
+   "name": "WR6 伴飞无人机车",
+   "size": 3,
+   "weight": 1900,
+   "cost": 1480,
+   "stock": 1,
+   "role": "护卫",
+   "note": "双机护住末辆客货车｜飞8秒歇4秒",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    4,
+    4,
+    486,
+    119
+   ],
+   "pivot": [
+    243,
+    115
+   ],
+   "reach": 320,
+   "top": [
+    4,
+    4,
+    474,
+    161
+   ],
+   "pin": 233,
+   "breadth": 38
+  },
+  {
+   "id": "jf1",
+   "name": "JF1 拦截机炮",
+   "size": 1,
+   "weight": 620,
+   "cost": 745,
+   "stock": 2,
+   "role": "护卫",
+   "note": "削弱单发来弹60%｜只护本车和邻车",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    556,
+    4,
+    478,
+    309
+   ],
+   "pivot": [
+    181.12,
+    305.8
+   ],
+   "reach": 0,
+   "top": [
+    556,
+    4,
+    430,
+    326
+   ],
+   "pin": 163,
+   "breadth": 29
+  },
+  {
+   "id": "qc2",
+   "name": "QC2 双舷机枪",
+   "size": 2,
+   "weight": 790,
+   "cost": 640,
+   "stock": 1,
+   "role": "护卫",
+   "note": "左右各守一侧｜两枪不能合射",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 4,
+   "xy": [
+    1108,
+    4,
+    478,
+    231
+   ],
+   "pivot": [
+    202.88,
+    227.86
+   ],
+   "reach": 355,
+   "top": [
+    1108,
+    4,
+    321,
+    327
+   ],
+   "pin": 136.33,
+   "breadth": 35
+  },
+  {
+   "id": "qy2",
+   "name": "QY2 押车机枪",
+   "size": 1,
+   "weight": 485,
+   "cost": 460,
+   "stock": 1,
+   "role": "护卫",
+   "note": "还击打中邻车的敌车｜追打3秒",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 4,
+   "xy": [
+    1660,
+    4,
+    478,
+    236
+   ],
+   "pivot": [
+    159.1,
+    232.35
+   ],
+   "reach": 460,
+   "top": [
+    1660,
+    4,
+    478,
+    319
+   ],
+   "pin": 159.1,
+   "breadth": 29
+  },
+  {
+   "id": "pt9",
+   "name": "PT9 贯穿炮",
+   "size": 1,
+   "weight": 1090,
+   "cost": 785,
+   "stock": 1,
+   "role": "主炮",
+   "note": "穿过一辆敌车，第二辆受半伤",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    2212,
+    4,
+    478,
+    152
+   ],
+   "pivot": [
+    123.66,
+    148.02
+   ],
+   "reach": 725,
+   "top": [
+    2212,
+    4,
+    478,
+    225
+   ],
+   "pin": 123.66,
+   "breadth": 29
+  },
+  {
+   "id": "pc3",
+   "name": "PC3 备弹炮",
+   "size": 1,
+   "weight": 990,
+   "cost": 720,
+   "stock": 1,
+   "role": "主炮",
+   "note": "停火攒弹｜一次最多连打3发",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    4,
+    356,
+    479,
+    214
+   ],
+   "pivot": [
+    158.99,
+    210.44
+   ],
+   "reach": 670,
+   "top": [
+    4,
+    356,
+    467,
+    326
+   ],
+   "pin": 155.32,
+   "breadth": 29
+  },
+  {
+   "id": "ph2",
+   "name": "PH2 横列双炮",
+   "size": 2,
+   "weight": 1410,
+   "cost": 1080,
+   "stock": 2,
+   "role": "主炮",
+   "note": "左右对称齐射｜夹角不足45°只打一发",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    556,
+    356,
+    478,
+    156
+   ],
+   "pivot": [
+    197.87,
+    152.09
+   ],
+   "reach": 690,
+   "top": [
+    556,
+    356,
+    478,
+    306
+   ],
+   "pin": 197.87,
+   "breadth": 35
+  },
+  {
+   "id": "ps6",
+   "name": "PS6 榴霰炮",
+   "size": 1,
+   "weight": 845,
+   "cost": 635,
+   "stock": 1,
+   "role": "主炮",
+   "note": "近打5束，远打单发｜250u分界",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    1108,
+    356,
+    478,
+    257
+   ],
+   "pivot": [
+    181.44,
+    253.73
+   ],
+   "reach": 615,
+   "top": [
+    1108,
+    356,
+    397,
+    326
+   ],
+   "pin": 150.72,
+   "breadth": 29
+  },
+  {
+   "id": "wj2",
+   "name": "WJ2 截击无人机舱",
+   "size": 2,
+   "weight": 1070,
+   "cost": 1060,
+   "stock": 2,
+   "role": "防空",
+   "note": "追射敌机4发｜出射程后最多再追1.2秒",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    1660,
+    356,
+    475,
+    153
+   ],
+   "pivot": [
+    230,
+    149
+   ],
+   "reach": 610,
+   "top": [
+    1660,
+    356,
+    473,
+    186
+   ],
+   "pin": 229,
+   "breadth": 35
+  },
+  {
+   "id": "pg16",
+   "name": "PG16 分火高炮",
+   "size": 1,
+   "weight": 590,
+   "cost": 545,
+   "stock": 1,
+   "role": "防空",
+   "note": "先打漏网敌机｜没有飞机才对地",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 4,
+   "xy": [
+    2212,
+    356,
+    323,
+    327
+   ],
+   "pivot": [
+    115.89,
+    323
+   ],
+   "reach": 570,
+   "top": [
+    2212,
+    356,
+    455,
+    326
+   ],
+   "pin": 163,
+   "breadth": 29
+  },
+  {
+   "id": "pk3",
+   "name": "PK3 空爆幕炮",
+   "size": 2,
+   "weight": 1510,
+   "cost": 1170,
+   "stock": 2,
+   "role": "防空",
+   "note": "空中留弹幕2秒｜每架只伤一次",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 4,
+   "xy": [
+    4,
+    708,
+    310,
+    327
+   ],
+   "pivot": [
+    132.62,
+    323
+   ],
+   "reach": 660,
+   "top": [
+    4,
+    708,
+    381,
+    326
+   ],
+   "pin": 163,
+   "breadth": 35
+  },
+  {
+   "id": "jg4",
+   "name": "JG4 试验激光塔",
+   "size": 2,
+   "weight": 1420,
+   "cost": 1360,
+   "stock": 2,
+   "role": "防空",
+   "note": "连续照射1秒后伤害升至3倍｜只对空",
+   "gun": true,
+   "ctrl": "auto_air",
+   "atlas": 4,
+   "xy": [
+    556,
+    708,
+    305,
+    265
+   ],
+   "pivot": [
+    150,
+    261
+   ],
+   "reach": 515,
+   "top": [
+    556,
+    708,
+    325,
+    254
+   ],
+   "pin": 154,
+   "breadth": 35
+  },
+  {
+   "id": "tl3",
+   "name": "TL3 驻锄列车炮",
+   "size": 3,
+   "weight": 3890,
+   "cost": 1710,
+   "stock": 2,
+   "role": "重炮",
+   "note": "停稳2秒才能开炮｜近300u打不到",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    1108,
+    708,
+    478,
+    157
+   ],
+   "pivot": [
+    225.6,
+    153.62
+   ],
+   "reach": 1080,
+   "top": [
+    1108,
+    708,
+    478,
+    175
+   ],
+   "pin": 225.6,
+   "breadth": 38
+  },
+  {
+   "id": "hj4",
+   "name": "HJ4 纵列火箭车",
+   "size": 2,
+   "weight": 1620,
+   "cost": 1230,
+   "stock": 2,
+   "role": "重炮",
+   "note": "沿车身方向连落4发｜过弯不拐",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    1660,
+    708,
+    478,
+    223
+   ],
+   "pivot": [
+    239,
+    220
+   ],
+   "reach": 790,
+   "top": [
+    1660,
+    708,
+    478,
+    284
+   ],
+   "pin": 239,
+   "breadth": 35
+  },
+  {
+   "id": "pm8",
+   "name": "PM8 高抛迫击炮",
+   "size": 1,
+   "weight": 1120,
+   "cost": 810,
+   "stock": 1,
+   "role": "重炮",
+   "note": "越过屋顶，1秒后落地｜近170u打不到",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    2212,
+    708,
+    263,
+    326
+   ],
+   "pivot": [
+    131.36,
+    323
+   ],
+   "reach": 640,
+   "top": [
+    2212,
+    708,
+    326,
+    326
+   ],
+   "pin": 163,
+   "breadth": 29
+  },
+  {
+   "id": "xf6",
+   "name": "XF6 守点巡飞弹车",
+   "size": 3,
+   "weight": 2120,
+   "cost": 1650,
+   "stock": 2,
+   "role": "重炮",
+   "note": "右键圈地守6秒｜只打首辆敌车",
+   "gun": true,
+   "ctrl": "manual_zone",
+   "atlas": 4,
+   "xy": [
+    4,
+    1060,
+    488,
+    166
+   ],
+   "pivot": [
+    246,
+    162
+   ],
+   "reach": 840,
+   "top": [
+    4,
+    1060,
+    473,
+    176
+   ],
+   "pin": 235,
+   "breadth": 38
+  },
+  {
+   "id": "xf2",
+   "name": "XF2 追甲巡飞弹",
+   "size": 2,
+   "weight": 1370,
+   "cost": 1150,
+   "stock": 2,
+   "role": "攻坚",
+   "note": "只追装甲≥20%的敌车｜失去视野就失效",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    556,
+    1060,
+    478,
+    296
+   ],
+   "pivot": [
+    239,
+    292.7
+   ],
+   "reach": 725,
+   "top": [
+    556,
+    1060,
+    478,
+    312
+   ],
+   "pin": 239,
+   "breadth": 35
+  },
+  {
+   "id": "xf8",
+   "name": "XF8 猎哨巡飞弹",
+   "size": 2,
+   "weight": 1450,
+   "cost": 1280,
+   "stock": 2,
+   "role": "攻坚",
+   "note": "绕墙反击开火炮哨｜等4秒无果也耗弹",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    1108,
+    1060,
+    478,
+    204
+   ],
+   "pivot": [
+    239,
+    200.99
+   ],
+   "reach": 810,
+   "top": [
+    1108,
+    1060,
+    474,
+    327
+   ],
+   "pin": 236.6,
+   "breadth": 35
+  },
+  {
+   "id": "pz7",
+   "name": "PZ7 封口炮",
+   "size": 1,
+   "weight": 985,
+   "cost": 740,
+   "stock": 1,
+   "role": "攻坚",
+   "note": "直击炮哨推迟开火2秒｜同座6秒一次",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    1660,
+    1060,
+    478,
+    165
+   ],
+   "pivot": [
+    132,
+    161.89
+   ],
+   "reach": 715,
+   "top": [
+    1660,
+    1060,
+    478,
+    269
+   ],
+   "pin": 132,
+   "breadth": 29
+  },
+  {
+   "id": "pj6",
+   "name": "PJ6 拆墙双炮",
+   "size": 2,
+   "weight": 1570,
+   "cost": 1100,
+   "stock": 2,
+   "role": "攻坚",
+   "note": "轰塌敌方建筑后，沿缺口补一发",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    2212,
+    1060,
+    503,
+    235
+   ],
+   "pivot": [
+    164,
+    231
+   ],
+   "reach": 745,
+   "top": [
+    2212,
+    1060,
+    455,
+    226
+   ],
+   "pin": 128,
+   "breadth": 35
+  },
+  {
+   "id": "wb6",
+   "name": "WB6 微波干扰阵",
+   "size": 2,
+   "weight": 980,
+   "cost": 1150,
+   "stock": 2,
+   "role": "控场",
+   "note": "无人机停火2秒，通信断援4秒｜无伤害",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    4,
+    1412,
+    398,
+    272
+   ],
+   "pivot": [
+    191,
+    268
+   ],
+   "reach": 650,
+   "top": [
+    4,
+    1412,
+    469,
+    196
+   ],
+   "pin": 230,
+   "breadth": 35
+  },
+  {
+   "id": "wd2",
+   "name": "WD2 护送烟幕筒",
+   "size": 1,
+   "weight": 455,
+   "cost": 520,
+   "stock": 1,
+   "role": "控场",
+   "note": "邻接客货车受击后，敌方索敌距离−30%",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    556,
+    1412,
+    373,
+    217
+   ],
+   "pivot": [
+    182,
+    213
+   ],
+   "reach": 0,
+   "top": [
+    556,
+    1412,
+    340,
+    212
+   ],
+   "pin": 173,
+   "breadth": 29
+  },
+  {
+   "id": "wr9",
+   "name": "WR9 诱饵无人机",
+   "size": 1,
+   "weight": 530,
+   "cost": 675,
+   "stock": 2,
+   "role": "控场",
+   "note": "骗走一辆敌车的一轮射击｜只护母车",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    1108,
+    1412,
+    419,
+    219
+   ],
+   "pivot": [
+    188,
+    215
+   ],
+   "reach": 440,
+   "top": [
+    1108,
+    1412,
+    418,
+    203
+   ],
+   "pin": 174,
+   "breadth": 29
+  },
+  {
+   "id": "wr2",
+   "name": "WR2 巡线无人机",
+   "size": 1,
+   "weight": 420,
+   "cost": 565,
+   "stock": 1,
+   "role": "勤务",
+   "note": "照亮前方820u处5秒｜停车换岔即收回",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    1660,
+    1412,
+    389,
+    216
+   ],
+   "pivot": [
+    192,
+    212
+   ],
+   "reach": 820,
+   "top": [
+    1660,
+    1412,
+    350,
+    269
+   ],
+   "pin": 178,
+   "breadth": 29
+  },
+  {
+   "id": "wr3",
+   "name": "WR3 检修无人机",
+   "size": 2,
+   "weight": 855,
+   "cost": 865,
+   "stock": 1,
+   "role": "勤务",
+   "note": "半血以下修24点｜≤25km/h，每车一次",
+   "gun": true,
+   "ctrl": "auto_special",
+   "atlas": 4,
+   "xy": [
+    2212,
+    1412,
+    410,
+    276
+   ],
+   "pivot": [
+    197,
+    272
+   ],
+   "reach": 0,
+   "top": [
+    2212,
+    1412,
+    423,
+    261
+   ],
+   "pin": 207,
+   "breadth": 35
+  },
+  {
+   "id": "qd4",
+   "name": "QD4 供弹机枪",
+   "size": 1,
+   "weight": 525,
+   "cost": 480,
+   "stock": 1,
+   "role": "勤务",
+   "note": "同车手动炮装填时间−20%｜本枪停火1秒后",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 4,
+   "xy": [
+    4,
+    1764,
+    411,
+    238
+   ],
+   "pivot": [
+    129,
+    234
+   ],
+   "reach": 300,
+   "top": [
+    4,
+    1764,
+    417,
+    191
+   ],
+   "pin": 113,
+   "breadth": 29
+  },
+  {
+   "id": "qz5",
+   "name": "QZ5 集火指挥枪",
+   "size": 1,
+   "weight": 525,
+   "cost": 630,
+   "stock": 2,
+   "role": "勤务",
+   "note": "直击敌车后，自动对地炮集火2秒",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    556,
+    1764,
+    435,
+    238
+   ],
+   "pivot": [
+    155,
+    234
+   ],
+   "reach": 635,
+   "top": [
+    556,
+    1764,
+    426,
+    207
+   ],
+   "pin": 130,
+   "breadth": 29
+  },
+  {
+   "id": "pf2",
+   "name": "PF2 折返机炮",
+   "size": 1,
+   "weight": 770,
+   "cost": 735,
+   "stock": 2,
+   "role": "追击",
+   "note": "折返首轮三连发｜先同向跑满300u",
+   "gun": true,
+   "ctrl": "auto_ground",
+   "atlas": 4,
+   "xy": [
+    1108,
+    1764,
+    415,
+    248
+   ],
+   "pivot": [
+    166,
+    244
+   ],
+   "reach": 550,
+   "top": [
+    1108,
+    1764,
+    409,
+    243
+   ],
+   "pin": 155,
+   "breadth": 29
+  },
+  {
+   "id": "pd2",
+   "name": "PD2 弯道稳瞄炮",
+   "size": 1,
+   "weight": 750,
+   "cost": 675,
+   "stock": 1,
+   "role": "追击",
+   "note": "过弯保持瞄向｜直道无加成",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    1660,
+    1764,
+    475,
+    251
+   ],
+   "pivot": [
+    150,
+    247
+   ],
+   "reach": 695,
+   "top": [
+    1660,
+    1764,
+    458,
+    224
+   ],
+   "pin": 153,
+   "breadth": 29
+  },
+  {
+   "id": "zd7",
+   "name": "ZD7 制动蓄能炮",
+   "size": 2,
+   "weight": 1460,
+   "cost": 1070,
+   "stock": 2,
+   "role": "追击",
+   "note": "下一轮双发｜常规制动降速25km/h",
+   "gun": true,
+   "ctrl": "manual",
+   "atlas": 4,
+   "xy": [
+    2212,
+    1764,
+    468,
+    221
+   ],
+   "pivot": [
+    170,
+    217
+   ],
+   "reach": 755,
+   "top": [
+    2212,
+    1764,
+    462,
+    212
+   ],
+   "pin": 157,
+   "breadth": 35
+  },
+  {
+   "id": "w_1slot",
+   "name": "N60P 单座炮车",
+   "size": 1,
+   "weight": 495,
+   "cost": 550,
+   "stock": 1,
+   "role": "combat",
+   "note": "轻型防崩板，本节减伤6%。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 6
+  },
+  {
+   "id": "w_2slot",
+   "name": "N60P2 双座炮车",
+   "size": 1,
+   "weight": 945,
+   "cost": 1050,
+   "stock": 1,
+   "role": "combat",
+   "note": "两侧加固板，本节减伤9%。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 9
+  },
+  {
+   "id": "w_3slot",
+   "name": "N70P3 三座炮车",
+   "size": 1,
+   "weight": 1575,
+   "cost": 1500,
+   "stock": 3,
+   "role": "combat",
+   "note": "重型承载板，本节减伤12%。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 12
+  },
+  {
+   "id": "w_repair",
+   "name": "JY18 抢修车",
+   "size": 1,
+   "weight": 1500,
+   "cost": 900,
+   "stock": 2,
+   "role": "support",
+   "note": "抢修，1至3舱共8/12/14点每秒，先救任务车",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_coal",
+   "name": "MS18 小煤水车",
+   "size": 1,
+   "weight": 620,
+   "cost": 120,
+   "stock": 1,
+   "role": "supply",
+   "note": "战时改装为吸附滤油箱，供内燃组",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 3,
+   "rate": 0.11,
+   "feeds": "oil"
+  },
+  {
+   "id": "w_tender",
+   "name": "MS32 干线煤水车",
+   "size": 1,
+   "weight": 1090,
+   "cost": 235,
+   "stock": 1,
+   "role": "supply",
+   "note": "改为清洁油柜，供内燃组",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 8,
+   "rate": 0.08,
+   "feeds": "oil"
+  },
+  {
+   "id": "w_condense",
+   "name": "MS36 冷凝煤水车",
+   "size": 1,
+   "weight": 1380,
+   "cost": 370,
+   "stock": 2,
+   "role": "supply",
+   "note": "改为冷却回流柜，供内燃组",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 10,
+   "rate": 0.22,
+   "feeds": "oil"
+  },
+  {
+   "id": "w_diesel",
+   "name": "G40J 短供油车",
+   "size": 1,
+   "weight": 710,
+   "cost": 140,
+   "stock": 1,
+   "role": "supply",
+   "note": "短供油，有限储备",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 4,
+   "rate": 0.12,
+   "feeds": "oil"
+  },
+  {
+   "id": "w_bowser",
+   "name": "G60J 长供油车",
+   "size": 1,
+   "weight": 1290,
+   "cost": 260,
+   "stock": 1,
+   "role": "supply",
+   "note": "长供油，低速转移",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 12,
+   "rate": 0.09,
+   "feeds": "oil"
+  },
+  {
+   "id": "w_pump",
+   "name": "G70B 双罐泵车",
+   "size": 1,
+   "weight": 1060,
+   "cost": 320,
+   "stock": 2,
+   "role": "supply",
+   "note": "双罐快速输油",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 7,
+   "rate": 0.28,
+   "feeds": "oil"
+  },
+  {
+   "id": "w_generator",
+   "name": "KD25 发电车",
+   "size": 1,
+   "weight": 810,
+   "cost": 170,
+   "stock": 1,
+   "role": "supply",
+   "note": "独立柴油发电舱，供电池和辅机，容量有限",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 5,
+   "rate": 0.13,
+   "feeds": "elec"
+  },
+  {
+   "id": "w_battery",
+   "name": "XD22 蓄电车",
+   "size": 1,
+   "weight": 1120,
+   "cost": 290,
+   "stock": 1,
+   "role": "supply",
+   "note": "快速补电，受可用空间限制",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 6,
+   "rate": 0.3,
+   "feeds": "elec"
+  },
+  {
+   "id": "w_turbine",
+   "name": "KD25S 双机电源车",
+   "size": 1,
+   "weight": 1490,
+   "cost": 410,
+   "stock": 2,
+   "role": "supply",
+   "note": "大容量双机电源，受母线限流",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 12,
+   "rate": 0.18,
+   "feeds": "elec"
+  },
+  {
+   "id": "w_grain",
+   "name": "L18 粮食漏斗车",
+   "size": 1,
+   "weight": 1150,
+   "cost": 80,
+   "stock": 1,
+   "role": "freight",
+   "note": "承运舱，面值 $360，按合同共用保额",
+   "gun": false,
+   "reward": 360,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_timber",
+   "name": "N17M 原木平车",
+   "size": 1,
+   "weight": 1320,
+   "cost": 95,
+   "stock": 1,
+   "role": "freight",
+   "note": "承运舱，面值 $400，按合同共用保额",
+   "gun": false,
+   "reward": 400,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_ore",
+   "name": "C70 矿石敞车",
+   "size": 1,
+   "weight": 1820,
+   "cost": 120,
+   "stock": 1,
+   "role": "freight",
+   "note": "承运舱，面值 $490，按合同共用保额",
+   "gun": false,
+   "reward": 490,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_steel",
+   "name": "N70J 钢卷平车",
+   "size": 1,
+   "weight": 1680,
+   "cost": 145,
+   "stock": 1,
+   "role": "freight",
+   "note": "承运舱，面值 $535，按合同共用保额",
+   "gun": false,
+   "reward": 535,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_reefer",
+   "name": "B23 冷藏车",
+   "size": 1,
+   "weight": 1160,
+   "cost": 175,
+   "stock": 2,
+   "role": "freight",
+   "note": "承运舱，面值 $580，按合同共用保额",
+   "gun": false,
+   "reward": 580,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_cement",
+   "name": "U60 水泥罐车",
+   "size": 1,
+   "weight": 1570,
+   "cost": 135,
+   "stock": 1,
+   "role": "freight",
+   "note": "承运舱，面值 $510，按合同共用保额",
+   "gun": false,
+   "reward": 510,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_pipe",
+   "name": "N60G 钢管平车",
+   "size": 1,
+   "weight": 1440,
+   "cost": 110,
+   "stock": 1,
+   "role": "freight",
+   "note": "承运舱，面值 $450，按合同共用保额",
+   "gun": false,
+   "reward": 450,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_mail",
+   "name": "UZ25 邮政车",
+   "size": 1,
+   "weight": 760,
+   "cost": 65,
+   "stock": 1,
+   "role": "freight",
+   "note": "承运舱，面值 $295，按合同共用保额",
+   "gun": false,
+   "reward": 295,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_transformer",
+   "name": "D32 变压器凹底车",
+   "size": 1,
+   "weight": 2280,
+   "cost": 230,
+   "stock": 2,
+   "role": "freight",
+   "note": "承运舱，面值 $800，按合同共用保额",
+   "gun": false,
+   "reward": 800,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_parcel",
+   "name": "XL25 快件行李车",
+   "size": 1,
+   "weight": 610,
+   "cost": 90,
+   "stock": 1,
+   "role": "bounty",
+   "note": "赏金舱，面值 $380，按合同共用保额",
+   "gun": false,
+   "reward": 380,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_milk",
+   "name": "G18R 鲜奶罐车",
+   "size": 1,
+   "weight": 830,
+   "cost": 115,
+   "stock": 1,
+   "role": "bounty",
+   "note": "赏金舱，面值 $480，按合同共用保额",
+   "gun": false,
+   "reward": 480,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_fruit",
+   "name": "P64F 鲜果通风车",
+   "size": 1,
+   "weight": 750,
+   "cost": 95,
+   "stock": 1,
+   "role": "bounty",
+   "note": "赏金舱，面值 $455，按合同共用保额",
+   "gun": false,
+   "reward": 455,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_textile",
+   "name": "N60B 篷布平车",
+   "size": 1,
+   "weight": 940,
+   "cost": 140,
+   "stock": 1,
+   "role": "bounty",
+   "note": "赏金舱，面值 $525，按合同共用保额",
+   "gun": false,
+   "reward": 525,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_copper",
+   "name": "N60D 电缆盘车",
+   "size": 1,
+   "weight": 1370,
+   "cost": 235,
+   "stock": 2,
+   "role": "bounty",
+   "note": "赏金舱，面值 $750，按合同共用保额",
+   "gun": false,
+   "reward": 750,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_glass",
+   "name": "N60L 玻璃架车",
+   "size": 1,
+   "weight": 995,
+   "cost": 170,
+   "stock": 1,
+   "role": "bounty",
+   "note": "赏金舱，面值 $725，按合同共用保额",
+   "gun": false,
+   "reward": 725,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_vehicle",
+   "name": "JSQ6 双层载车",
+   "size": 1,
+   "weight": 1560,
+   "cost": 260,
+   "stock": 2,
+   "role": "bounty",
+   "note": "赏金舱，面值 $870，按合同共用保额",
+   "gun": false,
+   "reward": 870,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_container",
+   "name": "NX70 集装箱平车",
+   "size": 1,
+   "weight": 1650,
+   "cost": 215,
+   "stock": 1,
+   "role": "bounty",
+   "note": "赏金舱，面值 $770，按合同共用保额",
+   "gun": false,
+   "reward": 770,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_vault",
+   "name": "P70Y 贵货押运车",
+   "size": 1,
+   "weight": 1460,
+   "cost": 410,
+   "stock": 2,
+   "role": "bounty",
+   "note": "赏金舱，面值 $1090，按合同共用保额",
+   "gun": false,
+   "reward": 1090,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_workshop",
+   "name": "XL22J 随车检修车",
+   "size": 1,
+   "weight": 1330,
+   "cost": 660,
+   "stock": 1,
+   "role": "special",
+   "note": "低速检修，全列最多另加5点每秒",
+   "gun": false,
+   "reward": 0,
+   "power": 5,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_crane",
+   "name": "NS160G 救援吊车",
+   "size": 1,
+   "weight": 1450,
+   "cost": 380,
+   "stock": 1,
+   "role": "special",
+   "note": "接车上限增加10，场站限速优先",
+   "gun": false,
+   "reward": 0,
+   "power": 10,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_medic",
+   "name": "WS25 卫生车",
+   "size": 1,
+   "weight": 850,
+   "cost": 200,
+   "stock": 1,
+   "role": "special",
+   "note": "抢修任务客车，全列每秒最多4点",
+   "gun": false,
+   "reward": 0,
+   "power": 4,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_tractor",
+   "name": "DL12 补机车",
+   "size": 1,
+   "weight": 960,
+   "cost": 420,
+   "stock": 1,
+   "role": "special",
+   "note": "低速补机，取全组最强一台，计耗能",
+   "gun": false,
+   "reward": 0,
+   "power": 2000,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_brake",
+   "name": "S12Z 制动守车",
+   "size": 1,
+   "weight": 610,
+   "cost": 210,
+   "stock": 1,
+   "role": "special",
+   "note": "制动助力，取最强一套",
+   "gun": false,
+   "reward": 0,
+   "power": 25,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_radio",
+   "name": "TX25 通信车",
+   "size": 1,
+   "weight": 790,
+   "cost": 240,
+   "stock": 2,
+   "role": "special",
+   "note": "通信联控，不叠加",
+   "gun": false,
+   "reward": 0,
+   "power": 80,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_scout",
+   "name": "GJ22 轨检车",
+   "size": 1,
+   "weight": 660,
+   "cost": 160,
+   "stock": 1,
+   "role": "special",
+   "note": "轨检预警，不叠加",
+   "gun": false,
+   "reward": 0,
+   "power": 40,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_depot",
+   "name": "P70 备件棚车",
+   "size": 1,
+   "weight": 1130,
+   "cost": 140,
+   "stock": 1,
+   "role": "special",
+   "note": "备件回收，单次奖励只结算一次",
+   "gun": false,
+   "reward": 0,
+   "power": 200,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_recovery",
+   "name": "N17J 救援平车",
+   "size": 1,
+   "weight": 1230,
+   "cost": 460,
+   "stock": 2,
+   "role": "special",
+   "note": "半血紧急抢修，全组一次",
+   "gun": false,
+   "reward": 0,
+   "power": 60,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": ""
+  },
+  {
+   "id": "w_guard",
+   "name": "PL11 轻甲单座",
+   "size": 1,
+   "weight": 432,
+   "cost": 600,
+   "stock": 1,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤12%，同节取最高。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 12
+  },
+  {
+   "id": "w_escort",
+   "name": "PL21 中甲单座",
+   "size": 1,
+   "weight": 544,
+   "cost": 710,
+   "stock": 1,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤20%，同节取最高。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 20
+  },
+  {
+   "id": "w_citadel",
+   "name": "PL31 重甲单座",
+   "size": 1,
+   "weight": 792,
+   "cost": 920,
+   "stock": 2,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤36%，同节取最高。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 36
+  },
+  {
+   "id": "w_twin",
+   "name": "PL12 轻甲双座",
+   "size": 1,
+   "weight": 842,
+   "cost": 1120,
+   "stock": 1,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤14%，同节取最高。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 14
+  },
+  {
+   "id": "w_bastion",
+   "name": "PL32 重甲双座",
+   "size": 1,
+   "weight": 1102,
+   "cost": 1270,
+   "stock": 2,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤30%，同节取最高。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 30
+  },
+  {
+   "id": "w_line",
+   "name": "PL13 轻甲三座",
+   "size": 1,
+   "weight": 1242,
+   "cost": 1190,
+   "stock": 1,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤17%，同节取最高。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 17
+  },
+  {
+   "id": "w_shield",
+   "name": "PL40 装甲隔离车",
+   "size": 1,
+   "weight": 418,
+   "cost": 390,
+   "stock": 1,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤42%，同节取最高，邻节保护18%。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 42,
+   "shield": 18
+  },
+  {
+   "id": "w_command",
+   "name": "PL50 装甲指挥车",
+   "size": 1,
+   "weight": 684,
+   "cost": 990,
+   "stock": 2,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤24%，同节取最高，邻节保护12%。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 24,
+   "shield": 12
+  },
+  {
+   "id": "w_fort",
+   "name": "PL33 重甲三座",
+   "size": 1,
+   "weight": 1503,
+   "cost": 1350,
+   "stock": 2,
+   "role": "armor",
+   "note": "拆取装甲，本节减伤38%，同节取最高。仅护板，不产生额外炮位",
+   "gun": false,
+   "reward": 0,
+   "power": 0,
+   "capacity": 0,
+   "rate": 0,
+   "feeds": "",
+   "armor": 38
+  }
+ ]
+}

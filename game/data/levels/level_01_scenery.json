@@ -1,0 +1,1485 @@
+{
+  "items": [
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6197.4,
+      "y": 59.9,
+      "scale": 0.882,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7499.0,
+      "y": 64.3,
+      "scale": 0.981,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5617.7,
+      "y": 65.4,
+      "scale": 0.886,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 4553.8,
+      "y": 67.0,
+      "scale": 1.072,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 426.3,
+      "y": 69.1,
+      "scale": 0.913,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8990.4,
+      "y": 69.5,
+      "scale": 0.99,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6461.3,
+      "y": 70.7,
+      "scale": 0.953,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 4806.7,
+      "y": 71.5,
+      "scale": 1.012,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 7994.3,
+      "y": 71.7,
+      "scale": 1.04,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 2684.9,
+      "y": 73.1,
+      "scale": 1.095,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 833.3,
+      "y": 73.2,
+      "scale": 0.896,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1860.2,
+      "y": 73.3,
+      "scale": 0.975,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 3994.1,
+      "y": 73.7,
+      "scale": 1.034,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5422.8,
+      "y": 76.5,
+      "scale": 0.976,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6694.5,
+      "y": 77.4,
+      "scale": 0.954,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 2919.2,
+      "y": 80.0,
+      "scale": 0.899,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 2052.7,
+      "y": 80.8,
+      "scale": 0.928,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 206.5,
+      "y": 82.2,
+      "scale": 1.066,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8126.0,
+      "y": 82.8,
+      "scale": 1.021,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 8538.5,
+      "y": 83.5,
+      "scale": 0.975,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 9202.0,
+      "y": 84.5,
+      "scale": 0.974,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 6933.3,
+      "y": 84.6,
+      "scale": 1.054,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5835.1,
+      "y": 88.2,
+      "scale": 1.099,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 8389.1,
+      "y": 89.0,
+      "scale": 0.999,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6293.4,
+      "y": 89.1,
+      "scale": 1.033,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 4406.8,
+      "y": 91.3,
+      "scale": 1.003,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1457.1,
+      "y": 91.8,
+      "scale": 0.961,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 4205.2,
+      "y": 92.8,
+      "scale": 0.993,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 6082.4,
+      "y": 93.5,
+      "scale": 1.07,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5048.8,
+      "y": 94.1,
+      "scale": 1.09,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5237.0,
+      "y": 96.1,
+      "scale": 0.912,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8803.5,
+      "y": 96.7,
+      "scale": 0.991,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2451.0,
+      "y": 98.7,
+      "scale": 0.976,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1078.5,
+      "y": 99.6,
+      "scale": 0.998,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 1740.0,
+      "y": 101.0,
+      "scale": 0.92,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2285.3,
+      "y": 101.3,
+      "scale": 0.98,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7717.6,
+      "y": 103.2,
+      "scale": 0.928,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7295.0,
+      "y": 104.0,
+      "scale": 0.928,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3794.5,
+      "y": 104.6,
+      "scale": 1.0,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 3199.5,
+      "y": 112.0,
+      "scale": 0.976,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 678.2,
+      "y": 129.0,
+      "scale": 0.883,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_barracks_concrete",
+      "x": 9320,
+      "y": 130,
+      "scale": 0.98,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 9560,
+      "y": 135,
+      "scale": 0.95,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1228.5,
+      "y": 153.6,
+      "scale": 1.032,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6167.6,
+      "y": 156.5,
+      "scale": 1.012,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3304.1,
+      "y": 164.8,
+      "scale": 0.922,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1004.1,
+      "y": 169.7,
+      "scale": 0.982,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3131.5,
+      "y": 183.6,
+      "scale": 0.888,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 3005.6,
+      "y": 190.8,
+      "scale": 0.922,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 6280.5,
+      "y": 198.5,
+      "scale": 0.992,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 752.6,
+      "y": 200.5,
+      "scale": 1.036,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 853.0,
+      "y": 203.1,
+      "scale": 0.881,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 3410,
+      "y": 210,
+      "scale": 1.073,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1097.5,
+      "y": 212.4,
+      "scale": 1.039,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8283.5,
+      "y": 236.5,
+      "scale": 0.925,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3243.0,
+      "y": 240.0,
+      "scale": 0.96,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 6062.2,
+      "y": 247.9,
+      "scale": 0.966,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 8384.8,
+      "y": 262.9,
+      "scale": 0.979,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1015.8,
+      "y": 267.2,
+      "scale": 1.026,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 127.8,
+      "y": 274.2,
+      "scale": 0.92,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 916.9,
+      "y": 274.8,
+      "scale": 0.98,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_depot",
+      "x": 290,
+      "y": 275,
+      "scale": 1.0,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3052.1,
+      "y": 277.0,
+      "scale": 0.922,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 3148.5,
+      "y": 279.4,
+      "scale": 0.92,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_fortress_gate",
+      "x": 9060.0,
+      "y": 290.0,
+      "scale": 1.0,
+      "flip_h": false,
+      "z_override": 66,
+      "allow_overlap": true
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6171.7,
+      "y": 296.4,
+      "scale": 0.887,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 738.0,
+      "y": 307.0,
+      "scale": 1.028,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 3310.5,
+      "y": 310.6,
+      "scale": 1.024,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 5833.9,
+      "y": 326.1,
+      "scale": 0.948,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6005.5,
+      "y": 326.7,
+      "scale": 1.045,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1556.4,
+      "y": 333.6,
+      "scale": 0.897,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2612.0,
+      "y": 346.6,
+      "scale": 0.988,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2730.4,
+      "y": 347.1,
+      "scale": 0.889,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_depot",
+      "x": 4340,
+      "y": 355,
+      "scale": 0.94,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3208.1,
+      "y": 355.2,
+      "scale": 1.046,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1262.8,
+      "y": 356.1,
+      "scale": 1.023,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6097.0,
+      "y": 360.0,
+      "scale": 0.906,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8362.3,
+      "y": 361.4,
+      "scale": 0.886,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5641.9,
+      "y": 362.7,
+      "scale": 0.993,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_barracks_concrete",
+      "x": 7920,
+      "y": 380,
+      "scale": 0.94,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 5933.5,
+      "y": 393.3,
+      "scale": 0.987,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 7040,
+      "y": 395,
+      "scale": 0.95,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1168.4,
+      "y": 397.3,
+      "scale": 1.028,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1475.0,
+      "y": 400.9,
+      "scale": 0.965,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 5738.3,
+      "y": 405.7,
+      "scale": 0.932,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_barracks_concrete",
+      "x": 6740,
+      "y": 430,
+      "scale": 0.94,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5839.9,
+      "y": 434.4,
+      "scale": 0.896,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 4614.3,
+      "y": 438.6,
+      "scale": 0.986,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 2600.0,
+      "y": 448.6,
+      "scale": 0.864,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_depot",
+      "x": 9360,
+      "y": 455,
+      "scale": 0.95,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6006.4,
+      "y": 457.5,
+      "scale": 1.079,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 4020,
+      "y": 460,
+      "scale": 1.051,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_depot",
+      "x": 6440,
+      "y": 470,
+      "scale": 0.98,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1573.9,
+      "y": 470.8,
+      "scale": 0.938,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5658.3,
+      "y": 471.7,
+      "scale": 0.89,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 4716.4,
+      "y": 488.2,
+      "scale": 1.003,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_barracks_concrete",
+      "x": 4120,
+      "y": 520,
+      "scale": 0.92,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 7434.8,
+      "y": 535.1,
+      "scale": 0.952,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 4608.9,
+      "y": 538.6,
+      "scale": 0.947,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 2790,
+      "y": 560,
+      "scale": 0.94,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1990.9,
+      "y": 566.2,
+      "scale": 1.052,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 3179.7,
+      "y": 569.9,
+      "scale": 0.908,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tankfarm",
+      "x": 9480,
+      "y": 590,
+      "scale": 0.96,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3079.4,
+      "y": 591.4,
+      "scale": 0.912,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tankfarm",
+      "x": 9160,
+      "y": 595,
+      "scale": 0.98,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 4327.3,
+      "y": 595.3,
+      "scale": 0.99,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7512.2,
+      "y": 606.9,
+      "scale": 1.039,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2082.8,
+      "y": 607.4,
+      "scale": 0.954,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 5060,
+      "y": 610,
+      "scale": 1.045,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_barracks_concrete",
+      "x": 160,
+      "y": 625,
+      "scale": 0.96,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_airstrip_hangar",
+      "x": 6437.0,
+      "y": 632.0,
+      "scale": 0.98,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 405,
+      "y": 635,
+      "scale": 0.96,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 2001.1,
+      "y": 676.7,
+      "scale": 0.891,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 4880,
+      "y": 680,
+      "scale": 1.007,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 5280,
+      "y": 680,
+      "scale": 0.995,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 3460,
+      "y": 680,
+      "scale": 1.025,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3065.0,
+      "y": 699.5,
+      "scale": 0.903,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1129.8,
+      "y": 700.4,
+      "scale": 0.876,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7535.9,
+      "y": 704.4,
+      "scale": 1.049,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_depot",
+      "x": 7020,
+      "y": 710,
+      "scale": 0.96,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 4253.8,
+      "y": 710.0,
+      "scale": 1.041,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 1337.8,
+      "y": 729.2,
+      "scale": 0.95,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_depot",
+      "x": 8150,
+      "y": 755,
+      "scale": 0.96,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_house_terracotta",
+      "x": 6080,
+      "y": 770,
+      "scale": 0.92,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_barracks_concrete",
+      "x": 1541.6,
+      "y": 770.7,
+      "scale": 0.92,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 4090,
+      "y": 780,
+      "scale": 1.116,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1250.9,
+      "y": 789.9,
+      "scale": 1.021,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 4441.7,
+      "y": 804.3,
+      "scale": 0.928,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1141.8,
+      "y": 806.2,
+      "scale": 0.904,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 4920,
+      "y": 920,
+      "scale": 1.118,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 5390,
+      "y": 930,
+      "scale": 1.117,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 5140,
+      "y": 990,
+      "scale": 1.076,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 7730.4,
+      "y": 1002.2,
+      "scale": 0.985,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2649.5,
+      "y": 1010.5,
+      "scale": 0.94,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7626.2,
+      "y": 1017.0,
+      "scale": 0.918,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5835.6,
+      "y": 1018.3,
+      "scale": 0.913,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7007.5,
+      "y": 1020.0,
+      "scale": 0.959,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 6674.6,
+      "y": 1020.1,
+      "scale": 1.014,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7160.2,
+      "y": 1024.2,
+      "scale": 0.916,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2849.4,
+      "y": 1026.8,
+      "scale": 1.06,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6773.2,
+      "y": 1043.5,
+      "scale": 0.986,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8451.3,
+      "y": 1049.9,
+      "scale": 0.96,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_rock_outcrop",
+      "x": 4160,
+      "y": 1050,
+      "scale": 0.997,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 6876.2,
+      "y": 1053.3,
+      "scale": 0.902,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 7084.0,
+      "y": 1082.6,
+      "scale": 1.064,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7806.8,
+      "y": 1092.0,
+      "scale": 1.049,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2450.9,
+      "y": 1094.4,
+      "scale": 1.0,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 3747.3,
+      "y": 1096.2,
+      "scale": 0.907,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1655.6,
+      "y": 1100.4,
+      "scale": 1.075,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1036.8,
+      "y": 1100.7,
+      "scale": 0.999,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 1835.3,
+      "y": 1101.0,
+      "scale": 0.9,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1263.2,
+      "y": 1102.1,
+      "scale": 0.974,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8812.8,
+      "y": 1102.1,
+      "scale": 0.964,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 5650.7,
+      "y": 1102.6,
+      "scale": 0.948,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6447.6,
+      "y": 1104.0,
+      "scale": 0.903,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 1419.6,
+      "y": 1104.1,
+      "scale": 0.968,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 5040.5,
+      "y": 1104.7,
+      "scale": 0.888,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 7500.8,
+      "y": 1105.5,
+      "scale": 1.017,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_depot",
+      "x": 3329.2,
+      "y": 1107.2,
+      "scale": 0.92,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5455.0,
+      "y": 1108.6,
+      "scale": 0.943,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8541.0,
+      "y": 1108.6,
+      "scale": 0.996,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8659.9,
+      "y": 1108.6,
+      "scale": 0.872,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 8364.6,
+      "y": 1109.9,
+      "scale": 0.979,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 4605.2,
+      "y": 1110.6,
+      "scale": 0.959,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5886.6,
+      "y": 1111.1,
+      "scale": 0.982,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 4779.6,
+      "y": 1111.6,
+      "scale": 0.904,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 769.9,
+      "y": 1112.6,
+      "scale": 0.918,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3579.9,
+      "y": 1112.7,
+      "scale": 0.974,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 423.2,
+      "y": 1113.2,
+      "scale": 0.973,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 5264.0,
+      "y": 1114.9,
+      "scale": 0.914,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6048.7,
+      "y": 1117.0,
+      "scale": 1.008,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6959.1,
+      "y": 1117.5,
+      "scale": 1.063,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6645.1,
+      "y": 1119.8,
+      "scale": 0.971,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2667.6,
+      "y": 1120.5,
+      "scale": 0.946,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 5787.0,
+      "y": 1120.8,
+      "scale": 0.864,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2311.3,
+      "y": 1121.5,
+      "scale": 1.055,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 8178.8,
+      "y": 1121.5,
+      "scale": 0.979,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 7988.0,
+      "y": 1122.8,
+      "scale": 1.062,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 203.6,
+      "y": 1124.0,
+      "scale": 1.049,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 7697.8,
+      "y": 1124.2,
+      "scale": 1.1,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 4364.1,
+      "y": 1125.8,
+      "scale": 0.907,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 2092.2,
+      "y": 1133.5,
+      "scale": 0.901,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 3117.2,
+      "y": 1135.1,
+      "scale": 0.897,
+      "flip_h": true,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_broadleaf_grove",
+      "x": 6297.5,
+      "y": 1135.3,
+      "scale": 1.039,
+      "flip_h": false,
+      "z_override": -1
+    },
+    {
+      "prop_id": "prop_tree_cluster",
+      "x": 2789.1,
+      "y": 1136.3,
+      "scale": 0.895,
+      "flip_h": false,
+      "z_override": -1
+    }
+  ]
+}

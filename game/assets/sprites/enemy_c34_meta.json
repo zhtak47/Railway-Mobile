@@ -1,0 +1,41 @@
+{
+  "id": "enemy_c34",
+  "source_model": "procedural:enemy_c34",
+  "livery": "JP",
+  "directions": 32,
+  "grid": [
+    8,
+    4
+  ],
+  "portrait_rect": [
+    20,
+    44,
+    111,
+    80
+  ],
+  "cell_size": [
+    160,
+    160
+  ],
+  "anchor": [
+    80,
+    80
+  ],
+  "ortho_scale": 9.5808,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "enemy_c34_body.png",
+  "shadow_sheet": "enemy_c34_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset, Phase C).",
+  "animation": {
+    "pivot": [
+      -4.593,
+      0.0
+    ],
+    "muzzle": 58.534,
+    "dual": false,
+    "twin": false,
+    "file": "enemy_c34_parts.png"
+  }
+}

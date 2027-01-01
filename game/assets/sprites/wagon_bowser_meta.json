@@ -1,0 +1,24 @@
+{
+  "id": "wagon_bowser",
+  "source_model": "procedural:wagon_bowser",
+  "directions": 64,
+  "grid": [
+    8,
+    8
+  ],
+  "cell_size": [
+    192,
+    192
+  ],
+  "anchor": [
+    96,
+    96
+  ],
+  "ortho_scale": 11.5,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "wagon_bowser_body.png",
+  "shadow_sheet": "wagon_bowser_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural wagon, project asset."
+}

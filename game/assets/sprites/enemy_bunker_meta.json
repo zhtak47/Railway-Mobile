@@ -1,0 +1,41 @@
+{
+  "id": "enemy_bunker",
+  "source_model": "procedural:enemy_bunker",
+  "livery": "US",
+  "directions": 1,
+  "grid": [
+    1,
+    1
+  ],
+  "portrait_rect": [
+    17,
+    24,
+    78,
+    63
+  ],
+  "cell_size": [
+    112,
+    112
+  ],
+  "anchor": [
+    56,
+    56
+  ],
+  "ortho_scale": 6.7066,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "enemy_bunker_body.png",
+  "shadow_sheet": "enemy_bunker_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset, Phase C).",
+  "animation": {
+    "pivot": [
+      0.401,
+      0.0
+    ],
+    "muzzle": 38.178,
+    "dual": false,
+    "twin": false,
+    "file": "enemy_bunker_parts.png"
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "sounds": {
+    "menu_theme": {
+      "path": "res://assets/audio/before_departure.ogg",
+      "loop": true,
+      "volume_db": -5.0,
+      "usage": "《出库前》主菜单与整备库共用主题曲",
+      "license": "项目原创配乐，含 VSCO 2 Community Edition（CC0 1.0）采样"
+    },
+    "battle_theme": {
+      "path": "res://assets/audio/break_blockade.ogg",
+      "loop": true,
+      "volume_db": -4.5,
+      "usage": "《冲过封锁线》第一关、联运与地图编辑器战斗曲",
+      "license": "项目原创配乐，含 VSCO 2 Community Edition（CC0 1.0）采样"
+    },
+    "salt_battle_theme": {
+      "path": "res://assets/audio/on_schedule.ogg",
+      "loop": true,
+      "volume_db": -4.5,
+      "usage": "《为准点而战》第二关战斗曲",
+      "license": "项目原创配乐，含 VSCO 2 Community Edition（CC0 1.0）采样"
+    },
+    "victory_theme": {
+      "path": "res://assets/audio/victory_whistle.ogg",
+      "loop": true,
+      "volume_db": -5.0,
+      "usage": "《汽笛报捷》胜利结算曲",
+      "license": "项目原创配乐，含 VSCO 2 Community Edition（CC0 1.0）采样"
+    },
+    "train_steam_startup": {
+      "path": "res://assets/audio/train_steam_startup.mp3",
+      "loop": false,
+      "volume_db": -10.0,
+      "usage": "蒸汽机车起步排气",
+      "license": "CC0 1.0"
+    },
+    "train_diesel_loop": {
+      "path": "res://assets/audio/train_diesel_loop.mp3",
+      "loop": true,
+      "volume_db": -8.0,
+      "usage": "机车发动机持续怠速循环",
+      "license": "CC BY 4.0"
+    },
+    "train_carriage_loop": {
+      "path": "res://assets/audio/train_carriage_loop.mp3",
+      "loop": true,
+      "volume_db": -9.0,
+      "usage": "车厢随车运行轮轨循环",
+      "license": "CC0 1.0"
+    },
+    "train_curve_squeal": {
+      "path": "res://assets/audio/train_curve_squeal.mp3",
+      "loop": true,
+      "volume_db": -10.0,
+      "usage": "弯道轮缘摩擦循环",
+      "license": "CC0 1.0"
+    },
+    "train_whistle": {
+      "path": "res://assets/audio/train_whistle.wav",
+      "loop": false,
+      "volume_db": -3.0,
+      "usage": "发车/靠站汽笛",
+      "license": "CC BY 3.0"
+    },
+    "train_steam_puff": {
+      "path": "res://assets/audio/train_steam_puff.wav",
+      "loop": false,
+      "volume_db": -6.0,
+      "usage": "蒸汽排气/刹车放气",
+      "license": "CC BY 3.0"
+    },
+    "switch_throw": {
+      "path": "res://assets/audio/switch_throw.ogg",
+      "loop": false,
+      "volume_db": -4.0,
+      "usage": "道岔钢轨拨动",
+      "license": "CC0 1.0"
+    },
+    "couple_clank": {
+      "path": "res://assets/audio/couple_clank.ogg",
+      "loop": false,
+      "volume_db": -2.0,
+      "usage": "车钩重金属接挂",
+      "license": "CC0 1.0"
+    },
+    "armor_hit": {
+      "path": "res://assets/audio/armor_hit.ogg",
+      "loop": false,
+      "volume_db": -7.0,
+      "usage": "车厢装甲受击",
+      "license": "CC0 1.0"
+    },
+    "crossing_bell": {
+      "path": "res://assets/audio/crossing_bell.wav",
+      "loop": false,
+      "volume_db": -4.0,
+      "usage": "道口警铃",
+      "license": "CC0 1.0"
+    },
+    "explosion_heavy": {
+      "path": "res://assets/audio/explosion_heavy.wav",
+      "loop": false,
+      "volume_db": -6.0,
+      "usage": "目标击毁爆炸",
+      "license": "CC BY 3.0"
+    },
+    "cannon_fire": {
+      "path": "res://assets/audio/cannon_fire.wav",
+      "loop": false,
+      "volume_db": -7.0,
+      "usage": "主炮开火/重击",
+      "license": "CC BY 3.0"
+    },
+    "enemy_plane_pass": {
+      "path": "res://assets/audio/enemy_plane_pass.wav",
+      "loop": false,
+      "volume_db": -5.0,
+      "usage": "掠袭螺旋桨战机引擎",
+      "license": "CC BY 3.0"
+    },
+    "enemy_engine_loop": {
+      "path": "res://assets/audio/enemy_engine_loop.wav",
+      "loop": true,
+      "volume_db": -10.0,
+      "usage": "敌方重型地面车辆循环",
+      "license": "CC BY 3.0"
+    },
+    "cargo_strike": {
+      "path": "res://assets/audio/cargo_strike.wav",
+      "loop": false,
+      "volume_db": -2,
+      "usage": "任务车碰撞",
+      "license": "原创合成"
+    },
+    "near_ally": {
+      "path": "res://assets/audio/near_ally.wav",
+      "loop": false,
+      "volume_db": -11,
+      "usage": "近处友方交火",
+      "license": "原创合成",
+      "variants": [
+        "res://assets/audio/near_ally_b.wav",
+        "res://assets/audio/near_ally_c.wav"
+      ]
+    },
+    "near_enemy": {
+      "path": "res://assets/audio/near_enemy.wav",
+      "loop": false,
+      "volume_db": -8,
+      "usage": "近处敌方交火",
+      "license": "原创合成",
+      "variants": [
+        "res://assets/audio/near_enemy_b.wav",
+        "res://assets/audio/near_enemy_c.wav"
+      ]
+    },
+    "deck_hit": {
+      "path": "res://assets/audio/deck_hit.wav",
+      "loop": false,
+      "volume_db": -9,
+      "usage": "桥面震响",
+      "license": "原创合成"
+    },
+    "earth_hit": {
+      "path": "res://assets/audio/earth_hit.wav",
+      "loop": false,
+      "volume_db": -10,
+      "usage": "地面闷响",
+      "license": "原创合成"
+    },
+    "water_hit": {
+      "path": "res://assets/audio/water_hit.wav",
+      "loop": false,
+      "volume_db": -8,
+      "usage": "河面水花",
+      "license": "原创合成"
+    },
+    "buffer_thud": {
+      "path": "res://assets/audio/buffer_thud.wav",
+      "loop": false,
+      "volume_db": -6,
+      "usage": "接挂与止挡缓冲",
+      "license": "原创合成"
+    },
+    "far_exchange": {
+      "path": "res://assets/audio/far_exchange.wav",
+      "loop": false,
+      "volume_db": -20,
+      "usage": "可见远景交火余响",
+      "license": "原创合成",
+      "variants": [
+        "res://assets/audio/far_exchange_b.wav",
+        "res://assets/audio/far_exchange_c.wav"
+      ]
+    },
+    "manual_main": {
+      "path": "res://assets/audio/manual_main.wav",
+      "loop": false,
+      "volume_db": -7,
+      "usage": "手动 · 标准",
+      "license": "原创合成",
+      "variants": [
+        "res://assets/audio/manual_main_b.wav"
+      ]
+    },
+    "manual_rapid": {
+      "path": "res://assets/audio/manual_rapid.wav",
+      "loop": false,
+      "volume_db": -10,
+      "usage": "手动 · 连发",
+      "license": "原创合成",
+      "variants": [
+        "res://assets/audio/manual_rapid_b.wav"
+      ]
+    },
+    "manual_pulse": {
+      "path": "res://assets/audio/manual_pulse.wav",
+      "loop": false,
+      "volume_db": -8,
+      "usage": "手动 · 脉冲",
+      "license": "原创合成",
+      "variants": [
+        "res://assets/audio/manual_pulse_b.wav"
+      ]
+    },
+    "manual_heavy": {
+      "path": "res://assets/audio/manual_heavy.wav",
+      "loop": false,
+      "volume_db": -6,
+      "usage": "手动 · 重型",
+      "license": "原创合成",
+      "variants": [
+        "res://assets/audio/manual_heavy_b.wav"
+      ]
+    },
+    "player_contact": {
+      "path": "res://assets/audio/player_contact.wav",
+      "loop": false,
+      "volume_db": -9,
+      "usage": "手动直接命中提示",
+      "license": "原创合成"
+    },
+    "structure_contact": {
+      "path": "res://assets/audio/structure_contact.wav",
+      "loop": false,
+      "volume_db": -11,
+      "usage": "建筑接触碎响",
+      "license": "原创合成"
+    }
+  }
+}

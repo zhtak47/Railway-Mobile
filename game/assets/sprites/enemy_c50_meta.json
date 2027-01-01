@@ -1,0 +1,35 @@
+{
+  "id": "enemy_c50",
+  "source_model": "procedural:enemy_c50",
+  "livery": "JP",
+  "directions": 32,
+  "grid": [
+    8,
+    4
+  ],
+  "portrait_rect": [
+    24,
+    12,
+    58,
+    90
+  ],
+  "cell_size": [
+    112,
+    112
+  ],
+  "anchor": [
+    56,
+    56
+  ],
+  "ortho_scale": 6.7066,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "enemy_c50_body.png",
+  "shadow_sheet": "enemy_c50_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset, Phase C).",
+  "animation": {
+    "propeller": true,
+    "file": "enemy_c50_parts.png"
+  }
+}

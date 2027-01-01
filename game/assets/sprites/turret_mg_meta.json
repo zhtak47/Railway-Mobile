@@ -1,0 +1,24 @@
+{
+  "id": "turret_mg",
+  "source_model": "procedural:turret_mg",
+  "directions": 32,
+  "grid": [
+    8,
+    4
+  ],
+  "cell_size": [
+    128,
+    128
+  ],
+  "anchor": [
+    64,
+    64
+  ],
+  "ortho_scale": 7.66,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "turret_mg_body.png",
+  "shadow_sheet": "turret_mg_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset)."
+}

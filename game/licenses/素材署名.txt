@@ -1,0 +1,55 @@
+﻿铁路战争 · 素材与许可
+
+游戏引擎 Godot 4.7.2。引擎与第三方许可详见本目录的 Godot-LICENSE.txt 和 Godot-COPYRIGHT.txt。
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+CC BY 3.0   https://creativecommons.org/licenses/by/3.0/
+CC0 1.0     https://creativecommons.org/publicdomain/zero/1.0/
+
+外部音频文件仅重命名，游戏内按场景调整音量、音高与循环。新增战斗音效由本项目合成。
+机车、车厢和场景使用本项目制作的模型、程序绘制与生成式图像。
+安装向导插画采用本项目的机车画面与生成式图像。图标为本项目绘制。试玩指南配图取自游戏实机。
+海津长编组的车身侧视、俯视与功能舱使用本项目制作的动车组图集，炮塔复用本作整备库与战场图集。
+
+主菜单与整备库主题曲《出库前》为本项目制作的原创配乐，使用生成式音乐素材、自编器乐声部和 VSCO 2 Community Edition 的 CC0 1.0 乐器采样。
+第一关战斗曲《冲过封锁线》为本项目原创配乐，含自编管弦乐声部和 VSCO 2 Community Edition 的 CC0 1.0 乐器采样。
+第二关战斗曲《为准点而战》为本项目原创配乐，使用生成式音乐素材、自编管弦乐声部和 VSCO 2 Community Edition 的 CC0 1.0 乐器采样。
+胜利结算曲《汽笛报捷》为本项目原创配乐，使用生成式音乐素材、自编管弦乐声部和 VSCO 2 Community Edition 的 CC0 1.0 乐器采样。
+https://github.com/sgossner/VSCO-2-CE/tree/52ceb8232052f43e60090dbdccc6eff7d0252ac2
+油罐车模型原始页面 https://vinish.dev/free-3d-models/freight-wagons#pressure-tank-car
+
+| 资产 | 用途 | 许可 | 署名与来源 | 改动说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| `mission_oil_tank` | 压力油罐车母模 | CC BY 4.0 | Pressure Tank Car by vinish.dev (https://vinish.dev/free-3d-models/freight-wagons) | 使用 Blender Cycles 工业做旧材质重着色并预渲染为 64 向 2D 图集与独立阴影层 |
+| `gravel_stones` / `rusty_metal_02` | 道砟、荒地与弹坑地表基底 | CC0 1.0 | Poly Haven (https://polyhaven.com/license) | 降饱和压暗并与程序化噪声混合裁切为无缝平铺贴图 |
+| 其余 11 件第一关单位图集（`assets/sprites/`） | 机车、战斗平车、客车、炮塔、敌军与暗堡 | 自研原创 | 本项目 `tools/blender_factorio_baker/procedural_models.py` 程序化构建并由 Blender 4.2 Cycles 烘焙 | — |
+| 5 件静态地图地标（`assets/props/`） | 补给仓库、立式油罐群、东北要塞拱门、野战机库、暗色林带簇 | 自研原创 | 本项目 `tools/blender_factorio_baker/bake_world_props.py` 程序化构建并由 Blender 4.2 Cycles 烘焙 | — |
+| 9 枚军工标记与准星图标（`assets/ui/`） | D/P/B 铆钉铭牌、黄铜道岔箭头、屏边预警箭头、火炮准星 | 自研原创 | 程序化超采样绘制 | — |
+| 本地文件 | 用途 | 许可 | 原作与署名 | 授权来源 |
+| :--- | :--- | :--- | :--- | :--- |
+| `train_steam_startup.mp3` | 蒸汽机车起步排气 | CC0 1.0 | relwin — Freesound - d_s478_startupchuff478.wav by relwin | https://freesound.org/people/relwin/sounds/686060/ |
+| `train_diesel_loop.mp3` | 机车发动机持续怠速循环 | CC BY 4.0 | WeenyBeany — Freesound - Diesel Locomotive V16 GE Engine Idling (Loop) by WeenyBeany | https://freesound.org/people/WeenyBeany/sounds/773336/ |
+| `train_carriage_loop.mp3` | 车厢随车运行轮轨循环 | CC0 1.0 | relwin — Freesound - d_s478_carriagenoise.wav by relwin | https://freesound.org/people/relwin/sounds/686056/ |
+| `train_curve_squeal.mp3` | 弯道轮缘摩擦循环 | CC0 1.0 | JotrainG — Freesound - Train Wheels Ringing Around Bend.wav by JotrainG | https://freesound.org/people/JotrainG/sounds/700035/ |
+| `train_whistle.wav` | 发车/靠站汽笛 | CC BY 3.0 | "Steam train station departure". Original "steam train horn 01.wav" by "eliasheuninck". Edited by "Wuzzy". License: Creative Commons Attribution 3.0 Unported. | https://raw.githubusercontent.com/OpenTTD/OpenSFX/5ad556bc777dc482b5998368a8e52fbe0f2d5837/src/opensfx.psfo |
+| `train_steam_puff.wav` | 蒸汽排气/刹车放气 | CC BY 3.0 | "Steam (of steam engine)". By Janis Lukss. License: Creative Commons Attribution 3.0 Unported. | https://raw.githubusercontent.com/OpenTTD/OpenSFX/5ad556bc777dc482b5998368a8e52fbe0f2d5837/src/opensfx.psfo |
+| `switch_throw.ogg` | 道岔钢轨拨动 | CC0 1.0 | Kenney — Impact Sounds / Audio/impactMetal_medium_001.ogg | https://kenney.nl/assets/impact-sounds |
+| `couple_clank.ogg` | 车钩重金属接挂 | CC0 1.0 | Kenney — Impact Sounds / Audio/impactMetal_heavy_002.ogg | https://kenney.nl/assets/impact-sounds |
+| `armor_hit.ogg` | 车厢装甲受击 | CC0 1.0 | Kenney — Impact Sounds / Audio/impactPlate_heavy_001.ogg | https://kenney.nl/assets/impact-sounds |
+| `crossing_bell.wav` | 到站/靠挡限速提示铃 | CC0 1.0 | "Level crossing". Original "RRCrossing.wav" by "Mark_Ian". Edited by "Wuzzy". License: Creative Commons Zero 1.0. | https://raw.githubusercontent.com/OpenTTD/OpenSFX/5ad556bc777dc482b5998368a8e52fbe0f2d5837/src/opensfx.psfo |
+| `explosion_heavy.wav` | 目标击毁爆炸 | CC BY 3.0 | "Explosion". By Janis Lukss. License: Creative Commons Attribution 3.0 Unported. | https://raw.githubusercontent.com/OpenTTD/OpenSFX/5ad556bc777dc482b5998368a8e52fbe0f2d5837/src/opensfx.psfo |
+| `cannon_fire.wav` | 主炮开火/重击 | CC BY 3.0 | "Big crash". Original "crash.wav" by "sagetyrtle". Edited by Janis Lukss. License: Creative Commons Attribution 3.0 Unported. | https://raw.githubusercontent.com/OpenTTD/OpenSFX/5ad556bc777dc482b5998368a8e52fbe0f2d5837/src/opensfx.psfo |
+| `enemy_plane_pass.wav` | 掠袭螺旋桨战机引擎 | CC BY 3.0 | "Propeller plane start". Original "Plane Cessna start stop.wav" by "Cheeseheadburger". Edited by "Wuzzy". License: Creative Commons Attribution 3.0 Unported. | https://raw.githubusercontent.com/OpenTTD/OpenSFX/5ad556bc777dc482b5998368a8e52fbe0f2d5837/src/opensfx.psfo |
+| `enemy_engine_loop.wav` | 敌方重型地面车辆循环 | CC BY 3.0 | Engine-loop heavy vehicle/tank — Nayckron with qubodup | https://opengameart.org/content/engine-loop-heavy-vehicletank |
+
+盐滩作业版补记
+任务车顶视与侧视图（working_stock.svg）、交接器械、图表及局部天气效果由本项目绘制或编程生成。
+沿线建筑与地貌使用本项目既有图集，区域混音沿用上列素材及其署名。没有随包加入外部参考游戏的图片、音轨或程序。
+
+四线调度版补记
+线路成绩板、委托仪表、拦截标记和工位转运机构使用项目自绘及程序绘制图形。本轮沿用上列美术和音频素材。
+
+长库精修版补记
+长跨检修库侧墙和五款盐滩任务车侧绘使用 OpenAI 图像生成工具，以本项目旧车库和既有车辆为美术参照制作。钢轨、工人、焊接火花和编组导航沿用或适配项目素材与程序绘制。车辆尺寸查证仅用于校准比例，未引入外部列车贴图。
+
+货场实景版补记
+东罐场储罐、泵组、管桥、栈台和油罐汽车使用 OpenAI 图像生成工具制作。车挡、围堰、装卸管路、道口及道路采用本项目的程序绘制与既有素材。装卸设施与车挡的形态参考 SafeRack 装卸栈桥及 Oleo PinLok 车挡公开资料。游戏未收录这两家公司的产品照片或图纸。

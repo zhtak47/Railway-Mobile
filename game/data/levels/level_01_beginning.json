@@ -1,0 +1,361 @@
+{
+  "schema_version": "1.0",
+  "id": "level_01_beginning",
+  "title": "鹤原支线 · 三峰油料抢运",
+  "briefing": "先在 D 站卸客，到 P 站接挂油罐车。倒车退出油库，驶往 F 站三峰基地，进站时速须低于 50 公里。",
+  "reference_source": "原版 Rail of War Level 1 (The Beginning) 全线小地图与实况流程对照",
+  "budget": 2400,
+  "player_budget_multiplier": 2,
+  "default_loco": "loco_saddle",
+  "freight_example": {
+    "loco": "loco_foundry",
+    "cars": [
+      { "wagon_id": "wagon_coal", "turrets": [] },
+      { "wagon_id": "wagon_guard", "turrets": ["turret_flak"] },
+      { "wagon_id": "wagon_parcel", "turrets": [] },
+      { "wagon_id": "wagon_mail", "turrets": [] },
+      { "wagon_id": "wagon_brake", "turrets": [] }
+    ]
+  },
+  "suggested_starter_loadout": [
+    { "wagon_id": "wagon_1slot", "turrets": ["turret_cannon"] },
+    { "wagon_id": "wagon_1slot", "turrets": ["turret_flak"] }
+  ],
+  "mandatory_start_cars": [
+    { "instance_id": "car_pax_01", "wagon_id": "mission_passenger", "position_hint": "tail" }
+  ],
+  "expected_pickup_weight": 2400,
+  "map_size": [9800, 1200],
+  "turnout_clearance_radius": 60,
+  "terrain": {
+    "river": {
+      "top_x": 3520,
+      "bottom_x": 3940,
+      "width": 165,
+      "east_bank_width": 95
+    },
+    "bridges": [
+      { "id": "br_north", "style": "concrete", "edge_id": "e_river_north", "s_range": [760, 1140] },
+      { "id": "br_south", "style": "wooden_trestle", "edge_id": "e_river_south", "s_range": [680, 1020] }
+    ],
+    "patches": [
+      { "kind": "compound", "label": "西侧出库军营", "rect": [0, 80, 680, 620] },
+      { "kind": "sand_hill", "label": "回环内沙丘", "ellipse": [1360, 680, 310, 210] },
+      { "kind": "sand_hill", "label": "河西浅丘", "ellipse": [2780, 330, 360, 220] },
+      { "kind": "rocky_crater", "label": "中央乱石弹坑高地", "ellipse": [5100, 780, 470, 310] },
+      { "kind": "sand_hill", "label": "东中开阔旱地", "ellipse": [6820, 620, 420, 290] },
+      { "kind": "forest", "label": "出库北林带", "ellipse": [1080, 240, 240, 120] },
+      { "kind": "forest", "label": "河西树丛", "ellipse": [3180, 240, 180, 130] },
+      { "kind": "forest", "label": "中北树带", "ellipse": [6020, 360, 220, 110] },
+      { "kind": "forest", "label": "中南树丛", "ellipse": [6920, 1020, 250, 110] },
+      { "kind": "depot", "label": "河岸警戒哨", "rect": [4120, 140, 240, 160] },
+      { "kind": "depot", "label": "南岸桥头堡", "rect": [3240, 880, 220, 150] },
+      { "kind": "depot", "label": "北线补给站", "rect": [6320, 260, 260, 170] },
+      { "kind": "depot", "label": "南线兵站", "rect": [6900, 770, 280, 170] },
+      { "kind": "airstrip", "label": "东中简易跑道", "rect": [6260, 740, 460, 130] },
+      { "kind": "depot", "label": "新仓咽喉哨站", "rect": [8040, 500, 220, 160] },
+      { "kind": "fortress", "label": "三峰石砌要塞", "rect": [8860, 40, 940, 470] },
+      { "kind": "rail_yard", "label": "浦山多股油库", "rect": [8920, 660, 820, 480] }
+    ],
+    "roads": [
+      { "id": "rd_start_ns", "kind": "paved", "points": [[560, 0], [560, 520], [640, 1200]] },
+      { "id": "rd_west_diag", "kind": "dirt", "points": [[2120, 0], [2180, 360], [2340, 680], [2680, 960], [2960, 1200]] },
+      { "id": "rd_east_camp", "kind": "dirt", "points": [[7120, 0], [7240, 380], [7440, 680], [7280, 1020], [7180, 1200]] }
+    ]
+  },
+  "nodes": [
+    { "id": "n_start", "type": "end", "pos": [80, 450], "label": "西出库口" },
+    {
+      "id": "sw_west_top",
+      "type": "junction",
+      "pos": [1560, 220],
+      "trunk": "e_start",
+      "branches": ["e_west_outer", "e_west_loop"],
+      "default_branch": 1,
+      "label": "西回环入口岔"
+    },
+    {
+      "id": "sw_west_merge",
+      "type": "junction",
+      "pos": [2440, 660],
+      "trunk": "e_west_neck",
+      "branches": ["e_west_outer", "e_west_loop"],
+      "default_branch": 1,
+      "label": "西回环汇合岔"
+    },
+    {
+      "id": "sw_river_split",
+      "type": "junction",
+      "pos": [2960, 910],
+      "trunk": "e_west_neck",
+      "branches": ["e_river_north", "e_river_south"],
+      "default_branch": 0,
+      "label": "河谷双桥分岔"
+    },
+    {
+      "id": "sw_crater_top",
+      "type": "junction",
+      "pos": [4720, 200],
+      "trunk": "e_crater_arc",
+      "branches": ["e_river_north", "e_river_south"],
+      "default_branch": 0,
+      "label": "乱石高地北汇合岔"
+    },
+    {
+      "id": "sw_east_split",
+      "type": "junction",
+      "pos": [5560, 740],
+      "trunk": "e_crater_arc",
+      "branches": ["e_depot_north", "e_depot_south"],
+      "default_branch": 0,
+      "label": "东中双线分岔"
+    },
+    {
+      "id": "sw_east_merge",
+      "type": "junction",
+      "pos": [7800, 580],
+      "trunk": "e_east_neck",
+      "branches": ["e_depot_north", "e_depot_south"],
+      "default_branch": 0,
+      "label": "新仓咽喉汇合岔"
+    },
+    {
+      "id": "sw_fort_split",
+      "type": "junction",
+      "pos": [8480, 580],
+      "trunk": "e_east_neck",
+      "branches": ["e_fort_line", "e_yard_entry"],
+      "default_branch": 1,
+      "label": "三峰 / 浦山分岔"
+    },
+    {
+      "id": "sw_yard_1",
+      "type": "junction",
+      "pos": [8780, 960],
+      "trunk": "e_yard_entry",
+      "branches": ["e_yard_t1", "e_yard_lead_2"],
+      "default_branch": 1,
+      "label": "油库 1 道分岔"
+    },
+    {
+      "id": "sw_yard_2",
+      "type": "junction",
+      "pos": [8980, 980],
+      "trunk": "e_yard_lead_2",
+      "branches": ["e_yard_t2", "e_yard_t3"],
+      "default_branch": 0,
+      "label": "油库 2/3 道分岔"
+    },
+    { "id": "n_fort_buf", "type": "buffer", "pos": [9640, 290], "max_arrival_kmh": 50, "label": "三峰要塞终点止挡" },
+    { "id": "n_yard_buf_1", "type": "buffer", "pos": [9640, 750], "max_arrival_kmh": 25, "label": "油库 1 道止挡" },
+    { "id": "n_yard_buf_2", "type": "buffer", "pos": [9640, 910], "max_arrival_kmh": 25, "label": "油库 2 道止挡" },
+    { "id": "n_yard_buf_3", "type": "buffer", "pos": [9640, 1070], "max_arrival_kmh": 25, "label": "油库 3 道止挡" }
+  ],
+  "edges": [
+    {
+      "id": "e_start",
+      "from": "n_start",
+      "to": "sw_west_top",
+      "points": [[80, 450], [660, 450], [980, 390], [1240, 250], [1560, 220]]
+    },
+    {
+      "id": "e_west_outer",
+      "from": "sw_west_top",
+      "to": "sw_west_merge",
+      "points": [[1560, 220], [1920, 230], [2160, 350], [2310, 520], [2440, 660]]
+    },
+    {
+      "id": "e_west_loop",
+      "from": "sw_west_top",
+      "to": "sw_west_merge",
+      "points": [
+        [1560, 220], [1760, 255], [1900, 415], [1835, 595],
+        [1610, 625], [1280, 505], [990, 540], [865, 745],
+        [1035, 965], [1480, 1005], [1960, 985], [2240, 845], [2440, 660]
+      ]
+    },
+    {
+      "id": "e_west_neck",
+      "from": "sw_west_merge",
+      "to": "sw_river_split",
+      "points": [[2440, 660], [2680, 820], [2960, 910]]
+    },
+    {
+      "id": "e_river_north",
+      "from": "sw_river_split",
+      "to": "sw_crater_top",
+      "points": [
+        [2960, 910], [3180, 770], [3340, 510], [3580, 355],
+        [3920, 245], [4320, 200], [4720, 200]
+      ]
+    },
+    {
+      "id": "e_river_south",
+      "from": "sw_river_split",
+      "to": "sw_crater_top",
+      "points": [
+        [2960, 910], [3440, 910], [3940, 910], [4260, 840],
+        [4440, 620], [4540, 350], [4720, 200]
+      ]
+    },
+    {
+      "id": "e_crater_arc",
+      "from": "sw_crater_top",
+      "to": "sw_east_split",
+      "points": [[4720, 200], [5040, 240], [5280, 440], [5420, 640], [5560, 740]]
+    },
+    {
+      "id": "e_depot_north",
+      "from": "sw_east_split",
+      "to": "sw_east_merge",
+      "points": [
+        [5560, 740], [5900, 680], [6180, 430], [6520, 300],
+        [6900, 210], [7340, 210], [7600, 350], [7800, 580]
+      ]
+    },
+    {
+      "id": "e_depot_south",
+      "from": "sw_east_split",
+      "to": "sw_east_merge",
+      "points": [
+        [5560, 740], [5940, 940], [6480, 950], [6960, 890],
+        [7340, 960], [7620, 840], [7800, 580]
+      ]
+    },
+    {
+      "id": "e_east_neck",
+      "from": "sw_east_merge",
+      "to": "sw_fort_split",
+      "points": [[7800, 580], [8140, 580], [8480, 580]]
+    },
+    {
+      "id": "e_fort_line",
+      "from": "sw_fort_split",
+      "to": "n_fort_buf",
+      "points": [[8480, 580], [8720, 390], [9020, 290], [9340, 290], [9640, 290]]
+    },
+    {
+      "id": "e_yard_entry",
+      "from": "sw_fort_split",
+      "to": "sw_yard_1",
+      "points": [[8480, 580], [8610, 790], [8780, 960]]
+    },
+    {
+      "id": "e_yard_t1",
+      "from": "sw_yard_1",
+      "to": "n_yard_buf_1",
+      "points": [[8780, 960], [8980, 800], [9280, 750], [9640, 750]]
+    },
+    {
+      "id": "e_yard_lead_2",
+      "from": "sw_yard_1",
+      "to": "sw_yard_2",
+      "points": [[8780, 960], [8880, 975], [8980, 980]]
+    },
+    {
+      "id": "e_yard_t2",
+      "from": "sw_yard_2",
+      "to": "n_yard_buf_2",
+      "points": [[8980, 980], [9220, 920], [9440, 910], [9640, 910]]
+    },
+    {
+      "id": "e_yard_t3",
+      "from": "sw_yard_2",
+      "to": "n_yard_buf_3",
+      "points": [[8980, 980], [9220, 1055], [9440, 1070], [9640, 1070]]
+    }
+  ],
+  "player_spawn": {
+    "edge_id": "e_start",
+    "head_s": 540,
+    "max_head_s": 720,
+    "dir": 1
+  },
+  "zones": [
+    {
+      "id": "z_pax_drop",
+      "type": "dropoff",
+      "label": "D · 客车留置点",
+      "edge_id": "e_west_loop",
+      "s_range": [2140, 2560],
+      "trigger": "pass_through",
+      "max_speed_kmh": 95,
+      "target_car_id": "car_pax_01"
+    },
+    {
+      "id": "z_oil_yard",
+      "type": "pickup_area",
+      "label": "P · 浦山库 2 道取油点",
+      "edge_id": "e_yard_t2",
+      "s_range": [420, 620]
+    },
+    {
+      "id": "z_fortress",
+      "type": "finish_buffer",
+      "label": "三峰要塞签收止挡",
+      "node_id": "n_fort_buf",
+      "max_speed_kmh": 50
+    }
+  ],
+  "bonuses": [
+    { "id": "b_crater_repair", "kind": "repair", "label": "B · 战地抢修", "edge_id": "e_crater_arc", "s": 390 },
+    { "id": "b_north_repair", "kind": "repair", "label": "B · 北线抢修", "edge_id": "e_depot_north", "s": 1350 },
+    { "id": "b_south_repair", "kind": "repair", "label": "B · 南线抢修", "edge_id": "e_depot_south", "s": 1820 },
+    { "id": "b_yard_cash", "kind": "cash", "amount": 500, "label": "B · 油库补给金", "edge_id": "e_yard_t1", "s": 680 }
+  ],
+  "static_consists": [
+    {
+      "id": "sc_oil_01",
+      "edge_id": "e_yard_t2",
+      "head_s": 565,
+      "dir": 1,
+      "cars": [
+        { "instance_id": "car_oil_01", "wagon_id": "mission_oil_tank" }
+      ]
+    }
+  ],
+  "manifest": [
+    {
+      "id": "m_drop_pax",
+      "label": "驶入西南折返线，在 D 点放下列尾客车",
+      "kind": "dropoff_car",
+      "car_instance_id": "car_pax_01",
+      "zone_id": "z_pax_drop",
+      "required": true
+    },
+    {
+      "id": "m_pick_oil",
+      "label": "进入浦山储油站 2 道，低速接挂 P 点油罐车",
+      "kind": "couple_car",
+      "car_instance_id": "car_oil_01",
+      "zone_id": "z_oil_yard",
+      "required": true
+    },
+    {
+      "id": "m_deliver_fort",
+      "label": "带油罐车倒出清岔改走要塞线，以 < 50 km/h 碰止挡",
+      "kind": "arrive_buffer",
+      "zone_id": "z_fortress",
+      "carry_cars": ["car_oil_01"],
+      "max_speed_kmh": 50,
+      "required": true
+    }
+  ],
+  "enemies": [
+    { "id": "e_start_turret_n", "enemy_id": "enemy_bunker", "pos": [820, 290] },
+    { "id": "e_start_jeep", "enemy_id": "enemy_jeep", "trigger_x": 380, "waypoints": [[760, 740], [820, 560], [1160, 480]] },
+    { "id": "e_loop_tank_1", "enemy_id": "enemy_light_tank", "trigger_x": 1100, "waypoints": [[1420, 760], [1540, 860]] },
+    { "id": "e_loop_jeep_2", "enemy_id": "enemy_jeep", "trigger_x": 1400, "waypoints": [[2120, 140], [2180, 420], [2020, 760]] },
+    { "id": "e_west_road_truck", "enemy_id": "enemy_gun_truck", "trigger_x": 1900, "waypoints": [[2240, 1040], [2520, 860]] },
+    { "id": "e_river_south_post", "enemy_id": "enemy_bunker", "pos": [3340, 1020] },
+    { "id": "e_river_north_aa", "enemy_id": "enemy_bunker", "pos": [4180, 320] },
+    { "id": "e_river_air_1", "enemy_id": "enemy_fighter", "trigger_x": 3000, "waypoints": [[4600, 120], [3620, 620], [2500, 1140]] },
+    { "id": "e_crater_bunker", "enemy_id": "enemy_bunker", "pos": [5220, 860] },
+    { "id": "e_north_depot_truck", "enemy_id": "enemy_gun_truck", "trigger_x": 5700, "waypoints": [[6540, 460], [6420, 380]] },
+    { "id": "e_south_airstrip_tank", "enemy_id": "enemy_light_tank", "trigger_x": 5800, "waypoints": [[6720, 760], [6620, 860]] },
+    { "id": "e_camp_tank", "enemy_id": "enemy_light_tank", "trigger_x": 6600, "waypoints": [[7280, 440], [7420, 620], [7300, 820]] },
+    { "id": "e_east_neck_bunker", "enemy_id": "enemy_bunker", "pos": [8160, 430] },
+    { "id": "e_yard_guard_tank", "enemy_id": "enemy_light_tank", "trigger_x": 8100, "waypoints": [[9120, 1140], [8980, 1090]] },
+    { "id": "e_fort_air_2", "enemy_id": "enemy_fighter", "trigger_event": "CAR_COUPLED:car_oil_01", "waypoints": [[9800, 120], [8800, 560], [7600, 1080]] }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mission_oil_tank",
+  "source_model": "pressure-tank-car.glb",
+  "directions": 64,
+  "grid": [
+    8,
+    8
+  ],
+  "cell_size": [
+    192,
+    192
+  ],
+  "anchor": [
+    96,
+    96
+  ],
+  "ortho_scale": 11.5,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "mission_oil_tank_body.png",
+  "shadow_sheet": "mission_oil_tank_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Base model: Pressure Tank Car by vinish.dev (CC BY 4.0), re-proportioned & stylized to 90-deg inked top-down."
+}

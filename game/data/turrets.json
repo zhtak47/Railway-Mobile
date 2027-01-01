@@ -1,0 +1,2527 @@
+{
+  "schema_version": "1.0",
+  "turrets": [
+    {
+      "id": "turret_mg",
+      "name": "QJC2 双联机枪",
+      "cost": 350,
+      "unlock_level": 1,
+      "weight": 400,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 7,
+      "armor_pierce": 0.5,
+      "splash_radius": 0,
+      "reload_sec": 0.24,
+      "range": 380,
+      "projectile_speed": 780,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "护卫",
+      "perk": "自动扫射近处目标，适合首次出车",
+      "effect": "",
+      "art_base": "turret_mg"
+    },
+    {
+      "id": "turret_cannon",
+      "name": "P75 野战炮",
+      "cost": 600,
+      "unlock_level": 1,
+      "weight": 850,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 42,
+      "armor_pierce": 1,
+      "splash_radius": 24,
+      "reload_sec": 0.72,
+      "range": 760,
+      "projectile_speed": 660,
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "主炮",
+      "perk": "占用1个炮位，手动攻击小片区域",
+      "effect": "",
+      "art_base": "turret_cannon"
+    },
+    {
+      "id": "turret_flak",
+      "name": "PG40 高射炮",
+      "cost": 650,
+      "unlock_level": 1,
+      "weight": 750,
+      "slots_required": 1,
+      "control": "auto_air",
+      "damage": 24,
+      "armor_pierce": 0.8,
+      "splash_radius": 32,
+      "reload_sec": 0.55,
+      "range": 560,
+      "projectile_speed": 840,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "防空",
+      "perk": "优先拦截飞机，也能攻击地面目标",
+      "effect": "",
+      "art_base": "turret_flak"
+    },
+    {
+      "id": "turret_twin_cannon",
+      "name": "PC2 双发速射炮",
+      "cost": 1250,
+      "unlock_level": 2,
+      "weight": 1700,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 38,
+      "burst_count": 2,
+      "burst_interval_sec": 0.14,
+      "armor_pierce": 1.05,
+      "splash_radius": 26,
+      "reload_sec": 0.88,
+      "range": 780,
+      "projectile_speed": 680,
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "主炮",
+      "perk": "点按一次连射两发，跟随准星转向",
+      "effect": "",
+      "art_base": "turret_twin_cannon"
+    },
+    {
+      "id": "turret_bunker_buster",
+      "name": "PT86 穿甲攻坚炮",
+      "cost": 1900,
+      "unlock_level": 3,
+      "weight": 2000,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 85,
+      "armor_pierce": 1.65,
+      "splash_radius": 20,
+      "reload_sec": 1.45,
+      "range": 820,
+      "projectile_speed": 740,
+      "sprite_sheet": "assets/sprites/turret_bunker_buster_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "攻坚",
+      "perk": "占用1个炮位，造价高，对建筑伤害翻倍",
+      "effect": "siege",
+      "art_base": "turret_bunker_buster"
+    },
+    {
+      "id": "turret_heavy_howitzer",
+      "name": "TL180 重列车炮",
+      "cost": 1500,
+      "unlock_level": 3,
+      "weight": 4500,
+      "slots_required": 3,
+      "control": "manual",
+      "damage": 145,
+      "armor_pierce": 1.35,
+      "splash_radius": 72,
+      "reload_sec": 2.1,
+      "range": 920,
+      "projectile_speed": 580,
+      "sprite_sheet": "assets/sprites/turret_heavy_howitzer_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "family": "重炮",
+      "perk": "占用3个炮位，打击范围广，装填最慢",
+      "effect": "",
+      "art_base": "turret_heavy_howitzer"
+    },
+    {
+      "id": "turret_wren",
+      "name": "QJ56 轻机枪",
+      "cost": 235,
+      "unlock_level": 1,
+      "weight": 245,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 5,
+      "armor_pierce": 0.35,
+      "splash_radius": 0,
+      "reload_sec": 0.24,
+      "range": 305,
+      "projectile_speed": 820,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "护卫",
+      "perk": "目标耐久上限≤50时，伤害翻倍",
+      "art_base": "turret_mg",
+      "effect": "light"
+    },
+    {
+      "id": "turret_escort",
+      "name": "QJ85 护航机枪",
+      "cost": 430,
+      "unlock_level": 1,
+      "weight": 470,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 10,
+      "armor_pierce": 0.68,
+      "splash_radius": 0,
+      "reload_sec": 0.33,
+      "range": 400,
+      "projectile_speed": 870,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "护卫",
+      "perk": "客货车受损时，伤害提高60%",
+      "art_base": "turret_mg",
+      "effect": "escort"
+    },
+    {
+      "id": "turret_tail",
+      "name": "QJ85W 尾卫机枪",
+      "cost": 580,
+      "unlock_level": 2,
+      "weight": 510,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 15,
+      "armor_pierce": 0.63,
+      "splash_radius": 0,
+      "reload_sec": 0.48,
+      "range": 509,
+      "projectile_speed": 840,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "护卫",
+      "perk": "向车尾方向开火，伤害提高80%",
+      "art_base": "turret_mg",
+      "effect": "tail"
+    },
+    {
+      "id": "turret_shard",
+      "name": "PT85 首发加农炮",
+      "cost": 710,
+      "unlock_level": 1,
+      "weight": 1250,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 54,
+      "armor_pierce": 1.1,
+      "splash_radius": 10,
+      "reload_sec": 1.12,
+      "range": 755,
+      "projectile_speed": 720,
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "主炮",
+      "perk": "攻击未受损的目标，伤害提高60%",
+      "art_base": "turret_cannon",
+      "effect": "opener"
+    },
+    {
+      "id": "turret_star",
+      "name": "PC4 四连发机炮",
+      "cost": 660,
+      "unlock_level": 1,
+      "weight": 810,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 10,
+      "armor_pierce": 0.81,
+      "splash_radius": 0,
+      "reload_sec": 0.9,
+      "range": 650,
+      "projectile_speed": 920,
+      "burst_count": 4,
+      "burst_interval_sec": 0.13,
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "主炮",
+      "perk": "按住连射四发，最后一发伤害翻倍",
+      "art_base": "turret_twin_cannon",
+      "effect": "last"
+    },
+    {
+      "id": "turret_kite",
+      "name": "PG23 轻型高炮",
+      "cost": 380,
+      "unlock_level": 1,
+      "weight": 390,
+      "slots_required": 1,
+      "control": "auto_air",
+      "damage": 9,
+      "armor_pierce": 0.67,
+      "splash_radius": 0,
+      "reload_sec": 0.33,
+      "range": 464,
+      "projectile_speed": 1160,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "防空",
+      "perk": "造价低，对空伤害翻倍",
+      "art_base": "turret_flak",
+      "effect": "air"
+    },
+    {
+      "id": "turret_wind",
+      "name": "PG37 拦截高炮",
+      "cost": 720,
+      "unlock_level": 1,
+      "weight": 880,
+      "slots_required": 1,
+      "control": "auto_air",
+      "damage": 17,
+      "armor_pierce": 0.85,
+      "splash_radius": 9,
+      "reload_sec": 0.47,
+      "range": 626,
+      "projectile_speed": 1010,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "防空",
+      "perk": "命中飞机后，飞行速度减半，持续2秒",
+      "art_base": "turret_flak",
+      "effect": "wind"
+    },
+    {
+      "id": "turret_cloud",
+      "name": "PG57 双座高炮",
+      "cost": 1120,
+      "unlock_level": 2,
+      "weight": 1480,
+      "slots_required": 2,
+      "control": "auto_air",
+      "damage": 36,
+      "armor_pierce": 0.9,
+      "splash_radius": 89,
+      "reload_sec": 0.83,
+      "range": 726,
+      "projectile_speed": 980,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "防空",
+      "perk": "占用2个炮位，范围广，对空伤害提高20%",
+      "art_base": "turret_flak",
+      "effect": "skyburst"
+    },
+    {
+      "id": "turret_anvil",
+      "name": "PH122 压制榴炮",
+      "cost": 925,
+      "unlock_level": 1,
+      "weight": 1750,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 60,
+      "armor_pierce": 1.05,
+      "splash_radius": 31,
+      "reload_sec": 1.49,
+      "range": 717,
+      "projectile_speed": 690,
+      "sprite_sheet": "assets/sprites/turret_heavy_howitzer_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "family": "重炮",
+      "perk": "命中后推迟敌军下次攻击",
+      "art_base": "turret_heavy_howitzer",
+      "effect": "stagger"
+    },
+    {
+      "id": "turret_hammer",
+      "name": "PT125 重穿甲炮",
+      "cost": 1190,
+      "unlock_level": 2,
+      "weight": 1980,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 91,
+      "armor_pierce": 1.55,
+      "splash_radius": 12,
+      "reload_sec": 1.56,
+      "range": 855,
+      "projectile_speed": 820,
+      "sprite_sheet": "assets/sprites/turret_bunker_buster_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "重炮",
+      "perk": "目标装甲≥20%时，伤害提高70%",
+      "art_base": "turret_bunker_buster",
+      "effect": "heavy"
+    },
+    {
+      "id": "turret_echo",
+      "name": "TL2 双发列车炮",
+      "cost": 1190,
+      "unlock_level": 2,
+      "weight": 3100,
+      "slots_required": 3,
+      "control": "manual",
+      "damage": 69,
+      "armor_pierce": 1.1,
+      "splash_radius": 60,
+      "reload_sec": 2.05,
+      "range": 922,
+      "projectile_speed": 635,
+      "burst_count": 2,
+      "burst_interval_sec": 0.46,
+      "sprite_sheet": "assets/sprites/turret_heavy_howitzer_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "family": "重炮",
+      "perk": "占用3个炮位，连射两发，第二发范围更广",
+      "art_base": "turret_heavy_howitzer",
+      "effect": "echo"
+    },
+    {
+      "id": "turret_demolisher",
+      "name": "PZ30 自动拆障炮",
+      "cost": 850,
+      "unlock_level": 1,
+      "weight": 1300,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 32,
+      "armor_pierce": 1,
+      "splash_radius": 10,
+      "reload_sec": 0.92,
+      "range": 680,
+      "projectile_speed": 760,
+      "sprite_sheet": "assets/sprites/turret_bunker_buster_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "攻坚",
+      "perk": "自动优先攻击敌方建筑，对建筑伤害翻倍",
+      "art_base": "turret_bunker_buster",
+      "effect": "siege_auto"
+    },
+    {
+      "id": "turret_quarry",
+      "name": "PZ80 工程爆破炮",
+      "cost": 590,
+      "unlock_level": 1,
+      "weight": 970,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 31,
+      "armor_pierce": 0.64,
+      "splash_radius": 8,
+      "reload_sec": 0.98,
+      "range": 783,
+      "projectile_speed": 650,
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "攻坚",
+      "perk": "对建筑造成三倍伤害，对其他目标威力较低",
+      "art_base": "turret_cannon",
+      "effect": "quarry"
+    },
+    {
+      "id": "turret_breaker",
+      "name": "PZ2 双发破垒炮",
+      "cost": 1230,
+      "unlock_level": 2,
+      "weight": 1800,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 37,
+      "armor_pierce": 0.86,
+      "splash_radius": 48,
+      "reload_sec": 1.37,
+      "range": 742,
+      "projectile_speed": 687,
+      "burst_count": 2,
+      "burst_interval_sec": 0.19,
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "攻坚",
+      "perk": "连射两发，波及周围，对建筑伤害提高80%",
+      "art_base": "turret_twin_cannon",
+      "effect": "breaker"
+    },
+    {
+      "id": "turret_beacon",
+      "name": "PY11 阻滞炮",
+      "cost": 545,
+      "unlock_level": 1,
+      "weight": 630,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 14,
+      "armor_pierce": 0.65,
+      "splash_radius": 81,
+      "reload_sec": 0.94,
+      "range": 624,
+      "projectile_speed": 808,
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "控场",
+      "perk": "范围内受击目标减速一半，持续2秒",
+      "art_base": "turret_cannon",
+      "effect": "slow"
+    },
+    {
+      "id": "turret_signal",
+      "name": "QJ86 指示机枪",
+      "cost": 485,
+      "unlock_level": 1,
+      "weight": 490,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 6,
+      "armor_pierce": 0.48,
+      "splash_radius": 0,
+      "reload_sec": 0.5,
+      "range": 542,
+      "projectile_speed": 990,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "控场",
+      "perk": "标记单个目标，2秒内后续伤害提高30%",
+      "art_base": "turret_mg",
+      "effect": "mark"
+    },
+    {
+      "id": "turret_jam",
+      "name": "PY12 干扰炮",
+      "cost": 945,
+      "unlock_level": 2,
+      "weight": 950,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 22,
+      "armor_pierce": 0.8,
+      "splash_radius": 68,
+      "reload_sec": 1.26,
+      "range": 660,
+      "projectile_speed": 660,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "控场",
+      "perk": "命中后敌军装填速度减半，持续2秒",
+      "art_base": "turret_flak",
+      "effect": "jam"
+    },
+    {
+      "id": "turret_shunt",
+      "name": "PY13 制停炮",
+      "cost": 595,
+      "unlock_level": 1,
+      "weight": 730,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 17,
+      "armor_pierce": 0.61,
+      "splash_radius": 0,
+      "reload_sec": 0.9,
+      "range": 416,
+      "projectile_speed": 922,
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "控场",
+      "perk": "低速直击使地面敌军停1秒，3秒内不重复",
+      "art_base": "turret_cannon",
+      "effect": "shunt"
+    },
+    {
+      "id": "turret_link",
+      "name": "PY21 区域校射炮",
+      "cost": 950,
+      "unlock_level": 2,
+      "weight": 1480,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 29,
+      "armor_pierce": 0.76,
+      "splash_radius": 91,
+      "reload_sec": 1.48,
+      "range": 693,
+      "projectile_speed": 771,
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "控场",
+      "perk": "成片标记敌军，2秒内后续伤害提高30%",
+      "art_base": "turret_twin_cannon",
+      "effect": "link"
+    },
+    {
+      "id": "turret_medic",
+      "name": "QJ85H 抢修机枪",
+      "cost": 650,
+      "unlock_level": 1,
+      "weight": 710,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 8,
+      "armor_pierce": 0.63,
+      "splash_radius": 0,
+      "reload_sec": 0.54,
+      "range": 435,
+      "projectile_speed": 808,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "勤务",
+      "perk": "直接命中后，修复受损最重的客货车",
+      "art_base": "turret_mg",
+      "effect": "medic"
+    },
+    {
+      "id": "turret_patch",
+      "name": "PX12 抢修炮",
+      "cost": 810,
+      "unlock_level": 1,
+      "weight": 910,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 27,
+      "armor_pierce": 0.91,
+      "splash_radius": 0,
+      "reload_sec": 0.81,
+      "range": 636,
+      "projectile_speed": 840,
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "勤务",
+      "perk": "直接命中后修复机车，低速时修复量翻倍",
+      "art_base": "turret_cannon",
+      "effect": "patch"
+    },
+    {
+      "id": "turret_dynamo",
+      "name": "PG37E 回能高炮",
+      "cost": 765,
+      "unlock_level": 2,
+      "weight": 880,
+      "slots_required": 1,
+      "control": "auto_air",
+      "damage": 12,
+      "armor_pierce": 0.86,
+      "splash_radius": 0,
+      "reload_sec": 0.55,
+      "range": 516,
+      "projectile_speed": 1050,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "勤务",
+      "perk": "直接命中后，回收少量列车能源",
+      "art_base": "turret_flak",
+      "effect": "dynamo"
+    },
+    {
+      "id": "turret_rescue",
+      "name": "PX30 救援机炮",
+      "cost": 935,
+      "unlock_level": 2,
+      "weight": 1220,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 31,
+      "armor_pierce": 0.86,
+      "splash_radius": 14,
+      "reload_sec": 0.83,
+      "range": 548,
+      "projectile_speed": 825,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "勤务",
+      "perk": "击毁敌军后，修复受损最重的车辆",
+      "art_base": "turret_flak",
+      "effect": "rescue"
+    },
+    {
+      "id": "turret_drum",
+      "name": "QJ89 连击机枪",
+      "cost": 515,
+      "unlock_level": 1,
+      "weight": 630,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 14,
+      "armor_pierce": 0.83,
+      "splash_radius": 0,
+      "reload_sec": 0.28,
+      "range": 595,
+      "projectile_speed": 985,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "追击",
+      "perk": "2秒内连续直击同一目标，第三击伤害翻倍",
+      "art_base": "turret_mg",
+      "effect": "drum"
+    },
+    {
+      "id": "turret_rivet",
+      "name": "PC23 点射炮",
+      "cost": 575,
+      "unlock_level": 1,
+      "weight": 625,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 24,
+      "armor_pierce": 0.88,
+      "splash_radius": 0,
+      "reload_sec": 0.46,
+      "range": 660,
+      "projectile_speed": 1090,
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "追击",
+      "perk": "2秒内连续直击同一目标，第二击伤害提高60%",
+      "art_base": "turret_cannon",
+      "effect": "rivet"
+    },
+    {
+      "id": "turret_pace",
+      "name": "PC30 行进稳瞄炮",
+      "cost": 925,
+      "unlock_level": 2,
+      "weight": 1220,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 33,
+      "armor_pierce": 0.85,
+      "splash_radius": 11,
+      "reload_sec": 0.68,
+      "range": 761,
+      "projectile_speed": 938,
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "追击",
+      "perk": "车速达60 km/h时，伤害提高50%",
+      "art_base": "turret_twin_cannon",
+      "effect": "pace"
+    },
+    {
+      "id": "turret_hunter",
+      "name": "PG30 追瞄高炮",
+      "cost": 685,
+      "unlock_level": 1,
+      "weight": 720,
+      "slots_required": 1,
+      "control": "auto_air",
+      "damage": 18,
+      "armor_pierce": 0.76,
+      "splash_radius": 0,
+      "reload_sec": 0.53,
+      "range": 682,
+      "projectile_speed": 1310,
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "追击",
+      "perk": "目标移速≥90时，伤害提高70%",
+      "art_base": "turret_flak",
+      "effect": "hunter"
+    },
+    {
+      "id": "turret_bell",
+      "name": "QJ12 近防机枪",
+      "cost": 790,
+      "unlock_level": 2,
+      "weight": 820,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 18,
+      "armor_pierce": 0.7,
+      "splash_radius": 0,
+      "reload_sec": 0.44,
+      "range": 496,
+      "projectile_speed": 880,
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "family": "追击",
+      "perk": "目标耐久不足40%时，伤害翻倍",
+      "art_base": "turret_mg",
+      "effect": "finish"
+    },
+    {
+      "id": "turret_wr6",
+      "name": "WR6 伴飞无人机车",
+      "cost": 1480,
+      "unlock_level": 1,
+      "weight": 1900,
+      "slots_required": 3,
+      "control": "auto_special",
+      "damage": 9,
+      "range": 320,
+      "family": "护卫",
+      "perk": "双机护住末辆客货车｜飞8秒歇4秒",
+      "effect": "arm_wr6",
+      "art_base": "turret_mg",
+      "armor_pierce": 0.58,
+      "splash_radius": 0,
+      "reload_sec": 0.3,
+      "burst_count": 2,
+      "burst_interval_sec": 0,
+      "projectile_speed": 835,
+      "params": {
+        "planes": 2,
+        "sortie_sec": 8,
+        "rest_sec": 4,
+        "assignment": "last_living_freight",
+        "fallback": "host_only_when_no_freight",
+        "order": "from_last_car_in_driving_order",
+        "range_origin": "escort",
+        "retask": "next_sortie",
+        "retire_on_loss": true,
+        "protectees_per_pair": 1,
+        "pairs_per_car": 1,
+        "exclusive_rest": true,
+        "allow_both_on_one": true,
+        "host_required": true
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "9×2",
+        "320",
+        "0.30秒"
+      ]
+    },
+    {
+      "id": "turret_jf1",
+      "name": "JF1 拦截机炮",
+      "cost": 745,
+      "unlock_level": 2,
+      "weight": 620,
+      "slots_required": 1,
+      "control": "auto_special",
+      "damage": 0,
+      "range": 0,
+      "family": "护卫",
+      "perk": "削弱单发来弹60%｜只护本车和邻车",
+      "effect": "arm_jf1",
+      "art_base": "turret_mg",
+      "armor_pierce": 0,
+      "splash_radius": 0,
+      "reload_sec": 2.4,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "max_neighbor_index": 1,
+        "projectile_factor": 0.4,
+        "trigger": "before_hostile_projectile_hits_train",
+        "before_armor": true,
+        "filter": "enemy_projectile_only",
+        "disallow": [
+          "collision",
+          "event",
+          "already_intercepted"
+        ],
+        "max_intercepts_per_shot": 1,
+        "issue_order": "earliest_ready_then_car_then_slot"
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "削弱60%",
+        "本车及邻车",
+        "2.4秒"
+      ]
+    },
+    {
+      "id": "turret_qc2",
+      "name": "QC2 双舷机枪",
+      "cost": 640,
+      "unlock_level": 1,
+      "weight": 790,
+      "slots_required": 2,
+      "control": "auto_ground",
+      "damage": 7,
+      "range": 355,
+      "family": "护卫",
+      "perk": "左右各守一侧｜两枪不能合射",
+      "effect": "arm_qc2",
+      "art_base": "turret_mg",
+      "armor_pierce": 0.52,
+      "splash_radius": 0,
+      "reload_sec": 0.25,
+      "burst_count": 2,
+      "burst_interval_sec": 0,
+      "projectile_speed": 840,
+      "params": {
+        "emitters": 2,
+        "origin": "mount",
+        "arc_frame": "car",
+        "separate_clocks": true,
+        "split": "local_side",
+        "centerline_owner": "left",
+        "lock_side_at_shot": true
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "7×2",
+        "355",
+        "0.25秒"
+      ]
+    },
+    {
+      "id": "turret_qy2",
+      "name": "QY2 押车机枪",
+      "cost": 460,
+      "unlock_level": 1,
+      "weight": 485,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 8,
+      "range": 460,
+      "family": "护卫",
+      "perk": "还击打中邻车的敌车｜追打3秒",
+      "effect": "arm_qy2",
+      "art_base": "turret_mg",
+      "armor_pierce": 0.6,
+      "splash_radius": 0,
+      "reload_sec": 0.3,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 880,
+      "params": {
+        "protect_offsets": [
+          -1,
+          1
+        ],
+        "retarget_sec": 3,
+        "accept": "direct_enemy_ground_vehicle_hit",
+        "fallback": "nearest_ground",
+        "selection": "last_valid_attacker",
+        "end_on_loss": true,
+        "job_order": [
+          "qz5_order",
+          "neighbor_attacker",
+          "nearest"
+        ]
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "8",
+        "460",
+        "0.30秒"
+      ]
+    },
+    {
+      "id": "turret_pt9",
+      "name": "PT9 贯穿炮",
+      "cost": 785,
+      "unlock_level": 1,
+      "weight": 1090,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 48,
+      "range": 725,
+      "family": "主炮",
+      "perk": "穿过一辆敌车，第二辆受半伤",
+      "effect": "arm_pt9",
+      "art_base": "turret_cannon",
+      "armor_pierce": 1.12,
+      "splash_radius": 0,
+      "reload_sec": 0.98,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 795,
+      "params": {
+        "max_ground_hits": 2,
+        "damage_factors": [
+          1,
+          0.5
+        ],
+        "stop_on": [
+          "structure",
+          "facility"
+        ],
+        "first_ground_vehicle_only": true,
+        "second_blocker": "stop_without_bonus_damage",
+        "unique_target_per_shot": true,
+        "manual_credit_cap": 1
+      },
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "48",
+        "725",
+        "0.98秒"
+      ]
+    },
+    {
+      "id": "turret_pc3",
+      "name": "PC3 备弹炮",
+      "cost": 720,
+      "unlock_level": 1,
+      "weight": 990,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 32,
+      "range": 670,
+      "family": "主炮",
+      "perk": "停火攒弹｜一次最多连打3发",
+      "effect": "arm_pc3",
+      "art_base": "turret_cannon",
+      "armor_pierce": 0.92,
+      "splash_radius": 0,
+      "reload_sec": 0.82,
+      "burst_count": 3,
+      "burst_interval_sec": 0.14,
+      "projectile_speed": 770,
+      "params": {
+        "capacity": 3,
+        "initial_charges": 1,
+        "refill_sec": 0.82,
+        "consume": "all_ready_on_trigger",
+        "reload_during_burst": false,
+        "preserve_partial_fill": false,
+        "held_trigger": "discharge_each_completed_round",
+        "manual_credit_cap": 1
+      },
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "32×最多3",
+        "670",
+        "0.82秒/发"
+      ]
+    },
+    {
+      "id": "turret_ph2",
+      "name": "PH2 横列双炮",
+      "cost": 1080,
+      "unlock_level": 2,
+      "weight": 1410,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 38,
+      "range": 690,
+      "family": "主炮",
+      "perk": "左右对称齐射｜夹角不足45°只打一发",
+      "effect": "arm_ph2",
+      "art_base": "turret_twin_cannon",
+      "armor_pierce": 1,
+      "splash_radius": 12,
+      "reload_sec": 0.96,
+      "burst_count": 2,
+      "burst_interval_sec": 0,
+      "projectile_speed": 705,
+      "params": {
+        "angle_floor_deg": 45,
+        "mirror_axis": "firing_car_forward",
+        "axis_snapshot": "at_fire",
+        "close_angle_burst": 1,
+        "manual_credit_cap": 1,
+        "max_direct_hits_per_target": 1
+      },
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "38×2",
+        "690",
+        "0.96秒"
+      ]
+    },
+    {
+      "id": "turret_ps6",
+      "name": "PS6 榴霰炮",
+      "cost": 635,
+      "unlock_level": 1,
+      "weight": 845,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 36,
+      "range": 615,
+      "family": "主炮",
+      "perk": "近打5束，远打单发｜250u分界",
+      "effect": "arm_ps6",
+      "art_base": "turret_cannon",
+      "armor_pierce": 0.87,
+      "splash_radius": 0,
+      "reload_sec": 0.85,
+      "burst_count": 5,
+      "burst_interval_sec": 0,
+      "projectile_speed": 795,
+      "params": {
+        "range_switch_u": 250,
+        "near_inclusive": true,
+        "near": {
+          "damage": 12,
+          "armor_pierce": 0.54,
+          "count": 5,
+          "offsets_deg": [
+            -16,
+            -8,
+            0,
+            8,
+            16
+          ],
+          "range_u": 250,
+          "max_hits_per_actor": 2,
+          "max_hits_per_structure": 2
+        },
+        "far": {
+          "damage": 36,
+          "armor_pierce": 0.87,
+          "count": 1,
+          "range_u": 615
+        },
+        "manual_credit_cap": 1,
+        "credit_primary": "center_then_nearest_to_center",
+        "opening_bonus": "once_per_group"
+      },
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "36或12×5",
+        "615",
+        "0.85秒"
+      ]
+    },
+    {
+      "id": "turret_wj2",
+      "name": "WJ2 截击无人机舱",
+      "cost": 1060,
+      "unlock_level": 2,
+      "weight": 1070,
+      "slots_required": 2,
+      "control": "auto_special",
+      "damage": 14,
+      "range": 610,
+      "family": "防空",
+      "perk": "追射敌机4发｜出射程后最多再追1.2秒",
+      "effect": "arm_wj2",
+      "art_base": "turret_flak",
+      "armor_pierce": 0.85,
+      "splash_radius": 0,
+      "reload_sec": 2.8,
+      "burst_count": 4,
+      "burst_interval_sec": 0.14,
+      "projectile_speed": 1120,
+      "params": {
+        "acquire": "visible_air",
+        "launch_delay_sec": 0.52,
+        "pursuit_extra_sec": 1.2,
+        "retarget": false,
+        "abort_on": [
+          "death",
+          "withdraw",
+          "not_visible",
+          "host_lost",
+          "extra_timeout"
+        ],
+        "cancel_future_rounds": true,
+        "claim": "one_active_interceptor_per_enemy",
+        "count": 4
+      },
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "14×4",
+        "610",
+        "2.8秒"
+      ]
+    },
+    {
+      "id": "turret_pg16",
+      "name": "PG16 分火高炮",
+      "cost": 545,
+      "unlock_level": 1,
+      "weight": 590,
+      "slots_required": 1,
+      "control": "auto_air",
+      "damage": 16,
+      "range": 570,
+      "family": "防空",
+      "perk": "先打漏网敌机｜没有飞机才对地",
+      "effect": "arm_pg16",
+      "art_base": "turret_flak",
+      "armor_pierce": 0.72,
+      "splash_radius": 0,
+      "reload_sec": 0.44,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 1140,
+      "params": {
+        "priority": [
+          "untracked_air",
+          "nearest_air",
+          "nearest_ground"
+        ],
+        "reserve": "visible_target_this_tick",
+        "release_on": "target_loss",
+        "recheck_sec": 0.2
+      },
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "16",
+        "570",
+        "0.44秒"
+      ]
+    },
+    {
+      "id": "turret_pk3",
+      "name": "PK3 空爆幕炮",
+      "cost": 1170,
+      "unlock_level": 2,
+      "weight": 1510,
+      "slots_required": 2,
+      "control": "auto_air",
+      "damage": 40,
+      "range": 660,
+      "family": "防空",
+      "perk": "空中留弹幕2秒｜每架只伤一次",
+      "effect": "arm_pk3",
+      "art_base": "turret_flak",
+      "armor_pierce": 0.82,
+      "splash_radius": 0,
+      "reload_sec": 2,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "deploy_delay_sec": 0.42,
+        "air_radius_u": 94,
+        "zone_sec": 2,
+        "lockout_per_enemy_sec": 2,
+        "air_only": true,
+        "target_position": "predicted_at_deployment",
+        "fixed_zone": true,
+        "already_inside_counts": true,
+        "entry_check": "segment_or_initial_overlap"
+      },
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "40/架",
+        "660",
+        "2秒"
+      ]
+    },
+    {
+      "id": "turret_jg4",
+      "name": "JG4 试验激光塔",
+      "cost": 1360,
+      "unlock_level": 2,
+      "weight": 1420,
+      "slots_required": 2,
+      "control": "auto_air",
+      "damage": 24,
+      "range": 515,
+      "family": "防空",
+      "perk": "连续照射1秒后伤害升至3倍｜只对空",
+      "effect": "arm_jg4",
+      "art_base": "turret_flak",
+      "armor_pierce": 1,
+      "splash_radius": 0,
+      "reload_sec": 1.5,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "ramp_sec": 1,
+        "hot_multiplier": 3,
+        "max_heat_sec": 3,
+        "base_per_sec": 24,
+        "hot_per_sec": 72,
+        "heat_gain_per_sec": 1,
+        "idle_heat_loss_per_sec": 2,
+        "reset_focus_on_loss": true,
+        "heat_persists_on_retarget": true,
+        "weather_range_factor": "player_sight_factor",
+        "tick": "simulation_dt",
+        "crew_per_tick": false
+      },
+      "sprite_sheet": "assets/sprites/turret_flak_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "24→72/秒",
+        "515",
+        "散热1.5秒"
+      ]
+    },
+    {
+      "id": "turret_tl3",
+      "name": "TL3 驻锄列车炮",
+      "cost": 1710,
+      "unlock_level": 2,
+      "weight": 3890,
+      "slots_required": 3,
+      "control": "manual",
+      "damage": 180,
+      "range": 1080,
+      "family": "重炮",
+      "perk": "停稳2秒才能开炮｜近300u打不到",
+      "effect": "arm_tl3",
+      "art_base": "turret_heavy_howitzer",
+      "armor_pierce": 1.44,
+      "splash_radius": 88,
+      "reload_sec": 3.4,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 565,
+      "params": {
+        "deploy_sec": 2,
+        "stationary_speed_max_kmh": 0.05,
+        "minimum_u": 300,
+        "accept_far_limit": true,
+        "automatic_stop": false,
+        "release_on_movement": true,
+        "cancel_unfired_order_on_move": true,
+        "allow_reload_during_move": true
+      },
+      "sprite_sheet": "assets/sprites/turret_heavy_howitzer_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "180",
+        "300–1080",
+        "3.4秒"
+      ]
+    },
+    {
+      "id": "turret_hj4",
+      "name": "HJ4 纵列火箭车",
+      "cost": 1230,
+      "unlock_level": 2,
+      "weight": 1620,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 29,
+      "range": 790,
+      "family": "重炮",
+      "perk": "沿车身方向连落4发｜过弯不拐",
+      "effect": "arm_hj4",
+      "art_base": "turret_heavy_howitzer",
+      "armor_pierce": 0.94,
+      "splash_radius": 34,
+      "reload_sec": 2.5,
+      "burst_count": 4,
+      "burst_interval_sec": 0.18,
+      "projectile_speed": 0,
+      "params": {
+        "impact_offsets_u": [
+          -90,
+          -30,
+          30,
+          90
+        ],
+        "axis": "car_at_fire",
+        "first_impact_sec": 0.75,
+        "spacing_sec": 0.18,
+        "center_range_u": 790,
+        "outer_point_limit_u": 880,
+        "air_targets": false,
+        "manual_credit_cap": 1,
+        "each_point_independent": true
+      },
+      "sprite_sheet": "assets/sprites/turret_heavy_howitzer_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "29×4",
+        "790",
+        "2.5秒"
+      ]
+    },
+    {
+      "id": "turret_pm8",
+      "name": "PM8 高抛迫击炮",
+      "cost": 810,
+      "unlock_level": 1,
+      "weight": 1120,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 56,
+      "range": 640,
+      "family": "重炮",
+      "perk": "越过屋顶，1秒后落地｜近170u打不到",
+      "effect": "arm_pm8",
+      "art_base": "turret_heavy_howitzer",
+      "armor_pierce": 0.91,
+      "splash_radius": 44,
+      "reload_sec": 1.3,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "minimum_u": 170,
+        "flight_sec": 1,
+        "ignore_intermediate_roofs": true,
+        "allow_civil_damage_at_impact": true,
+        "position": "frozen_on_click",
+        "air_targets": false,
+        "manual_credit_cap": 1
+      },
+      "sprite_sheet": "assets/sprites/turret_heavy_howitzer_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "56",
+        "170–640",
+        "1.30秒"
+      ]
+    },
+    {
+      "id": "turret_xf6",
+      "name": "XF6 守点巡飞弹车",
+      "cost": 1650,
+      "unlock_level": 2,
+      "weight": 2120,
+      "slots_required": 3,
+      "control": "manual_zone",
+      "damage": 156,
+      "range": 840,
+      "family": "重炮",
+      "perk": "右键圈地守6秒｜只打首辆敌车",
+      "effect": "arm_xf6",
+      "art_base": "turret_heavy_howitzer",
+      "armor_pierce": 1.4,
+      "splash_radius": 40,
+      "reload_sec": 6,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "click": "right_down",
+        "require_ground_visible_on_order": true,
+        "dispatch_cap_per_click": 1,
+        "choose": [
+          "nearest_ready",
+          "car_order",
+          "slot"
+        ],
+        "travel_sec": 0.8,
+        "watch_sec": 6,
+        "radius_u": 170,
+        "commit_sec": 0.6,
+        "wait_only_reload_sec": 3,
+        "committed_reload_sec": 6,
+        "watch_after_train_leaves": true,
+        "share_sight": false,
+        "claim": "one_active_seeker_per_enemy",
+        "reject_overlap": "center_inside_existing_zone",
+        "stop_on": [
+          "enemy_left_zone",
+          "withdraw",
+          "death",
+          "host_lost"
+        ],
+        "lock_order": [
+          "first_active_entry",
+          "nearest_center",
+          "enemy_uid"
+        ],
+        "splash_domain": "ground",
+        "retarget": false,
+        "manual_credit_cap": 0,
+        "restrict_to_active_wave": true
+      },
+      "sprite_sheet": "assets/sprites/turret_heavy_howitzer_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "156",
+        "840",
+        "空等3秒／出击6秒"
+      ]
+    },
+    {
+      "id": "turret_xf2",
+      "name": "XF2 追甲巡飞弹",
+      "cost": 1150,
+      "unlock_level": 2,
+      "weight": 1370,
+      "slots_required": 2,
+      "control": "auto_special",
+      "damage": 134,
+      "range": 725,
+      "family": "攻坚",
+      "perk": "只追装甲≥20%的敌车｜失去视野就失效",
+      "effect": "arm_xf2",
+      "art_base": "turret_bunker_buster",
+      "armor_pierce": 1.55,
+      "splash_radius": 0,
+      "reload_sec": 4.8,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 530,
+      "params": {
+        "armor_min": 0.2,
+        "armor_inclusive": true,
+        "flight_cap_sec": 3,
+        "minimum_commit_sec": 0.4,
+        "target": "nearest_unclaimed_visible_heavy_ground",
+        "claim": "one_active_seeker_per_enemy",
+        "continuous_sight": true,
+        "retarget": false,
+        "structures": false,
+        "area_damage": false,
+        "manual_credit_cap": 0
+      },
+      "sprite_sheet": "assets/sprites/turret_bunker_buster_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "134",
+        "725",
+        "4.8秒"
+      ]
+    },
+    {
+      "id": "turret_xf8",
+      "name": "XF8 猎哨巡飞弹",
+      "cost": 1280,
+      "unlock_level": 2,
+      "weight": 1450,
+      "slots_required": 2,
+      "control": "auto_special",
+      "damage": 116,
+      "range": 810,
+      "family": "攻坚",
+      "perk": "绕墙反击开火炮哨｜等4秒无果也耗弹",
+      "effect": "arm_xf8",
+      "art_base": "turret_bunker_buster",
+      "armor_pierce": 1,
+      "splash_radius": 0,
+      "reload_sec": 4.4,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "post_required_on_dispatch": true,
+        "arm_trigger": "hostile_post_fire",
+        "watch_sec": 4,
+        "visibility": "required_on_launch_and_lock",
+        "commit_sec": 0.55,
+        "lock_range_u": 810,
+        "bypass_outer_parts": true,
+        "require_live_core": true,
+        "eligible_source": "structure",
+        "ignore_facility_actor": true,
+        "claim": "one_per_post",
+        "cancel_on_retire": true,
+        "refund_on_timeout": false
+      },
+      "sprite_sheet": "assets/sprites/turret_bunker_buster_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "116",
+        "810",
+        "4.4秒"
+      ]
+    },
+    {
+      "id": "turret_pz7",
+      "name": "PZ7 封口炮",
+      "cost": 740,
+      "unlock_level": 1,
+      "weight": 985,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 34,
+      "range": 715,
+      "family": "攻坚",
+      "perk": "直击炮哨推迟开火2秒｜同座6秒一次",
+      "effect": "arm_pz7",
+      "art_base": "turret_bunker_buster",
+      "armor_pierce": 0.99,
+      "splash_radius": 0,
+      "reload_sec": 1,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 700,
+      "params": {
+        "only_post_core_direct": true,
+        "delay_sec": 2,
+        "shared_refractory_sec": 6,
+        "post_schedule_rule": "max(now, next_fire)+2",
+        "affects_inflight": false,
+        "max_post_delay_per_hit": 2
+      },
+      "sprite_sheet": "assets/sprites/turret_bunker_buster_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "34",
+        "715",
+        "1.00秒"
+      ]
+    },
+    {
+      "id": "turret_pj6",
+      "name": "PJ6 拆墙双炮",
+      "cost": 1100,
+      "unlock_level": 2,
+      "weight": 1570,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 54,
+      "range": 745,
+      "family": "攻坚",
+      "perk": "轰塌敌方建筑后，沿缺口补一发",
+      "effect": "arm_pj6",
+      "art_base": "turret_twin_cannon",
+      "armor_pierce": 1.1,
+      "splash_radius": 0,
+      "reload_sec": 1.65,
+      "burst_count": 2,
+      "burst_interval_sec": 0.18,
+      "projectile_speed": 730,
+      "params": {
+        "trigger": "direct_enemy_part_destroyed_by_first",
+        "second_delay_after_destroy_sec": 0.18,
+        "fixed_heading": true,
+        "second_max_range_u": 745,
+        "second_from": "current_mount",
+        "trigger_second_only_once": true,
+        "manual_credit_cap": 1,
+        "civilian_trigger": false,
+        "chain": false
+      },
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "54＋54",
+        "745",
+        "1.65秒"
+      ]
+    },
+    {
+      "id": "turret_wb6",
+      "name": "WB6 微波干扰阵",
+      "cost": 1150,
+      "unlock_level": 2,
+      "weight": 980,
+      "slots_required": 2,
+      "control": "auto_special",
+      "damage": 0,
+      "range": 650,
+      "family": "控场",
+      "perk": "无人机停火2秒，通信断援4秒｜无伤害",
+      "effect": "arm_wb6",
+      "art_base": "turret_mg",
+      "armor_pierce": 0,
+      "splash_radius": 0,
+      "reload_sec": 6,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "valid_drone_ids": [
+          "enemy_c49",
+          "enemy_c50",
+          "enemy_c63"
+        ],
+        "support_trait": "link",
+        "ignore_traits": [
+          "repair"
+        ],
+        "sector_width_deg": 100,
+        "target_cap": 3,
+        "sector_aim": "nearest_valid_visible",
+        "priority": [
+          "nearest",
+          "enemy_uid"
+        ],
+        "drone_cease_fire_sec": 2,
+        "drone_reload": "count_down_to_zero_without_backlog",
+        "cancel_support_sec": 4,
+        "block_only_next_support_events": true,
+        "target_refractory_sec": 8,
+        "ready_when_no_candidates": true,
+        "burn_fuel": false
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "最多3个",
+        "650",
+        "6秒"
+      ]
+    },
+    {
+      "id": "turret_wd2",
+      "name": "WD2 护送烟幕筒",
+      "cost": 520,
+      "unlock_level": 1,
+      "weight": 455,
+      "slots_required": 1,
+      "control": "auto_special",
+      "damage": 0,
+      "range": 0,
+      "family": "控场",
+      "perk": "邻接客货车受击后，敌方索敌距离−30%",
+      "effect": "arm_wd2",
+      "art_base": "turret_mg",
+      "armor_pierce": 0,
+      "splash_radius": 0,
+      "reload_sec": 10,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "protect_offsets": [
+          -1,
+          1
+        ],
+        "roles": [
+          "mission_passenger",
+          "mission_cargo",
+          "freight",
+          "bounty"
+        ],
+        "trigger": "first_enemy_hit_on_living_adjacent_freight",
+        "duration_sec": 3,
+        "new_lock_range_factor": 0.7,
+        "target_domain": "ground_vehicle",
+        "shared_refractory_sec": 10,
+        "affect_existing_rounds": false,
+        "weather_combination": "multiply_once",
+        "one_car_per_activation": true
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "3秒",
+        "相邻客货车",
+        "10秒"
+      ]
+    },
+    {
+      "id": "turret_wr9",
+      "name": "WR9 诱饵无人机",
+      "cost": 675,
+      "unlock_level": 2,
+      "weight": 530,
+      "slots_required": 1,
+      "control": "auto_special",
+      "damage": 0,
+      "range": 440,
+      "family": "控场",
+      "perk": "骗走一辆敌车的一轮射击｜只护母车",
+      "effect": "arm_wr9",
+      "art_base": "turret_mg",
+      "armor_pierce": 0,
+      "splash_radius": 0,
+      "reload_sec": 7,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "trigger": "before_first_shot_at_host",
+        "radius_u": 440,
+        "decoy_offset_u": 96,
+        "decoy_frame": "outward_from_car",
+        "single_enemy_burst": true,
+        "regular_collision": true,
+        "shared_per_host_sec": 7,
+        "expiry": "burst_ends_or_target_lost",
+        "reward": false,
+        "spawn_actor": false
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "引走1轮",
+        "440",
+        "7秒"
+      ]
+    },
+    {
+      "id": "turret_wr2",
+      "name": "WR2 巡线无人机",
+      "cost": 565,
+      "unlock_level": 1,
+      "weight": 420,
+      "slots_required": 1,
+      "control": "auto_special",
+      "damage": 0,
+      "range": 820,
+      "family": "勤务",
+      "perk": "照亮前方820u处5秒｜停车换岔即收回",
+      "effect": "arm_wr2",
+      "art_base": "turret_mg",
+      "armor_pierce": 0,
+      "splash_radius": 0,
+      "reload_sec": 6,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "probe_offset_u": 820,
+        "vision_radius_u": 180,
+        "weather_radius_factor": "player_sight_factor",
+        "sortie_sec": 5,
+        "min_speed_exclusive_kmh": 0.05,
+        "retire_on": [
+          "stop",
+          "turnout_change_ahead",
+          "cab_change",
+          "actual_reverse",
+          "no_forward_path",
+          "host_lost"
+        ],
+        "trigger_mission": false,
+        "range_bonus_u": 0,
+        "same_viewpoint_shared": true,
+        "allow_trigger_when_short": false,
+        "allow_fire_beyond_view": false
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "照亮180u",
+        "前方820",
+        "飞5秒歇6秒"
+      ]
+    },
+    {
+      "id": "turret_wr3",
+      "name": "WR3 检修无人机",
+      "cost": 865,
+      "unlock_level": 1,
+      "weight": 855,
+      "slots_required": 2,
+      "control": "auto_special",
+      "damage": 0,
+      "range": 0,
+      "family": "勤务",
+      "perk": "半血以下修24点｜≤25km/h，每车一次",
+      "effect": "arm_wr3",
+      "art_base": "turret_mg",
+      "armor_pierce": 0,
+      "splash_radius": 0,
+      "reload_sec": 6,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 0,
+      "params": {
+        "max_speed_kmh": 25,
+        "threshold_exclusive": 0.5,
+        "repair_hp": 24,
+        "hold_sec": 2,
+        "trip_quota_per_car": 1,
+        "selection": "minimum_living_hp_ratio",
+        "reserve_by": "car_instance_uid",
+        "recheck_live_and_speed": true,
+        "heal_limit": "min(24, max_hp - hp)",
+        "on_abort": "no_heal_no_quota_use",
+        "clear_damage_log": false,
+        "call_crew_repair": false,
+        "revive": false,
+        "quota_resets": "new_trip_only",
+        "recheck_hp_ratio_at_finish": false,
+        "skip_full_or_destroyed": true,
+        "charge_if_positive_heal": true
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "sortie",
+      "display": [
+        "修复24",
+        "全列",
+        "6秒"
+      ]
+    },
+    {
+      "id": "turret_qd4",
+      "name": "QD4 供弹机枪",
+      "cost": 480,
+      "unlock_level": 1,
+      "weight": 525,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 6,
+      "range": 300,
+      "family": "勤务",
+      "perk": "同车手动炮装填时间−20%｜本枪停火1秒后",
+      "effect": "arm_qd4",
+      "art_base": "turret_mg",
+      "armor_pierce": 0.48,
+      "splash_radius": 0,
+      "reload_sec": 0.32,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 780,
+      "params": {
+        "idle_sec": 1,
+        "progress_factor": 1.25,
+        "only_same_car": true,
+        "recipient_control": "manual",
+        "eligible": "mechanical_reload_only",
+        "exclude": [
+          "burst_delay",
+          "flight",
+          "recharge",
+          "cooling",
+          "deploy",
+          "reversal",
+          "support_ready",
+          "brake_energy"
+        ],
+        "stack_max": 1,
+        "when_disabled": "resume_at_current_progress"
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "6",
+        "300",
+        "0.32秒"
+      ]
+    },
+    {
+      "id": "turret_qz5",
+      "name": "QZ5 集火指挥枪",
+      "cost": 630,
+      "unlock_level": 2,
+      "weight": 525,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 11,
+      "range": 635,
+      "family": "勤务",
+      "perk": "直击敌车后，自动对地炮集火2秒",
+      "effect": "arm_qz5",
+      "art_base": "turret_mg",
+      "armor_pierce": 0.68,
+      "splash_radius": 0,
+      "reload_sec": 0.42,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 975,
+      "params": {
+        "trigger": "direct_ground_vehicle_hit",
+        "focus_sec": 2,
+        "eligible_control": "auto_ground",
+        "eligible_effects": "normal_and_independent_sides_within_arc",
+        "exclude": [
+          "air",
+          "uav",
+          "special",
+          "intercept",
+          "dedicated_structure"
+        ],
+        "requires_own_range": true,
+        "requires_own_sight": true,
+        "last_order_wins": true,
+        "damage_bonus": 0,
+        "manual_credit_cap": 1
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "11",
+        "635",
+        "0.42秒"
+      ]
+    },
+    {
+      "id": "turret_pf2",
+      "name": "PF2 折返机炮",
+      "cost": 735,
+      "unlock_level": 2,
+      "weight": 770,
+      "slots_required": 1,
+      "control": "auto_ground",
+      "damage": 15,
+      "range": 550,
+      "family": "追击",
+      "perk": "折返首轮三连发｜先同向跑满300u",
+      "effect": "arm_pf2",
+      "art_base": "turret_mg",
+      "armor_pierce": 0.69,
+      "splash_radius": 0,
+      "reload_sec": 0.49,
+      "burst_count": 3,
+      "burst_interval_sec": 0.12,
+      "projectile_speed": 898,
+      "params": {
+        "travel_u": 300,
+        "require_same_signed_motion": true,
+        "minimum_motion_kmh": 0.05,
+        "time_after_reverse_sec": 5,
+        "normal_count": 1,
+        "charged_count": 3,
+        "charge_cap": 1,
+        "forward_of": "new_direction_lead",
+        "range_origin": "mount",
+        "reset_on": [
+          "spent",
+          "timeout",
+          "next_reverse",
+          "cab_change"
+        ],
+        "arm_on": "signed_actual_velocity_flip",
+        "do_not_count": [
+          "stop",
+          "lever_only",
+          "cab_only"
+        ],
+        "trigger_domain": "ground"
+      },
+      "sprite_sheet": "assets/sprites/turret_mg_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "15×1或3",
+        "550",
+        "0.49秒"
+      ]
+    },
+    {
+      "id": "turret_pd2",
+      "name": "PD2 弯道稳瞄炮",
+      "cost": 675,
+      "unlock_level": 1,
+      "weight": 750,
+      "slots_required": 1,
+      "control": "manual",
+      "damage": 31,
+      "range": 695,
+      "family": "追击",
+      "perk": "过弯保持瞄向｜直道无加成",
+      "effect": "arm_pd2",
+      "art_base": "turret_cannon",
+      "armor_pierce": 0.89,
+      "splash_radius": 6,
+      "reload_sec": 0.66,
+      "burst_count": 1,
+      "burst_interval_sec": 0,
+      "projectile_speed": 844,
+      "params": {
+        "base_drive": "turret_cannon",
+        "compensation_cap_deg_per_sec": 105,
+        "compensate_hull_only": true,
+        "preserve_target_world_bearing": true,
+        "max_target_traverse_deg_per_sec": 240,
+        "consume_rotation_budget": true,
+        "reset_on": [
+          "teleport",
+          "cab_change"
+        ],
+        "manual_credit_cap": 1,
+        "drive_ramp_sec": 0.11
+      },
+      "sprite_sheet": "assets/sprites/turret_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "31",
+        "695",
+        "0.66秒"
+      ]
+    },
+    {
+      "id": "turret_zd7",
+      "name": "ZD7 制动蓄能炮",
+      "cost": 1070,
+      "unlock_level": 2,
+      "weight": 1460,
+      "slots_required": 2,
+      "control": "manual",
+      "damage": 46,
+      "range": 755,
+      "family": "追击",
+      "perk": "下一轮双发｜常规制动降速25km/h",
+      "effect": "arm_zd7",
+      "art_base": "turret_twin_cannon",
+      "armor_pierce": 1.07,
+      "splash_radius": 12,
+      "reload_sec": 0.9,
+      "burst_count": 2,
+      "burst_interval_sec": 0.16,
+      "projectile_speed": 778,
+      "params": {
+        "speed_loss_kmh": 25,
+        "braking_type": "continuous_service",
+        "max_charges": 1,
+        "charge_per_service": 1,
+        "normal_count": 1,
+        "charged_count": 2,
+        "activation": "next_legal_fire",
+        "ignored": [
+          "emergency",
+          "coasting",
+          "collision",
+          "cab_change",
+          "speed_jump",
+          "forced_stop"
+        ],
+        "reset_partial_on": [
+          "brake_release",
+          "emergency",
+          "coasting",
+          "speed_rise",
+          "cab_change",
+          "stop"
+        ],
+        "adds_fuel": 0,
+        "manual_credit_cap": 1
+      },
+      "sprite_sheet": "assets/sprites/turret_twin_cannon_body.png",
+      "sprite_grid": [
+        8,
+        4
+      ],
+      "anchor": [
+        64,
+        64
+      ],
+      "rail_kind": "cannon",
+      "display": [
+        "46×1或2",
+        "755",
+        "0.90秒"
+      ]
+    }
+  ]
+}

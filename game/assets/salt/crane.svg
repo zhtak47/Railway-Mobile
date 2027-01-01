@@ -1,0 +1,579 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="cYellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DDA63E"/>
+      <stop offset="52%" stop-color="#BC8327"/>
+      <stop offset="100%" stop-color="#875A16"/>
+    </linearGradient>
+    <linearGradient id="cYellowV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2AC44"/>
+      <stop offset="55%" stop-color="#BA8226"/>
+      <stop offset="100%" stop-color="#805514"/>
+    </linearGradient>
+    <linearGradient id="cSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#565F65"/>
+      <stop offset="48%" stop-color="#394045"/>
+      <stop offset="100%" stop-color="#202529"/>
+    </linearGradient>
+    <linearGradient id="cSteelH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5A6369"/>
+      <stop offset="48%" stop-color="#383F44"/>
+      <stop offset="100%" stop-color="#1E2326"/>
+    </linearGradient>
+    <linearGradient id="cSteelDiag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#656F75"/>
+      <stop offset="55%" stop-color="#3B4247"/>
+      <stop offset="100%" stop-color="#1F2428"/>
+    </linearGradient>
+    <linearGradient id="cPrimer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8D442F"/>
+      <stop offset="100%" stop-color="#5A281A"/>
+    </linearGradient>
+    <linearGradient id="cCabGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#96B2B8"/>
+      <stop offset="45%" stop-color="#4B6A75"/>
+      <stop offset="100%" stop-color="#1E2D34"/>
+    </linearGradient>
+    <linearGradient id="cPlateBg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#353B36"/>
+      <stop offset="100%" stop-color="#1F2320"/>
+    </linearGradient>
+    <linearGradient id="cDrum" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7B848A"/>
+      <stop offset="32%" stop-color="#4E565C"/>
+      <stop offset="72%" stop-color="#2B3035"/>
+      <stop offset="100%" stop-color="#191C1F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- CONTACT SHADOWS ON RUNWAYS & OUTRIGGERS (light from top-left -> shadow bottom-right) -->
+  <g id="contact-shadows">
+    <!-- North runway contact shadow under wheels & sill beam -->
+    <rect x="77" y="52" width="366" height="35" rx="4" fill="#171410" opacity="0.34"/>
+    <rect x="81" y="55" width="366" height="35" rx="4" fill="#171410" opacity="0.18"/>
+    <polygon points="112,86 196,86 186,142 126,142" fill="#171410" opacity="0.24"/>
+    <polygon points="324,86 408,86 394,142 334,142" fill="#171410" opacity="0.24"/>
+    <!-- North wheel bogie ground contact shadows -->
+    <g fill="#14110D" opacity="0.46">
+      <rect x="88" y="45" width="18" height="9" rx="2"/>
+      <rect x="114" y="45" width="18" height="9" rx="2"/>
+      <rect x="386" y="45" width="18" height="9" rx="2"/>
+      <rect x="412" y="45" width="18" height="9" rx="2"/>
+      <rect x="88" y="83" width="18" height="9" rx="2"/>
+      <rect x="114" y="83" width="18" height="9" rx="2"/>
+      <rect x="386" y="83" width="18" height="9" rx="2"/>
+      <rect x="412" y="83" width="18" height="9" rx="2"/>
+    </g>
+
+    <!-- South runway contact shadow under wheels & sill beam -->
+    <rect x="77" y="434" width="366" height="35" rx="4" fill="#171410" opacity="0.36"/>
+    <rect x="81" y="437" width="366" height="35" rx="4" fill="#171410" opacity="0.18"/>
+    <polygon points="126,378 186,378 196,434 112,434" fill="#171410" opacity="0.24"/>
+    <polygon points="334,378 394,378 408,434 324,434" fill="#171410" opacity="0.24"/>
+    <!-- South wheel bogie ground contact shadows -->
+    <g fill="#14110D" opacity="0.46">
+      <rect x="88" y="427" width="18" height="9" rx="2"/>
+      <rect x="114" y="427" width="18" height="9" rx="2"/>
+      <rect x="386" y="427" width="18" height="9" rx="2"/>
+      <rect x="412" y="427" width="18" height="9" rx="2"/>
+      <rect x="88" y="465" width="18" height="9" rx="2"/>
+      <rect x="114" y="465" width="18" height="9" rx="2"/>
+      <rect x="386" y="465" width="18" height="9" rx="2"/>
+      <rect x="412" y="465" width="18" height="9" rx="2"/>
+    </g>
+  </g>
+
+  <!-- NORTH GANTRY BOGIE CARRIAGE & PORTAL OUTRIGGERS (anchored to runway rails y=45 & y=84.5) -->
+  <g id="north-legs">
+    <!-- Flanged rail travel wheels & axle boxes -->
+    <g fill="#1E2327" stroke="#131619" stroke-width="1.2">
+      <!-- Outer rail wheels (y=42..50) -->
+      <rect x="86" y="42" width="16" height="8" rx="2"/>
+      <rect x="112" y="42" width="16" height="8" rx="2"/>
+      <rect x="384" y="42" width="16" height="8" rx="2"/>
+      <rect x="410" y="42" width="16" height="8" rx="2"/>
+      <!-- Inner rail wheels (y=80..88) -->
+      <rect x="86" y="80" width="16" height="8" rx="2"/>
+      <rect x="112" y="80" width="16" height="8" rx="2"/>
+      <rect x="384" y="80" width="16" height="8" rx="2"/>
+      <rect x="410" y="80" width="16" height="8" rx="2"/>
+    </g>
+    <!-- Machined wheel flange highlights -->
+    <g stroke="#8E99A2" stroke-width="1.1" opacity="0.85">
+      <line x1="88" y1="43.5" x2="100" y2="43.5"/>
+      <line x1="114" y1="43.5" x2="126" y2="43.5"/>
+      <line x1="386" y1="43.5" x2="398" y2="43.5"/>
+      <line x1="412" y1="43.5" x2="424" y2="43.5"/>
+      <line x1="88" y1="86.5" x2="100" y2="86.5"/>
+      <line x1="114" y1="86.5" x2="126" y2="86.5"/>
+      <line x1="386" y1="86.5" x2="398" y2="86.5"/>
+      <line x1="412" y1="86.5" x2="424" y2="86.5"/>
+    </g>
+
+    <!-- End-stop hydraulic buffers -->
+    <rect x="68" y="55" width="7" height="20" rx="1.5" fill="#2A3035" stroke="#14171A" stroke-width="1.2"/>
+    <rect x="66" y="58" width="4" height="14" rx="1" fill="#5D666D"/>
+    <rect x="437" y="55" width="7" height="20" rx="1.5" fill="#2A3035" stroke="#14171A" stroke-width="1.2"/>
+    <rect x="442" y="58" width="4" height="14" rx="1" fill="#5D666D"/>
+
+    <!-- North longitudinal end-carriage sill beam -->
+    <rect x="74" y="48" width="364" height="34" rx="3" fill="url(#cSteel)" stroke="#16191C" stroke-width="1.8"/>
+    <!-- Recessed steel rib panels & inspection hatches -->
+    <rect x="104" y="52" width="112" height="26" fill="#2D3338" stroke="#1D2125" stroke-width="1"/>
+    <rect x="224" y="52" width="64" height="26" fill="#32383D" stroke="#1D2125" stroke-width="1"/>
+    <rect x="296" y="52" width="112" height="26" fill="#2D3338" stroke="#1D2125" stroke-width="1"/>
+    <!-- Oil & grease weathering patches near bogie drives -->
+    <ellipse cx="107" cy="65" rx="16" ry="9" fill="#171512" opacity="0.42"/>
+    <ellipse cx="405" cy="65" rx="16" ry="9" fill="#171512" opacity="0.38"/>
+    <polygon points="236,54 274,56 268,75 232,72" fill="#4A3828" opacity="0.28"/>
+
+    <!-- Weathered Yellow-Black Hazard End Bumpers (left & right) -->
+    <g id="north-hazard-left">
+      <rect x="76" y="50" width="24" height="30" fill="url(#cYellow)" stroke="#191B1C" stroke-width="1"/>
+      <polygon points="76,50 86,50 76,63" fill="#212426"/>
+      <polygon points="94,50 100,50 100,58 84,80 76,80 76,74" fill="#212426"/>
+      <polygon points="100,67 100,80 91,80" fill="#212426"/>
+      <!-- Paint chips & primer scrape -->
+      <polygon points="78,52 84,53 81,59 77,57" fill="url(#cPrimer)"/>
+      <polygon points="92,72 99,70 98,78 90,78" fill="#4B5257"/>
+      <rect x="77" y="61" width="6" height="4" fill="#1C1E1F" opacity="0.55"/>
+    </g>
+    <g id="north-hazard-right">
+      <rect x="412" y="50" width="24" height="30" fill="url(#cYellow)" stroke="#191B1C" stroke-width="1"/>
+      <polygon points="412,50 422,50 412,63" fill="#212426"/>
+      <polygon points="430,50 436,50 436,58 420,80 412,80 412,74" fill="#212426"/>
+      <polygon points="436,67 436,80 427,80" fill="#212426"/>
+      <!-- Paint chips & dust -->
+      <polygon points="424,52 434,53 431,58 422,56" fill="url(#cPrimer)"/>
+      <polygon points="414,68 421,71 418,78 413,77" fill="#4B5257"/>
+    </g>
+
+    <!-- Drive motor housings & axle bearing caps on north sill -->
+    <g fill="#454E54" stroke="#181C1F" stroke-width="1.2">
+      <rect x="82" y="54" width="14" height="22" rx="1.5"/>
+      <rect x="111" y="53" width="22" height="24" rx="2"/>
+      <rect x="379" y="53" width="22" height="24" rx="2"/>
+      <rect x="416" y="54" width="14" height="22" rx="1.5"/>
+    </g>
+    <g stroke="#22272B" stroke-width="1.1">
+      <line x1="115" y1="57" x2="129" y2="57"/>
+      <line x1="115" y1="61" x2="129" y2="61"/>
+      <line x1="115" y1="65" x2="129" y2="65"/>
+      <line x1="115" y1="69" x2="129" y2="69"/>
+      <line x1="383" y1="57" x2="397" y2="57"/>
+      <line x1="383" y1="61" x2="397" y2="61"/>
+      <line x1="383" y1="65" x2="397" y2="65"/>
+      <line x1="383" y1="69" x2="397" y2="69"/>
+    </g>
+    <!-- Top rim highlight -->
+    <line x1="77" y1="49.5" x2="435" y2="49.5" stroke="#B6C0C7" stroke-width="1.3" opacity="0.65"/>
+
+    <!-- Flared Outrigger Portal Legs (North) -->
+    <polygon points="108,82 194,82 182,138 122,138" fill="url(#cYellow)" stroke="#1B1E20" stroke-width="1.8"/>
+    <polygon points="116,84 186,84 176,134 128,134" fill="none" stroke="#6B4713" stroke-width="1.2" opacity="0.6"/>
+    <!-- Scuffed dark warning band & peeling paint on north-left leg -->
+    <polygon points="111,88 192,88 190,97 113,97" fill="#232629" opacity="0.88"/>
+    <polygon points="118,104 142,102 136,118 120,120" fill="url(#cPrimer)" opacity="0.82"/>
+    <polygon points="164,114 181,112 178,128 160,126" fill="#3B4146" opacity="0.72"/>
+    <polygon points="124,129 148,128 145,136 123,136" fill="#6F6554" opacity="0.45"/>
+
+    <polygon points="318,82 404,82 390,138 330,138" fill="url(#cYellow)" stroke="#1B1E20" stroke-width="1.8"/>
+    <polygon points="326,84 396,84 384,134 336,134" fill="none" stroke="#6B4713" stroke-width="1.2" opacity="0.6"/>
+    <!-- Scuffed dark warning band & peeling paint on north-right leg -->
+    <polygon points="320,88 401,88 399,97 322,97" fill="#232629" opacity="0.88"/>
+    <polygon points="365,103 392,105 388,120 368,118" fill="url(#cPrimer)" opacity="0.82"/>
+    <polygon points="334,118 352,115 350,130 331,131" fill="#3B4146" opacity="0.72"/>
+
+    <!-- North Gusset Plates & Rivets -->
+    <g fill="#2F363B" stroke="#181C1F" stroke-width="1.2">
+      <rect x="130" y="70" width="48" height="19" rx="2"/>
+      <rect x="334" y="70" width="48" height="19" rx="2"/>
+    </g>
+    <g fill="#B9B2A2">
+      <circle cx="136" cy="75" r="1.5"/><circle cx="154" cy="75" r="1.5"/><circle cx="172" cy="75" r="1.5"/>
+      <circle cx="136" cy="84" r="1.5"/><circle cx="154" cy="84" r="1.5"/><circle cx="172" cy="84" r="1.5"/>
+      <circle cx="340" cy="75" r="1.5"/><circle cx="358" cy="75" r="1.5"/><circle cx="376" cy="75" r="1.5"/>
+      <circle cx="340" cy="84" r="1.5"/><circle cx="358" cy="84" r="1.5"/><circle cx="376" cy="84" r="1.5"/>
+    </g>
+
+    <!-- North Cross-Header Girder -->
+    <rect x="122" y="88" width="268" height="24" rx="2" fill="url(#cSteel)" stroke="#171A1D" stroke-width="1.6"/>
+    <rect x="184" y="92" width="144" height="16" fill="#23292E" stroke="#171A1D" stroke-width="1"/>
+    <!-- Header plate rivets & top highlight -->
+    <g fill="#859098" opacity="0.85">
+      <circle cx="196" cy="95" r="1.2"/><circle cx="220" cy="95" r="1.2"/><circle cx="244" cy="95" r="1.2"/>
+      <circle cx="268" cy="95" r="1.2"/><circle cx="292" cy="95" r="1.2"/><circle cx="316" cy="95" r="1.2"/>
+    </g>
+    <line x1="124" y1="89.5" x2="388" y2="89.5" stroke="#CBD4DA" stroke-width="1.2" opacity="0.55"/>
+  </g>
+
+  <!-- SOUTH GANTRY BOGIE CARRIAGE & PORTAL OUTRIGGERS (anchored to runway rails y=427.5 & y=467) -->
+  <g id="south-legs">
+    <!-- Flanged rail travel wheels -->
+    <g fill="#1E2327" stroke="#131619" stroke-width="1.2">
+      <rect x="86" y="424" width="16" height="8" rx="2"/>
+      <rect x="112" y="424" width="16" height="8" rx="2"/>
+      <rect x="384" y="424" width="16" height="8" rx="2"/>
+      <rect x="410" y="424" width="16" height="8" rx="2"/>
+      <rect x="86" y="462" width="16" height="8" rx="2"/>
+      <rect x="112" y="462" width="16" height="8" rx="2"/>
+      <rect x="384" y="462" width="16" height="8" rx="2"/>
+      <rect x="410" y="462" width="16" height="8" rx="2"/>
+    </g>
+    <g stroke="#8E99A2" stroke-width="1.1" opacity="0.85">
+      <line x1="88" y1="425.5" x2="100" y2="425.5"/>
+      <line x1="114" y1="425.5" x2="126" y2="425.5"/>
+      <line x1="386" y1="425.5" x2="398" y2="425.5"/>
+      <line x1="412" y1="425.5" x2="424" y2="425.5"/>
+      <line x1="88" y1="468.5" x2="100" y2="468.5"/>
+      <line x1="114" y1="468.5" x2="126" y2="468.5"/>
+      <line x1="386" y1="468.5" x2="398" y2="468.5"/>
+      <line x1="412" y1="468.5" x2="424" y2="468.5"/>
+    </g>
+
+    <!-- End-stop hydraulic buffers -->
+    <rect x="68" y="437" width="7" height="20" rx="1.5" fill="#2A3035" stroke="#14171A" stroke-width="1.2"/>
+    <rect x="66" y="440" width="4" height="14" rx="1" fill="#5D666D"/>
+    <rect x="437" y="437" width="7" height="20" rx="1.5" fill="#2A3035" stroke="#14171A" stroke-width="1.2"/>
+    <rect x="442" y="440" width="4" height="14" rx="1" fill="#5D666D"/>
+
+    <!-- South longitudinal end-carriage sill beam -->
+    <rect x="74" y="430" width="364" height="34" rx="3" fill="url(#cSteel)" stroke="#16191C" stroke-width="1.8"/>
+    <rect x="104" y="434" width="112" height="26" fill="#2D3338" stroke="#1D2125" stroke-width="1"/>
+    <rect x="224" y="434" width="64" height="26" fill="#32383D" stroke="#1D2125" stroke-width="1"/>
+    <rect x="296" y="434" width="112" height="26" fill="#2D3338" stroke="#1D2125" stroke-width="1"/>
+    <ellipse cx="110" cy="447" rx="17" ry="9" fill="#171512" opacity="0.4"/>
+    <ellipse cx="401" cy="447" rx="15" ry="9" fill="#171512" opacity="0.42"/>
+    <polygon points="316,437 356,439 349,456 312,453" fill="#523C28" opacity="0.28"/>
+
+    <!-- Weathered Yellow-Black Hazard End Bumpers (south) -->
+    <g id="south-hazard-left">
+      <rect x="76" y="432" width="24" height="30" fill="url(#cYellow)" stroke="#191B1C" stroke-width="1"/>
+      <polygon points="76,432 86,432 76,445" fill="#212426"/>
+      <polygon points="94,432 100,432 100,440 84,462 76,462 76,456" fill="#212426"/>
+      <polygon points="100,449 100,462 91,462" fill="#212426"/>
+      <polygon points="88,434 97,435 95,442 86,440" fill="url(#cPrimer)"/>
+      <polygon points="77,450 84,452 82,460 76,460" fill="#4B5257"/>
+    </g>
+    <g id="south-hazard-right">
+      <rect x="412" y="432" width="24" height="30" fill="url(#cYellow)" stroke="#191B1C" stroke-width="1"/>
+      <polygon points="412,432 422,432 412,445" fill="#212426"/>
+      <polygon points="430,432 436,432 436,440 420,462 412,462 412,456" fill="#212426"/>
+      <polygon points="436,449 436,462 427,462" fill="#212426"/>
+      <polygon points="414,435 422,437 419,444 413,441" fill="#4B5257"/>
+      <polygon points="426,452 435,451 434,460 424,459" fill="url(#cPrimer)"/>
+    </g>
+
+    <!-- Drive motor housings -->
+    <g fill="#454E54" stroke="#181C1F" stroke-width="1.2">
+      <rect x="82" y="436" width="14" height="22" rx="1.5"/>
+      <rect x="111" y="435" width="22" height="24" rx="2"/>
+      <rect x="379" y="435" width="22" height="24" rx="2"/>
+      <rect x="416" y="436" width="14" height="22" rx="1.5"/>
+    </g>
+    <line x1="77" y1="431.5" x2="435" y2="431.5" stroke="#B6C0C7" stroke-width="1.2" opacity="0.58"/>
+
+    <!-- Flared Outrigger Portal Legs (South) -->
+    <polygon points="122,374 182,374 194,430 108,430" fill="url(#cYellow)" stroke="#1B1E20" stroke-width="1.8"/>
+    <polygon points="113,415 190,415 192,424 111,424" fill="#232629" opacity="0.88"/>
+    <polygon points="128,383 150,385 144,401 124,398" fill="url(#cPrimer)" opacity="0.8"/>
+    <polygon points="164,392 184,394 186,410 162,407" fill="#3B4146" opacity="0.72"/>
+
+    <polygon points="330,374 390,374 404,430 318,430" fill="url(#cYellow)" stroke="#1B1E20" stroke-width="1.8"/>
+    <polygon points="322,415 399,415 401,424 320,424" fill="#232629" opacity="0.88"/>
+    <polygon points="335,388 358,386 355,404 331,402" fill="#3B4146" opacity="0.72"/>
+    <polygon points="370,396 392,398 395,412 368,410" fill="url(#cPrimer)" opacity="0.82"/>
+
+    <!-- South Gusset Plates & Rivets -->
+    <g fill="#2F363B" stroke="#181C1F" stroke-width="1.2">
+      <rect x="130" y="423" width="48" height="19" rx="2"/>
+      <rect x="334" y="423" width="48" height="19" rx="2"/>
+    </g>
+    <g fill="#B9B2A2">
+      <circle cx="136" cy="428" r="1.5"/><circle cx="154" cy="428" r="1.5"/><circle cx="172" cy="428" r="1.5"/>
+      <circle cx="136" cy="437" r="1.5"/><circle cx="154" cy="437" r="1.5"/><circle cx="172" cy="437" r="1.5"/>
+      <circle cx="340" cy="428" r="1.5"/><circle cx="358" cy="428" r="1.5"/><circle cx="376" cy="428" r="1.5"/>
+      <circle cx="340" cy="437" r="1.5"/><circle cx="358" cy="437" r="1.5"/><circle cx="376" cy="437" r="1.5"/>
+    </g>
+
+    <!-- South Cross-Header Girder -->
+    <rect x="122" y="400" width="268" height="24" rx="2" fill="url(#cSteel)" stroke="#171A1D" stroke-width="1.6"/>
+    <rect x="184" y="404" width="144" height="16" fill="#23292E" stroke="#171A1D" stroke-width="1"/>
+    <line x1="124" y1="401.5" x2="388" y2="401.5" stroke="#CBD4DA" stroke-width="1.1" opacity="0.5"/>
+  </g>
+
+  <!-- TWIN SPANNING OPEN-LATTICE BOX-TRUSS GIRDERS -->
+  <!-- Note: Open truss windows allow rails and central train to peek through the structural steelwork! -->
+  <g id="spanning-trusses">
+    <!-- LEFT SPANNING TRUSS GIRDER (x = 128..180, y = 84..428) -->
+    <g id="left-girder">
+      <!-- Left maintenance catwalk grating along outer edge (x = 119..128) -->
+      <rect x="119" y="112" width="9" height="288" fill="#262C30" stroke="#14181B" stroke-width="1.1"/>
+      <g stroke="#5A636A" stroke-width="1.2">
+        <line x1="120" y1="120" x2="127" y2="120"/><line x1="120" y1="132" x2="127" y2="132"/>
+        <line x1="120" y1="144" x2="127" y2="144"/><line x1="120" y1="156" x2="127" y2="156"/>
+        <line x1="120" y1="168" x2="127" y2="168"/><line x1="120" y1="180" x2="127" y2="180"/>
+        <line x1="120" y1="192" x2="127" y2="192"/><line x1="120" y1="204" x2="127" y2="204"/>
+        <line x1="120" y1="216" x2="127" y2="216"/><line x1="120" y1="228" x2="127" y2="228"/>
+        <line x1="120" y1="240" x2="127" y2="240"/><line x1="120" y1="252" x2="127" y2="252"/>
+        <line x1="120" y1="264" x2="127" y2="264"/><line x1="120" y1="276" x2="127" y2="276"/>
+        <line x1="120" y1="288" x2="127" y2="288"/><line x1="120" y1="300" x2="127" y2="300"/>
+        <line x1="120" y1="312" x2="127" y2="312"/><line x1="120" y1="324" x2="127" y2="324"/>
+        <line x1="120" y1="336" x2="127" y2="336"/><line x1="120" y1="348" x2="127" y2="348"/>
+        <line x1="120" y1="360" x2="127" y2="360"/><line x1="120" y1="372" x2="127" y2="372"/>
+        <line x1="120" y1="384" x2="127" y2="384"/><line x1="120" y1="396" x2="127" y2="396"/>
+      </g>
+      <line x1="120" y1="112" x2="120" y2="400" stroke="#A6997A" stroke-width="1.2" opacity="0.7"/>
+
+      <!-- Open-web diagonal X-bracing & cross struts (dark ink outline + steel body + top rim) -->
+      <g stroke="#171B1E" stroke-width="6.2" stroke-linecap="square" fill="none">
+        <polyline points="135,88 173,128 135,170 173,214 135,256 173,298 135,342 173,384 135,424"/>
+        <polyline points="173,88 135,128 173,170 135,214 173,256 135,298 173,342 135,384 173,424"/>
+      </g>
+      <g stroke="url(#cSteelDiag)" stroke-width="3.8" stroke-linecap="square" fill="none">
+        <polyline points="135,88 173,128 135,170 173,214 135,256 173,298 135,342 173,384 135,424"/>
+        <polyline points="173,88 135,128 173,170 135,214 173,256 135,298 173,342 135,384 173,424"/>
+      </g>
+      <g stroke="#96A1A8" stroke-width="0.9" opacity="0.6" fill="none">
+        <polyline points="135,87 173,127 135,169 173,213 135,255 173,297 135,341 173,383 135,423"/>
+      </g>
+
+      <!-- Horizontal bay tie-beams & riveted gusset nodes -->
+      <g fill="#2C3338" stroke="#161A1D" stroke-width="1.2">
+        <rect x="134" y="125" width="40" height="7"/>
+        <rect x="134" y="167" width="40" height="7"/>
+        <rect x="134" y="210" width="40" height="7"/>
+        <rect x="134" y="252" width="40" height="7"/>
+        <rect x="134" y="295" width="40" height="7"/>
+        <rect x="134" y="338" width="40" height="7"/>
+        <rect x="134" y="380" width="40" height="7"/>
+      </g>
+      <!-- Yellow/black warning accents on bay tie-beams near center corridor -->
+      <rect x="142" y="211.5" width="24" height="4" fill="#C99232"/>
+      <rect x="150" y="211.5" width="8" height="4" fill="#1F2326"/>
+      <rect x="142" y="296.5" width="24" height="4" fill="#C99232"/>
+      <rect x="150" y="296.5" width="8" height="4" fill="#1F2326"/>
+
+      <!-- Outer & inner main box-girder chords (weathered yellow over dark steel flanges) -->
+      <rect x="128" y="84" width="11" height="344" fill="url(#cYellowV)" stroke="#171A1C" stroke-width="1.4"/>
+      <rect x="169" y="84" width="11" height="344" fill="url(#cYellowV)" stroke="#171A1C" stroke-width="1.4"/>
+      <!-- Steel inner flange lips -->
+      <rect x="128" y="84" width="3" height="344" fill="#2A3035"/>
+      <rect x="177" y="84" width="3" height="344" fill="#2A3035"/>
+      <!-- Scuffed dark bands & peeled primer patches along left chords -->
+      <g fill="#232629" opacity="0.82">
+        <rect x="130" y="136" width="7" height="16"/>
+        <rect x="130" y="238" width="7" height="20"/>
+        <rect x="130" y="352" width="7" height="16"/>
+        <rect x="171" y="182" width="7" height="18"/>
+        <rect x="171" y="284" width="7" height="18"/>
+      </g>
+      <g fill="url(#cPrimer)" opacity="0.86">
+        <polygon points="131,110 138,113 137,128 131,125"/>
+        <polygon points="131,206 138,209 136,223 131,220"/>
+        <polygon points="132,312 138,314 137,331 131,328"/>
+        <polygon points="171,150 177,153 176,166 171,164"/>
+        <polygon points="171,248 177,252 175,268 171,264"/>
+        <polygon points="171,366 177,368 176,382 171,379"/>
+      </g>
+      <!-- Specular top-down edge highlights & chord rivets -->
+      <line x1="130" y1="86" x2="130" y2="426" stroke="#F4DFAD" stroke-width="1.2" opacity="0.68"/>
+      <line x1="171" y1="86" x2="171" y2="426" stroke="#F4DFAD" stroke-width="1.1" opacity="0.58"/>
+      <g fill="#2D271E">
+        <circle cx="134.5" cy="98" r="1.1"/><circle cx="134.5" cy="128" r="1.1"/><circle cx="134.5" cy="170" r="1.1"/>
+        <circle cx="134.5" cy="213" r="1.1"/><circle cx="134.5" cy="256" r="1.1"/><circle cx="134.5" cy="298" r="1.1"/>
+        <circle cx="134.5" cy="341" r="1.1"/><circle cx="134.5" cy="383" r="1.1"/><circle cx="134.5" cy="414" r="1.1"/>
+      </g>
+      <!-- Inner trolley guide rail lip -->
+      <rect x="180" y="96" width="5" height="320" fill="#4E5860" stroke="#1B2024" stroke-width="1"/>
+      <line x1="181" y1="98" x2="181" y2="414" stroke="#9AA5AE" stroke-width="0.9" opacity="0.7"/>
+    </g>
+
+    <!-- RIGHT SPANNING TRUSS GIRDER (x = 332..384, y = 84..428) -->
+    <g id="right-girder">
+      <!-- Right power festoon cable conduit rail (x = 384..390) -->
+      <rect x="384" y="110" width="4" height="292" fill="#2A3035" stroke="#16191C" stroke-width="1"/>
+      <path d="M387,120 Q393,142 387,164 Q393,186 387,208 Q393,230 387,252 Q393,274 387,296 Q393,318 387,340 Q393,362 387,384" fill="none" stroke="#1B1E20" stroke-width="1.8"/>
+
+      <!-- Open-web diagonal X-bracing & cross struts -->
+      <g stroke="#171B1E" stroke-width="6.2" stroke-linecap="square" fill="none">
+        <polyline points="339,88 377,128 339,170 377,214 339,256 377,298 339,342 377,384 339,424"/>
+        <polyline points="377,88 339,128 377,170 339,214 377,256 339,298 377,342 339,384 377,424"/>
+      </g>
+      <g stroke="url(#cSteelDiag)" stroke-width="3.8" stroke-linecap="square" fill="none">
+        <polyline points="339,88 377,128 339,170 377,214 339,256 377,298 339,342 377,384 339,424"/>
+        <polyline points="377,88 339,128 377,170 339,214 377,256 339,298 377,342 339,384 377,424"/>
+      </g>
+      <g stroke="#96A1A8" stroke-width="0.9" opacity="0.6" fill="none">
+        <polyline points="339,87 377,127 339,169 377,213 339,255 377,297 339,341 377,383 339,423"/>
+      </g>
+
+      <!-- Horizontal bay tie-beams -->
+      <g fill="#2C3338" stroke="#161A1D" stroke-width="1.2">
+        <rect x="338" y="125" width="40" height="7"/>
+        <rect x="338" y="167" width="40" height="7"/>
+        <rect x="338" y="210" width="40" height="7"/>
+        <rect x="338" y="252" width="40" height="7"/>
+        <rect x="338" y="295" width="40" height="7"/>
+        <rect x="338" y="338" width="40" height="7"/>
+        <rect x="338" y="380" width="40" height="7"/>
+      </g>
+      <rect x="346" y="211.5" width="24" height="4" fill="#C99232"/>
+      <rect x="354" y="211.5" width="8" height="4" fill="#1F2326"/>
+      <rect x="346" y="296.5" width="24" height="4" fill="#C99232"/>
+      <rect x="354" y="296.5" width="8" height="4" fill="#1F2326"/>
+
+      <!-- Outer & inner main box-girder chords -->
+      <rect x="332" y="84" width="11" height="344" fill="url(#cYellowV)" stroke="#171A1C" stroke-width="1.4"/>
+      <rect x="373" y="84" width="11" height="344" fill="url(#cYellowV)" stroke="#171A1C" stroke-width="1.4"/>
+      <rect x="332" y="84" width="3" height="344" fill="#2A3035"/>
+      <rect x="381" y="84" width="3" height="344" fill="#2A3035"/>
+      <!-- Scuffed dark bands & peeled primer patches along right chords -->
+      <g fill="#232629" opacity="0.82">
+        <rect x="335" y="148" width="6" height="18"/>
+        <rect x="335" y="258" width="6" height="20"/>
+        <rect x="375" y="122" width="6" height="16"/>
+        <rect x="375" y="232" width="6" height="18"/>
+        <rect x="375" y="346" width="6" height="16"/>
+      </g>
+      <g fill="url(#cPrimer)" opacity="0.86">
+        <polygon points="335,104 341,106 340,122 335,119"/>
+        <polygon points="335,296 341,299 339,315 335,311"/>
+        <polygon points="375,168 381,170 380,185 375,182"/>
+        <polygon points="375,274 381,277 379,294 375,290"/>
+        <polygon points="375,388 381,390 380,405 375,402"/>
+      </g>
+      <line x1="334" y1="86" x2="334" y2="426" stroke="#F4DFAD" stroke-width="1.1" opacity="0.58"/>
+      <line x1="375" y1="86" x2="375" y2="426" stroke="#F4DFAD" stroke-width="1.2" opacity="0.68"/>
+      <g fill="#2D271E">
+        <circle cx="377.5" cy="98" r="1.1"/><circle cx="377.5" cy="128" r="1.1"/><circle cx="377.5" cy="170" r="1.1"/>
+        <circle cx="377.5" cy="213" r="1.1"/><circle cx="377.5" cy="256" r="1.1"/><circle cx="377.5" cy="298" r="1.1"/>
+        <circle cx="377.5" cy="341" r="1.1"/><circle cx="377.5" cy="383" r="1.1"/><circle cx="377.5" cy="414" r="1.1"/>
+      </g>
+      <!-- Inner trolley guide rail lip -->
+      <rect x="327" y="96" width="5" height="320" fill="#4E5860" stroke="#1B2024" stroke-width="1"/>
+      <line x1="328" y1="98" x2="328" y2="414" stroke="#9AA5AE" stroke-width="0.9" opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- OVERHEAD TROLLEY, OPERATOR CAB, WINCH DRUM, 03 ENGINEERING PLATE & HOOK -->
+  <!-- Positioned strictly in upper hoist bay (y = 110..200) so center track bay (y = 201..398) remains open -->
+  <g id="trolley-and-hook">
+    <!-- Subtle shadow cast beneath trolley bridge onto inner rails -->
+    <rect x="187" y="118" width="142" height="34" rx="2" fill="#15120E" opacity="0.32"/>
+
+    <!-- Trolley guide wheel brackets clamping inner guide rails -->
+    <g fill="#22272B" stroke="#121518" stroke-width="1">
+      <rect x="181" y="116" width="6" height="10" rx="1"/>
+      <rect x="181" y="136" width="6" height="10" rx="1"/>
+      <rect x="325" y="116" width="6" height="10" rx="1"/>
+      <rect x="325" y="136" width="6" height="10" rx="1"/>
+    </g>
+
+    <!-- Trolley cross-frame deck -->
+    <rect x="185" y="113" width="142" height="35" rx="2" fill="url(#cSteel)" stroke="#16191C" stroke-width="1.6"/>
+    <rect x="188" y="116" width="136" height="29" fill="#292F34" stroke="#1A1E22" stroke-width="1"/>
+    <line x1="187" y1="114.5" x2="325" y2="114.5" stroke="#BCC6CD" stroke-width="1.2" opacity="0.62"/>
+
+    <!-- Operator Cabin (left side of trolley, weathered yellow & dark-steel skylight housing) -->
+    <g id="operator-cab">
+      <!-- Cast shadow of cab onto trolley deck -->
+      <rect x="192" y="119" width="38" height="30" rx="3" fill="#14110E" opacity="0.45"/>
+      <!-- Cab body -->
+      <rect x="189" y="116" width="38" height="30" rx="3" fill="url(#cYellow)" stroke="#181B1D" stroke-width="1.5"/>
+      <!-- Dark steel roof cap & wiper frame -->
+      <rect x="192" y="118" width="32" height="25" rx="2" fill="#32383D" stroke="#191D20" stroke-width="1.1"/>
+      <!-- Grime-streaked skylight/observation window -->
+      <rect x="195" y="121" width="26" height="18" rx="1.5" fill="url(#cCabGlass)" stroke="#1A2226" stroke-width="1"/>
+      <!-- Subtle interior operator seat & lever silhouette -->
+      <rect x="203" y="125" width="9" height="8" rx="1.5" fill="#1A2328" opacity="0.5"/>
+      <!-- Wiper arm & glass specular highlight -->
+      <line x1="197" y1="123" x2="213" y2="123" stroke="#E4EEF0" stroke-width="1.1" opacity="0.65"/>
+      <line x1="208" y1="138" x2="218" y2="126" stroke="#1D2326" stroke-width="1.1"/>
+      <!-- Paint chip on cab brow & amber warning beacon -->
+      <polygon points="190,136 196,138 194,144 190,144" fill="url(#cPrimer)"/>
+      <circle cx="222" cy="120" r="3.6" fill="#1B1E20"/>
+      <circle cx="222" cy="120" r="2.3" fill="#EEA130"/>
+      <circle cx="221.3" cy="119.3" r="0.9" fill="#FFF0B8"/>
+    </g>
+
+    <!-- Winch Cable Drum & Drive Gearbox (right side of trolley) -->
+    <g id="winch-drum">
+      <rect x="284" y="117" width="39" height="27" rx="2" fill="#2A3035" stroke="#16191C" stroke-width="1.4"/>
+      <!-- Grooved wire-rope drum -->
+      <rect x="287" y="120" width="24" height="21" rx="1.5" fill="url(#cDrum)" stroke="#191D20" stroke-width="1"/>
+      <g stroke="#21262A" stroke-width="1.4">
+        <line x1="290" y1="121" x2="290" y2="140"/>
+        <line x1="294" y1="121" x2="294" y2="140"/>
+        <line x1="298" y1="121" x2="298" y2="140"/>
+        <line x1="302" y1="121" x2="302" y2="140"/>
+        <line x1="306" y1="121" x2="306" y2="140"/>
+      </g>
+      <g stroke="#97A1A8" stroke-width="0.65" opacity="0.72">
+        <line x1="292" y1="122" x2="292" y2="132"/>
+        <line x1="296" y1="122" x2="296" y2="132"/>
+        <line x1="300" y1="122" x2="300" y2="132"/>
+        <line x1="304" y1="122" x2="304" y2="132"/>
+        <line x1="308" y1="122" x2="308" y2="132"/>
+      </g>
+      <!-- Motor gearbox housing & cooling fins -->
+      <rect x="313" y="120" width="8" height="21" rx="1" fill="#464E54" stroke="#1B1F23" stroke-width="1"/>
+      <line x1="314" y1="125" x2="320" y2="125" stroke="#23282C" stroke-width="1"/>
+      <line x1="314" y1="130" x2="320" y2="130" stroke="#23282C" stroke-width="1"/>
+      <line x1="314" y1="135" x2="320" y2="135" stroke="#23282C" stroke-width="1"/>
+      <!-- Grease stain on drum bearing -->
+      <ellipse cx="299" cy="143" rx="11" ry="3.5" fill="#171411" opacity="0.48"/>
+    </g>
+
+    <!-- Center "03" Engineering Identification Plate (pure paths, zero text) -->
+    <g id="engineering-plate-03" transform="translate(232,115)">
+      <rect x="1.5" y="1.5" width="48" height="31" rx="2" fill="#14110D" opacity="0.45"/>
+      <rect x="0" y="0" width="48" height="31" rx="2" fill="url(#cPlateBg)" stroke="#C68E30" stroke-width="2.1"/>
+      <rect x="2.5" y="2.5" width="43" height="26" fill="none" stroke="#7E3A2A" stroke-width="1" opacity="0.85"/>
+      <!-- Corner rivets -->
+      <circle cx="4.5" cy="4.5" r="1.2" fill="#A9A292"/>
+      <circle cx="43.5" cy="4.5" r="1.2" fill="#A9A292"/>
+      <circle cx="4.5" cy="26.5" r="1.2" fill="#A9A292"/>
+      <circle cx="43.5" cy="26.5" r="1.2" fill="#A9A292"/>
+      <!-- Stenciled "03" (pure paths with subtle stencil breaks) -->
+      <path d="M9,6.5 H20 V24.5 H9 Z M13,10.5 V20.5 H16 V10.5 Z" fill="#EFE7D3" fill-rule="evenodd"/>
+      <path d="M26,6.5 H39 V24.5 H26 V20.5 H35 V17.5 H28 V13.5 H35 V10.5 H26 Z" fill="#EFE7D3"/>
+      <!-- Subtle wear/scratch streaks across stencil -->
+      <line x1="7" y1="15.5" x2="41" y2="15.5" stroke="#262B27" stroke-width="0.85" opacity="0.55"/>
+      <polygon points="15,6.5 18,6.5 16,10.5 14,10.5" fill="#2A302C" opacity="0.55"/>
+      <polygon points="33,20.5 39,21.5 37,24.5 31,24.5" fill="#2A302C" opacity="0.45"/>
+    </g>
+
+    <!-- Taut Steel Hoist Cables & Guide Sheave Frame -->
+    <g id="hoist-cables">
+      <line x1="247" y1="148" x2="249" y2="167" stroke="#181C1F" stroke-width="3.0"/>
+      <line x1="256" y1="148" x2="256" y2="167" stroke="#181C1F" stroke-width="2.4"/>
+      <line x1="265" y1="148" x2="263" y2="167" stroke="#181C1F" stroke-width="3.0"/>
+      <line x1="247.5" y1="148" x2="249.5" y2="167" stroke="#A6B0B7" stroke-width="0.9" opacity="0.8"/>
+      <line x1="256" y1="148" x2="256" y2="167" stroke="#9AA4AB" stroke-width="0.8" opacity="0.7"/>
+      <line x1="264.5" y1="148" x2="262.5" y2="167" stroke="#A6B0B7" stroke-width="0.9" opacity="0.8"/>
+    </g>
+
+    <!-- Pulley Sheave Block (worn yellow-black hazard stripes & chipped steel) -->
+    <g id="sheave-block">
+      <rect x="242" y="166" width="28" height="17" rx="3" fill="#16130F" opacity="0.35" transform="translate(2,2)"/>
+      <rect x="242" y="165" width="28" height="17" rx="3" fill="url(#cYellow)" stroke="#181C1F" stroke-width="1.6"/>
+      <polygon points="243,167 251,167 243,176" fill="#212528"/>
+      <polygon points="256,167 263,167 250,181 243,181" fill="#212528"/>
+      <polygon points="269,169 269,181 259,181" fill="#212528"/>
+      <!-- Steel cheek band & sheave axle pin -->
+      <rect x="242" y="171" width="28" height="5" fill="#32383D" opacity="0.85"/>
+      <circle cx="256" cy="173.5" r="2.6" fill="#1B1F23"/>
+      <circle cx="256" cy="173.5" r="1.5" fill="#DDD4BF"/>
+      <line x1="244" y1="166.5" x2="268" y2="166.5" stroke="#F4DFAD" stroke-width="0.9" opacity="0.65"/>
+    </g>
+
+    <!-- Forged Steel Crane Hook with Safety Latch (strictly above center track corridor y=201) -->
+    <g id="crane-hook">
+      <path d="M256,182 L256,188 C256,194 265,195 264,200 C263,204 254,204 250,199" fill="none" stroke="#16191B" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M256,182 L256,188 C256,194 265,195 264,200 C263,204 254,204 250,199" fill="none" stroke="#99A5AE" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+      <!-- Hook safety latch -->
+      <line x1="255" y1="191" x2="250" y2="198" stroke="#C99232" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,327 @@
+{
+  "px_per_meter": 16.7,
+  "camera_pitch_deg": 6.5,
+  "sun_ray_dir": [
+    0.38,
+    -0.38,
+    -0.843
+  ],
+  "ambient_strength": 0.42,
+  "props": {
+    "prop_depot": {
+      "id": "prop_depot",
+      "source_model": "procedural:prop_depot",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        128
+      ],
+      "ortho_scale": 15.33,
+      "px_per_meter": 16.699,
+      "body_texture": "prop_depot_body.png",
+      "shadow_texture": "prop_depot_shadow.png",
+      "footprint_m": [
+        9.2,
+        6.2
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Supply depot with corrugated steel roof, side loading dock, wooden crates and exhaust chimney."
+    },
+    "prop_tankfarm": {
+      "id": "prop_tankfarm",
+      "source_model": "procedural:prop_tankfarm",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        128
+      ],
+      "ortho_scale": 15.33,
+      "px_per_meter": 16.699,
+      "body_texture": "prop_tankfarm_body.png",
+      "shadow_texture": "prop_tankfarm_shadow.png",
+      "footprint_m": [
+        8.4,
+        6.6
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Concrete bund pad with 3 hooped & laddered vertical storage tanks and rusted pipeline manifold."
+    },
+    "prop_fortress_gate": {
+      "id": "prop_fortress_gate",
+      "source_model": "procedural:prop_fortress_gate",
+      "size": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "ortho_scale": 19.16,
+      "px_per_meter": 16.701,
+      "body_texture": "prop_fortress_gate_body.png",
+      "shadow_texture": "prop_fortress_gate_shadow.png",
+      "footprint_m": [
+        4.4,
+        14.0
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 21,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Northeast terminus fortress gate straddling E-W railway at y=0 with twin watchtowers and arch."
+    },
+    "prop_airstrip_hangar": {
+      "id": "prop_airstrip_hangar",
+      "source_model": "procedural:prop_airstrip_hangar",
+      "size": [
+        256,
+        256
+      ],
+      "anchor": [
+        128,
+        128
+      ],
+      "ortho_scale": 15.33,
+      "px_per_meter": 16.699,
+      "body_texture": "prop_airstrip_hangar_body.png",
+      "shadow_texture": "prop_airstrip_hangar_shadow.png",
+      "footprint_m": [
+        9.2,
+        7.0
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Olive-drab Quonset field hangar with external steel arch ribs, fuel drums and windsock mast."
+    },
+    "prop_tree_cluster": {
+      "id": "prop_tree_cluster",
+      "source_model": "procedural:prop_tree_cluster",
+      "size": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        96
+      ],
+      "ortho_scale": 11.5,
+      "px_per_meter": 16.696,
+      "body_texture": "prop_tree_cluster_body.png",
+      "shadow_texture": "prop_tree_cluster_shadow.png",
+      "footprint_m": [
+        4.6,
+        4.2
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Mixed conifer & broadleaf inked foliage cluster."
+    },
+    "prop_house_terracotta": {
+      "id": "prop_house_terracotta",
+      "source_model": "procedural:prop_house_terracotta",
+      "size": [
+        224,
+        224
+      ],
+      "anchor": [
+        112,
+        112
+      ],
+      "ortho_scale": 13.4,
+      "px_per_meter": 16.716,
+      "body_texture": "prop_house_terracotta_body.png",
+      "shadow_texture": "prop_house_terracotta_shadow.png",
+      "footprint_m": [
+        7.8,
+        6.4
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Terracotta pitched-roof railway town house with courtyard wall, annex and corner tree."
+    },
+    "prop_barracks_concrete": {
+      "id": "prop_barracks_concrete",
+      "source_model": "procedural:prop_barracks_concrete",
+      "size": [
+        224,
+        224
+      ],
+      "anchor": [
+        112,
+        112
+      ],
+      "ortho_scale": 13.4,
+      "px_per_meter": 16.716,
+      "body_texture": "prop_barracks_concrete_body.png",
+      "shadow_texture": "prop_barracks_concrete_shadow.png",
+      "footprint_m": [
+        8.0,
+        6.4
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Flat concrete parapet barracks with rooftop stairwell, HVAC units and moss patch."
+    },
+    "prop_broadleaf_grove": {
+      "id": "prop_broadleaf_grove",
+      "source_model": "procedural:prop_broadleaf_grove",
+      "size": [
+        224,
+        224
+      ],
+      "anchor": [
+        112,
+        112
+      ],
+      "ortho_scale": 13.4,
+      "px_per_meter": 16.716,
+      "body_texture": "prop_broadleaf_grove_body.png",
+      "shadow_texture": "prop_broadleaf_grove_shadow.png",
+      "footprint_m": [
+        6.4,
+        5.8
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Dense lush broadleaf canopy grove with 3-tier sunlit olive crown & cool deep moss base."
+    },
+    "prop_rock_outcrop": {
+      "id": "prop_rock_outcrop",
+      "source_model": "procedural:prop_rock_outcrop",
+      "size": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        96
+      ],
+      "ortho_scale": 11.5,
+      "px_per_meter": 16.696,
+      "body_texture": "prop_rock_outcrop_body.png",
+      "shadow_texture": "prop_rock_outcrop_shadow.png",
+      "footprint_m": [
+        4.8,
+        4.0
+      ],
+      "edge_clip_check": {
+        "body": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        },
+        "shadow": {
+          "top_hits": 0,
+          "bottom_hits": 0,
+          "left_hits": 0,
+          "right_hits": 0
+        }
+      },
+      "notes": "Angular stepped crater & bluff rock formation."
+    }
+  }
+}

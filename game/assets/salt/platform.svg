@@ -1,0 +1,531 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="96" viewBox="0 0 960 96">
+  <defs>
+    <linearGradient id="concBase" x1="0" y1="0" x2="0.1" y2="1">
+      <stop offset="0%" stop-color="#837D6F"/>
+      <stop offset="55%" stop-color="#767063"/>
+      <stop offset="100%" stop-color="#666055"/>
+    </linearGradient>
+    <linearGradient id="rampWest" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0%" stop-color="#5B554B"/>
+      <stop offset="100%" stop-color="#787265"/>
+    </linearGradient>
+    <linearGradient id="rampEast" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0%" stop-color="#746E61"/>
+      <stop offset="100%" stop-color="#575147"/>
+    </linearGradient>
+    <linearGradient id="canopyNorth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B7377"/>
+      <stop offset="100%" stop-color="#52595D"/>
+    </linearGradient>
+    <linearGradient id="canopySouth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#50575B"/>
+      <stop offset="100%" stop-color="#393F43"/>
+    </linearGradient>
+    <linearGradient id="awningOlive" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#656F5C"/>
+      <stop offset="55%" stop-color="#4E5747"/>
+      <stop offset="100%" stop-color="#394034"/>
+    </linearGradient>
+    <linearGradient id="crateWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#967A56"/>
+      <stop offset="55%" stop-color="#786042"/>
+      <stop offset="100%" stop-color="#54422B"/>
+    </linearGradient>
+    <linearGradient id="steelPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5C656C"/>
+      <stop offset="55%" stop-color="#41494F"/>
+      <stop offset="100%" stop-color="#282E33"/>
+    </linearGradient>
+    <linearGradient id="oliveBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#65705D"/>
+      <stop offset="100%" stop-color="#3B4236"/>
+    </linearGradient>
+    <linearGradient id="skylightGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A6B7BC"/>
+      <stop offset="55%" stop-color="#6F838A"/>
+      <stop offset="100%" stop-color="#47565C"/>
+    </linearGradient>
+    <linearGradient id="rustStreak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7E422B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#592C1C" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- GROUND CONTACT SHADOWS (preserved exact footprint & trackside edge) -->
+  <g id="ground-shadow">
+    <polygon points="14,84 956,84 957,89 943,94 15,94 11,88" fill="#181510" opacity="0.38"/>
+    <polygon points="934,7 956,15 956,86 934,86" fill="#181510" opacity="0.25"/>
+  </g>
+
+  <!-- AGED CONCRETE PLATFORM BODY, RAMPS & STONE COPING -->
+  <g id="platform-body">
+    <!-- South vertical curb drop-wall facing main track -->
+    <polygon points="10,83 950,83 950,88 12,88" fill="#3C362E" stroke="#221E19" stroke-width="1"/>
+    <!-- West & east sloped access ramps -->
+    <polygon points="8,14 28,6 28,83 8,83" fill="url(#rampWest)" stroke="#3D3830" stroke-width="1.2"/>
+    <polygon points="932,6 952,14 952,83 932,83" fill="url(#rampEast)" stroke="#39342D" stroke-width="1.2"/>
+    <!-- Main aged concrete slab deck -->
+    <rect x="28" y="6" width="904" height="77" fill="url(#concBase)" stroke="#3E3931" stroke-width="1.2"/>
+
+    <!-- Ramp anti-slip tread grooves & grime -->
+    <g stroke="#433D34" stroke-width="1.2" opacity="0.75">
+      <line x1="13" y1="14" x2="13" y2="81"/><line x1="18" y1="12" x2="18" y2="81"/><line x1="23" y1="10" x2="23" y2="81"/>
+      <line x1="937" y1="10" x2="937" y2="81"/><line x1="942" y1="12" x2="942" y2="81"/><line x1="947" y1="14" x2="947" y2="81"/>
+    </g>
+
+    <!-- Staggered aged concrete deck slabs (muted Level-1 wartime stone palette) -->
+    <g id="concrete-slabs" stroke="#524C42" stroke-width="0.9">
+      <!-- North row (y=10..40) -->
+      <rect x="28.0" y="10" width="50.2" height="30" fill="#777164"/>
+      <rect x="78.2" y="10" width="50.2" height="30" fill="#7E786A"/>
+      <rect x="128.4" y="10" width="50.2" height="30" fill="#716B5E"/>
+      <rect x="178.7" y="10" width="50.2" height="30" fill="#7B7567"/>
+      <rect x="228.9" y="10" width="50.2" height="30" fill="#6F695D"/>
+      <rect x="279.1" y="10" width="50.2" height="30" fill="#827C6E"/>
+      <rect x="329.3" y="10" width="50.2" height="30" fill="#756F62"/>
+      <rect x="379.6" y="10" width="50.2" height="30" fill="#7E786A"/>
+      <rect x="429.8" y="10" width="50.2" height="30" fill="#716B5E"/>
+      <rect x="480.0" y="10" width="50.2" height="30" fill="#7B7567"/>
+      <rect x="530.2" y="10" width="50.2" height="30" fill="#6E685C"/>
+      <rect x="580.4" y="10" width="50.2" height="30" fill="#817B6D"/>
+      <rect x="630.7" y="10" width="50.2" height="30" fill="#767063"/>
+      <rect x="680.9" y="10" width="50.2" height="30" fill="#7D7769"/>
+      <rect x="731.1" y="10" width="50.2" height="30" fill="#706A5E"/>
+      <rect x="781.3" y="10" width="50.2" height="30" fill="#7A7466"/>
+      <rect x="831.6" y="10" width="50.2" height="30" fill="#6E685C"/>
+      <rect x="881.8" y="10" width="50.2" height="30" fill="#7E786A"/>
+      <!-- South walkway row (y=40..71) -->
+      <rect x="28" y="40" width="25" height="31" fill="#706A5D"/>
+      <rect x="53" y="40" width="50" height="31" fill="#7F796B"/>
+      <rect x="103" y="40" width="50" height="31" fill="#6F695D"/>
+      <rect x="153" y="40" width="50" height="31" fill="#7D7769"/>
+      <rect x="203" y="40" width="50" height="31" fill="#726C5F"/>
+      <rect x="253" y="40" width="50" height="31" fill="#817B6D"/>
+      <rect x="303" y="40" width="50" height="31" fill="#716B5E"/>
+      <rect x="353" y="40" width="50" height="31" fill="#7C7668"/>
+      <rect x="403" y="40" width="50" height="31" fill="#6E685C"/>
+      <rect x="453" y="40" width="50" height="31" fill="#7E786A"/>
+      <rect x="503" y="40" width="50" height="31" fill="#716B5E"/>
+      <rect x="553" y="40" width="50" height="31" fill="#7D7769"/>
+      <rect x="603" y="40" width="50" height="31" fill="#706A5D"/>
+      <rect x="653" y="40" width="50" height="31" fill="#7B7567"/>
+      <rect x="703" y="40" width="50" height="31" fill="#6F695D"/>
+      <rect x="753" y="40" width="50" height="31" fill="#7F796B"/>
+      <rect x="803" y="40" width="50" height="31" fill="#6E685C"/>
+      <rect x="853" y="40" width="50" height="31" fill="#7D7769"/>
+      <rect x="903" y="40" width="29" height="31" fill="#726C5F"/>
+    </g>
+
+    <!-- Subtle slab top bevels (warm dusty highlight along top joints) -->
+    <g stroke="#9B9484" stroke-width="0.7" opacity="0.45">
+      <line x1="29" y1="11" x2="931" y2="11"/>
+      <line x1="29" y1="41" x2="931" y2="41"/>
+    </g>
+
+    <!-- North retaining curb & dust drift -->
+    <rect x="28" y="6" width="904" height="4.5" fill="#8A8375" stroke="#454038" stroke-width="0.9"/>
+    <line x1="28" y1="6.8" x2="932" y2="6.8" stroke="#ABA494" stroke-width="0.9" opacity="0.65"/>
+
+    <!-- South stone coping blocks (32px blocks, aged & notched) -->
+    <g id="south-coping" stroke="#454038" stroke-width="1">
+      <rect x="28" y="71" width="32" height="12" fill="#827B6D"/>
+      <rect x="60" y="71" width="32" height="12" fill="#787164"/>
+      <rect x="92" y="71" width="32" height="12" fill="#847D6F"/>
+      <rect x="124" y="71" width="32" height="12" fill="#756E61"/>
+      <rect x="156" y="71" width="32" height="12" fill="#817A6C"/>
+      <rect x="188" y="71" width="32" height="12" fill="#777063"/>
+      <rect x="220" y="71" width="32" height="12" fill="#837C6E"/>
+      <rect x="252" y="71" width="32" height="12" fill="#766F62"/>
+      <rect x="284" y="71" width="32" height="12" fill="#80796B"/>
+      <rect x="316" y="71" width="32" height="12" fill="#787164"/>
+      <rect x="348" y="71" width="32" height="12" fill="#827B6D"/>
+      <rect x="380" y="71" width="32" height="12" fill="#746D60"/>
+      <rect x="412" y="71" width="32" height="12" fill="#817A6C"/>
+      <rect x="444" y="71" width="32" height="12" fill="#777063"/>
+      <rect x="476" y="71" width="32" height="12" fill="#847D6F"/>
+      <rect x="508" y="71" width="32" height="12" fill="#766F62"/>
+      <rect x="540" y="71" width="32" height="12" fill="#80796B"/>
+      <rect x="572" y="71" width="32" height="12" fill="#787164"/>
+      <rect x="604" y="71" width="32" height="12" fill="#827B6D"/>
+      <rect x="636" y="71" width="32" height="12" fill="#756E61"/>
+      <rect x="668" y="71" width="32" height="12" fill="#817A6C"/>
+      <rect x="700" y="71" width="32" height="12" fill="#777063"/>
+      <rect x="732" y="71" width="32" height="12" fill="#837C6E"/>
+      <rect x="764" y="71" width="32" height="12" fill="#766F62"/>
+      <rect x="796" y="71" width="32" height="12" fill="#80796B"/>
+      <rect x="828" y="71" width="32" height="12" fill="#756E61"/>
+      <rect x="860" y="71" width="32" height="12" fill="#827B6D"/>
+      <rect x="892" y="71" width="32" height="12" fill="#777063"/>
+      <rect x="924" y="71" width="8" height="12" fill="#7F786A"/>
+    </g>
+    <line x1="29" y1="72" x2="931" y2="72" stroke="#A69F90" stroke-width="0.9" opacity="0.6"/>
+    <line x1="10" y1="82.5" x2="950" y2="82.5" stroke="#363028" stroke-width="1.5"/>
+
+    <!-- Concrete Patch Repairs, Oil/Soot Stains, Wheel Scuffs, Cracks & Drain Grates -->
+    <g id="weathering">
+      <!-- Dark mortar / asphalt repair patches -->
+      <polygon points="184,48 219,46 223,62 181,64" fill="#59544C" stroke="#443F38" stroke-width="0.7" opacity="0.82"/>
+      <polygon points="668,45 708,43 712,59 665,61" fill="#565149" stroke="#423D36" stroke-width="0.7" opacity="0.82"/>
+      <!-- Broad oil, soot & damp grime washes -->
+      <polygon points="108,22 146,18 164,34 134,46 102,38" fill="#3C362E" opacity="0.22"/>
+      <polygon points="315,43 374,39 394,58 342,63 306,53" fill="#3B352D" opacity="0.24"/>
+      <polygon points="528,44 584,40 598,61 548,66 518,56" fill="#322D26" opacity="0.28"/>
+      <polygon points="632,20 692,16 710,38 662,46 626,34" fill="#3B352D" opacity="0.22"/>
+      <polygon points="814,44 872,39 884,60 838,65 808,54" fill="#3A342C" opacity="0.24"/>
+      <!-- Faint cart wheel tracks along front walkway -->
+      <line x1="64" y1="53" x2="884" y2="52" stroke="#4D463D" stroke-width="2.2" opacity="0.16" stroke-dasharray="18 7 32 9"/>
+      <line x1="72" y1="58" x2="876" y2="57" stroke="#4D463D" stroke-width="2.0" opacity="0.14" stroke-dasharray="24 10 14 6"/>
+      <!-- Sand/salt dust drift pockets along north edge -->
+      <polygon points="44,10 132,10 116,17 52,16" fill="#9E9582" opacity="0.24"/>
+      <polygon points="516,10 618,10 596,17 526,16" fill="#9E9582" opacity="0.22"/>
+      <polygon points="802,10 912,10 894,16 814,15" fill="#9E9582" opacity="0.22"/>
+      <!-- Branching slab cracks with light edge bevel -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M94,40 L103,49 L99,58 L108,67" stroke="#3D372F" stroke-width="1.2"/>
+        <path d="M94,40 L103,49 L99,58 L108,67" stroke="#A19A8B" stroke-width="0.6" transform="translate(0.9,0.9)" opacity="0.45"/>
+        <path d="M248,44 L256,53 L252,61 L260,69" stroke="#3D372F" stroke-width="1.1"/>
+        <path d="M422,43 L431,51 L428,61 L436,70" stroke="#3D372F" stroke-width="1.2"/>
+        <path d="M422,43 L431,51 L428,61 L436,70" stroke="#A19A8B" stroke-width="0.6" transform="translate(0.9,0.9)" opacity="0.45"/>
+        <path d="M598,12 L605,22 L613,26 L609,36" stroke="#3D372F" stroke-width="1.1"/>
+        <path d="M768,42 L762,53 L770,62 L764,71" stroke="#3D372F" stroke-width="1.2"/>
+        <path d="M892,16 L885,27 L891,35" stroke="#3D372F" stroke-width="1.1"/>
+      </g>
+      <!-- Chipped notches along south coping edge -->
+      <polygon points="186,83 194,83 190,78" fill="#322D26" opacity="0.9"/>
+      <polygon points="474,83 483,83 478,77" fill="#322D26" opacity="0.9"/>
+      <polygon points="622,83 630,83 626,79" fill="#322D26" opacity="0.85"/>
+      <polygon points="795,83 804,83 800,78" fill="#322D26" opacity="0.9"/>
+
+      <!-- Flush cast-iron drain grates & utility inspection hatch (safe to walk over) -->
+      <g id="drain-grate-west">
+        <rect x="274" y="49" width="24" height="11" rx="1" fill="#353A3E" stroke="#1E2225" stroke-width="1"/>
+        <g stroke="#191C1F" stroke-width="1.7">
+          <line x1="278" y1="51" x2="278" y2="58"/><line x1="282" y1="51" x2="282" y2="58"/>
+          <line x1="286" y1="51" x2="286" y2="58"/><line x1="290" y1="51" x2="290" y2="58"/>
+          <line x1="294" y1="51" x2="294" y2="58"/>
+        </g>
+        <line x1="275" y1="49.7" x2="297" y2="49.7" stroke="#768087" stroke-width="0.7"/>
+      </g>
+      <g id="utility-hatch-mid">
+        <rect x="448" y="49" width="24" height="12" rx="1" fill="#464D52" stroke="#222629" stroke-width="1"/>
+        <line x1="450" y1="50" x2="470" y2="50" stroke="#7D868D" stroke-width="0.8"/>
+        <line x1="452" y1="53" x2="468" y2="53" stroke="#2C3135" stroke-width="1"/>
+        <line x1="452" y1="57" x2="468" y2="57" stroke="#2C3135" stroke-width="1"/>
+        <circle cx="451" cy="51.5" r="0.9" fill="#1D2023"/><circle cx="469" cy="51.5" r="0.9" fill="#1D2023"/>
+        <circle cx="451" cy="58.5" r="0.9" fill="#1D2023"/><circle cx="469" cy="58.5" r="0.9" fill="#1D2023"/>
+      </g>
+      <g id="drain-grate-east">
+        <rect x="816" y="49" width="24" height="11" rx="1" fill="#353A3E" stroke="#1E2225" stroke-width="1"/>
+        <g stroke="#191C1F" stroke-width="1.7">
+          <line x1="820" y1="51" x2="820" y2="58"/><line x1="824" y1="51" x2="824" y2="58"/>
+          <line x1="828" y1="51" x2="828" y2="58"/><line x1="832" y1="51" x2="832" y2="58"/>
+          <line x1="836" y1="51" x2="836" y2="58"/>
+        </g>
+        <line x1="817" y1="49.7" x2="839" y2="49.7" stroke="#768087" stroke-width="0.7"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- WORN TRACKSIDE SAFETY EDGE LINE & TACTILE COPING MARKERS -->
+  <g id="safety-edge-line">
+    <!-- Worn amber-ochre warning line (y=64.5..68.7) -->
+    <g opacity="0.86">
+      <rect x="29.5" y="64.5" width="22.0" height="4.0" fill="#C8983C"/>
+      <rect x="54.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="104.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="154.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="204.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="254.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="304.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="354.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="404.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="454.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="504.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="554.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="604.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="654.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="704.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="754.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="804.5" y="64.5" width="47.0" height="4.0" fill="#C8983C"/>
+      <rect x="854.5" y="64.5" width="47.0" height="4.0" fill="#BC8D34"/>
+      <rect x="904.5" y="64.5" width="26.0" height="4.0" fill="#C8983C"/>
+    </g>
+    <!-- Faded cream tactile edge band (y=69.0..71.5) -->
+    <g fill="#CCC4B2" opacity="0.68">
+      <rect x="29.5" y="69.0" width="22.0" height="2.4"/>
+      <rect x="54.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="104.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="154.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="204.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="254.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="304.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="354.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="404.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="454.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="504.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="554.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="604.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="654.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="704.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="754.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="804.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="854.5" y="69.0" width="47.0" height="2.4"/>
+      <rect x="904.5" y="69.0" width="26.0" height="2.4"/>
+    </g>
+    <!-- Paint wear & scuff gaps across safety stripe -->
+    <g fill="#756E61" opacity="0.78">
+      <polygon points="110,64 126,64 122,74 108,74"/>
+      <polygon points="205,64 216,64 212,74 202,74"/>
+      <polygon points="338,64 355,64 351,74 335,74"/>
+      <polygon points="482,64 495,64 491,74 479,74"/>
+      <polygon points="618,64 634,64 630,74 615,74"/>
+      <polygon points="752,64 765,64 762,74 750,74"/>
+      <polygon points="866,64 880,64 876,74 864,74"/>
+    </g>
+    <polygon points="15,65 27,64.5 27,71.5 15,71" fill="#BA8D36" opacity="0.45"/>
+    <polygon points="933,64.5 945,65 945,71 933,71.5" fill="#BA8D36" opacity="0.45"/>
+  </g>
+
+  <!-- FLUSH CHECKERED STEEL DOCK BRIDGE PLATE (walkable cargo transfer apron) -->
+  <g id="loading-bridge-plate">
+    <rect x="545" y="45" width="42" height="21" rx="1.5" fill="#1B1813" opacity="0.32"/>
+    <rect x="543" y="43" width="42" height="21" rx="1.5" fill="url(#steelPlate)" stroke="#1E2327" stroke-width="1.2"/>
+    <line x1="544" y1="44" x2="584" y2="44" stroke="#8F9AA2" stroke-width="0.9" opacity="0.72"/>
+    <g stroke="#24292E" stroke-width="1.5">
+      <line x1="549" y1="47" x2="549" y2="60"/><line x1="555" y1="47" x2="555" y2="60"/>
+      <line x1="561" y1="47" x2="561" y2="60"/><line x1="567" y1="47" x2="567" y2="60"/>
+      <line x1="573" y1="47" x2="573" y2="60"/><line x1="579" y1="47" x2="579" y2="60"/>
+    </g>
+    <g stroke="#7A858E" stroke-width="0.7" opacity="0.75">
+      <line x1="548.2" y1="47" x2="548.2" y2="60"/><line x1="554.2" y1="47" x2="554.2" y2="60"/>
+      <line x1="560.2" y1="47" x2="560.2" y2="60"/><line x1="566.2" y1="47" x2="566.2" y2="60"/>
+      <line x1="572.2" y1="47" x2="572.2" y2="60"/><line x1="578.2" y1="47" x2="578.2" y2="60"/>
+    </g>
+    <rect x="544" y="44" width="5.5" height="3.5" fill="#C49336" opacity="0.88"/>
+    <rect x="578.5" y="44" width="5.5" height="3.5" fill="#C49336" opacity="0.88"/>
+    <circle cx="564" cy="53.5" r="2" fill="#1F2428"/>
+  </g>
+
+  <!-- DETAILED HARBOR / DEPOT PROPS & WEATHERED STATION CANOPIES (north zone y=3..46) -->
+  <g id="north-props">
+    <!-- WEST BAY: Mooring Bollard, Rope Coils, Strapped Crates & Station Bench -->
+    <g id="west-loading-gear">
+      <!-- Cast-iron mooring bollard on bolted plate -->
+      <rect x="47" y="18" width="16" height="16" rx="2" fill="#1A1712" opacity="0.38"/>
+      <rect x="45" y="15" width="15" height="15" rx="1.5" fill="#3B4248" stroke="#1E2226" stroke-width="1"/>
+      <circle cx="52.5" cy="22.5" r="4.8" fill="#4D565E" stroke="#1E2226" stroke-width="1"/>
+      <circle cx="51.5" cy="21.5" r="2.2" fill="#818B93"/>
+      <!-- Coiled hemp hawser rope -->
+      <circle cx="77" cy="27" r="9.5" fill="#1A1712" opacity="0.35" transform="translate(2.5,2.5)"/>
+      <circle cx="77" cy="27" r="8.8" fill="none" stroke="#6E5A3E" stroke-width="3.6"/>
+      <circle cx="77" cy="27" r="5.2" fill="none" stroke="#9A815B" stroke-width="2.4"/>
+      <circle cx="77" cy="27" r="2.4" fill="#4F4435"/>
+      <!-- Strapped timber crates -->
+      <rect x="96" y="17" width="26" height="20" rx="1" fill="#1B1813" opacity="0.4"/>
+      <rect x="93" y="14" width="26" height="20" rx="1" fill="url(#crateWood)" stroke="#2F2417" stroke-width="1.1"/>
+      <line x1="96" y1="17" x2="116" y2="31" stroke="#4D3B26" stroke-width="2"/>
+      <line x1="94" y1="15" x2="118" y2="15" stroke="#B69B75" stroke-width="0.9" opacity="0.7"/>
+      <rect x="93" y="14" width="3.5" height="3.5" fill="#333A40"/><rect x="115.5" y="14" width="3.5" height="3.5" fill="#333A40"/>
+      <rect x="93" y="30.5" width="3.5" height="3.5" fill="#333A40"/><rect x="115.5" y="30.5" width="3.5" height="3.5" fill="#333A40"/>
+      <!-- Small olive military supply box -->
+      <rect x="124" y="24" width="13" height="12" rx="1" fill="#1B1813" opacity="0.36"/>
+      <rect x="122" y="22" width="13" height="12" rx="1" fill="url(#oliveBox)" stroke="#21261E" stroke-width="1"/>
+      <rect x="126" y="26" width="5" height="2" fill="#B6984E"/>
+    </g>
+
+    <!-- Slatted Oak & Cast-Iron Station Bench -->
+    <g id="bench-142">
+      <rect x="147" y="19" width="54" height="16" rx="2" fill="#1B1813" opacity="0.4"/>
+      <rect x="148" y="14" width="3.2" height="18" rx="1" fill="#2A3035" stroke="#16191C" stroke-width="0.8"/>
+      <rect x="171" y="14" width="3.2" height="18" rx="1" fill="#2A3035" stroke="#16191C" stroke-width="0.8"/>
+      <rect x="194" y="14" width="3.2" height="18" rx="1" fill="#2A3035" stroke="#16191C" stroke-width="0.8"/>
+      <rect x="144" y="16" width="55" height="3.8" rx="0.7" fill="#886F52" stroke="#362A1D" stroke-width="0.8"/>
+      <rect x="144" y="21" width="55" height="3.8" rx="0.7" fill="#775F44" stroke="#362A1D" stroke-width="0.8"/>
+      <rect x="144" y="26" width="55" height="3.8" rx="0.7" fill="#68523A" stroke="#362A1D" stroke-width="0.8"/>
+      <line x1="145" y1="16.7" x2="198" y2="16.7" stroke="#AC9272" stroke-width="0.7" opacity="0.65"/>
+      <rect x="144" y="15" width="3" height="16" rx="1" fill="#353D43" stroke="#1A1E22" stroke-width="0.8"/>
+      <rect x="196" y="15" width="3" height="16" rx="1" fill="#353D43" stroke="#1A1E22" stroke-width="0.8"/>
+      <!-- Canvas kitbag on bench -->
+      <rect x="180" y="18" width="11" height="8" rx="1.5" fill="#8C7F63" stroke="#3D3628" stroke-width="0.8"/>
+      <line x1="185.5" y1="18" x2="185.5" y2="26" stroke="#4D4232" stroke-width="1"/>
+    </g>
+
+    <!-- MAIN DISPATCH CANOPY / 雨棚 (x=212..512, y=3..45; cast shadow onto concrete y=44..53) -->
+    <g id="main-canopy">
+      <!-- Cast shadow onto concrete platform (top-left light -> bottom-right shadow) -->
+      <polygon points="219,12 518,12 522,49 218,52" fill="#181410" opacity="0.34"/>
+      <polygon points="222,45 524,45 524,54 222,54" fill="#181410" opacity="0.20"/>
+
+      <!-- Exposed steel eave columns & warm station lantern pools peeking under south eave -->
+      <g>
+        <ellipse cx="256" cy="45" rx="14" ry="4" fill="#EBB45A" opacity="0.22"/>
+        <ellipse cx="362" cy="45" rx="14" ry="4" fill="#EBB45A" opacity="0.22"/>
+        <ellipse cx="468" cy="45" rx="14" ry="4" fill="#EBB45A" opacity="0.22"/>
+        <rect x="223" y="42" width="5" height="5" fill="#2B3034" stroke="#15181A" stroke-width="0.8"/>
+        <rect x="315" y="42" width="5" height="5" fill="#2B3034" stroke="#15181A" stroke-width="0.8"/>
+        <rect x="407" y="42" width="5" height="5" fill="#2B3034" stroke="#15181A" stroke-width="0.8"/>
+        <rect x="498" y="42" width="5" height="5" fill="#2B3034" stroke="#15181A" stroke-width="0.8"/>
+      </g>
+
+      <!-- Pitched corrugated steel roof slopes -->
+      <rect x="212" y="4" width="300" height="20" fill="url(#canopyNorth)" stroke="#23282B" stroke-width="1.2"/>
+      <rect x="212" y="24" width="300" height="20" fill="url(#canopySouth)" stroke="#1D2124" stroke-width="1.2"/>
+
+      <!-- Corrugated steel vertical ribs (every 6px for crisp Level-1 metal roof texture) -->
+      <g stroke="#292E32" stroke-width="1.4" opacity="0.65">
+        <line x1="218" y1="5" x2="218" y2="43"/><line x1="224" y1="5" x2="224" y2="43"/><line x1="230" y1="5" x2="230" y2="43"/>
+        <line x1="236" y1="5" x2="236" y2="43"/><line x1="242" y1="5" x2="242" y2="43"/><line x1="248" y1="5" x2="248" y2="43"/>
+        <line x1="254" y1="5" x2="254" y2="43"/><line x1="260" y1="5" x2="260" y2="43"/><line x1="266" y1="5" x2="266" y2="43"/>
+        <line x1="272" y1="5" x2="272" y2="43"/><line x1="278" y1="5" x2="278" y2="43"/><line x1="284" y1="5" x2="284" y2="43"/>
+        <line x1="290" y1="5" x2="290" y2="43"/><line x1="296" y1="5" x2="296" y2="43"/><line x1="302" y1="5" x2="302" y2="43"/>
+        <line x1="308" y1="5" x2="308" y2="43"/><line x1="314" y1="5" x2="314" y2="43"/><line x1="320" y1="5" x2="320" y2="43"/>
+        <line x1="326" y1="5" x2="326" y2="43"/><line x1="332" y1="5" x2="332" y2="43"/><line x1="338" y1="5" x2="338" y2="43"/>
+        <line x1="344" y1="5" x2="344" y2="43"/><line x1="350" y1="5" x2="350" y2="43"/><line x1="356" y1="5" x2="356" y2="43"/>
+        <line x1="362" y1="5" x2="362" y2="43"/><line x1="368" y1="5" x2="368" y2="43"/><line x1="374" y1="5" x2="374" y2="43"/>
+        <line x1="380" y1="5" x2="380" y2="43"/><line x1="386" y1="5" x2="386" y2="43"/><line x1="392" y1="5" x2="392" y2="43"/>
+        <line x1="398" y1="5" x2="398" y2="43"/><line x1="404" y1="5" x2="404" y2="43"/><line x1="410" y1="5" x2="410" y2="43"/>
+        <line x1="416" y1="5" x2="416" y2="43"/><line x1="422" y1="5" x2="422" y2="43"/><line x1="428" y1="5" x2="428" y2="43"/>
+        <line x1="434" y1="5" x2="434" y2="43"/><line x1="440" y1="5" x2="440" y2="43"/><line x1="446" y1="5" x2="446" y2="43"/>
+        <line x1="452" y1="5" x2="452" y2="43"/><line x1="458" y1="5" x2="458" y2="43"/><line x1="464" y1="5" x2="464" y2="43"/>
+        <line x1="470" y1="5" x2="470" y2="43"/><line x1="476" y1="5" x2="476" y2="43"/><line x1="482" y1="5" x2="482" y2="43"/>
+        <line x1="488" y1="5" x2="488" y2="43"/><line x1="494" y1="5" x2="494" y2="43"/><line x1="500" y1="5" x2="500" y2="43"/>
+        <line x1="506" y1="5" x2="506" y2="43"/>
+      </g>
+      <g stroke="#8F989D" stroke-width="0.7" opacity="0.35">
+        <line x1="216.5" y1="5" x2="216.5" y2="23"/><line x1="222.5" y1="5" x2="222.5" y2="23"/><line x1="228.5" y1="5" x2="228.5" y2="23"/>
+        <line x1="288.5" y1="5" x2="288.5" y2="23"/><line x1="294.5" y1="5" x2="294.5" y2="23"/><line x1="300.5" y1="5" x2="300.5" y2="23"/>
+        <line x1="396.5" y1="5" x2="396.5" y2="23"/><line x1="402.5" y1="5" x2="402.5" y2="23"/><line x1="408.5" y1="5" x2="408.5" y2="23"/>
+        <line x1="450.5" y1="5" x2="450.5" y2="23"/><line x1="456.5" y1="5" x2="456.5" y2="23"/><line x1="462.5" y1="5" x2="462.5" y2="23"/>
+      </g>
+
+      <!-- Patched zinc replacement panel & rust streaks -->
+      <rect x="312" y="25" width="38" height="17" fill="#677074" stroke="#2D3236" stroke-width="0.8" opacity="0.78"/>
+      <polygon points="228,8 242,7 240,22 226,20" fill="url(#rustStreak)"/>
+      <polygon points="366,25 390,25 385,42 362,40" fill="url(#rustStreak)"/>
+      <polygon points="472,7 498,9 494,24 468,22" fill="url(#rustStreak)"/>
+      <polygon points="440,27 458,29 455,41 436,39" fill="#464E3C" opacity="0.34"/>
+
+      <!-- Frosted / grimy industrial skylight strips with steel mullions -->
+      <g id="canopy-skylights">
+        <rect x="242" y="10" width="46" height="8" rx="0.8" fill="url(#skylightGlass)" stroke="#262C30" stroke-width="1"/>
+        <line x1="257" y1="10" x2="257" y2="18" stroke="#2B3135" stroke-width="1"/>
+        <line x1="272" y1="10" x2="272" y2="18" stroke="#2B3135" stroke-width="1"/>
+        <rect x="348" y="10" width="52" height="8" rx="0.8" fill="url(#skylightGlass)" stroke="#262C30" stroke-width="1"/>
+        <line x1="365" y1="10" x2="365" y2="18" stroke="#2B3135" stroke-width="1"/>
+        <line x1="382" y1="10" x2="382" y2="18" stroke="#2B3135" stroke-width="1"/>
+      </g>
+
+      <!-- Raised riveted ridge cap & roof exhaust cowls -->
+      <rect x="211" y="21.5" width="302" height="4.5" fill="#788085" stroke="#23272A" stroke-width="1"/>
+      <line x1="212" y1="22.5" x2="512" y2="22.5" stroke="#AEB6BA" stroke-width="0.9" opacity="0.7"/>
+      <circle cx="312" cy="23.5" r="4.5" fill="#1C2023"/>
+      <circle cx="311.5" cy="23" r="3.6" fill="#6F777C" stroke="#252A2E" stroke-width="0.8"/>
+      <circle cx="311" cy="22.5" r="1.4" fill="#A5AEB3"/>
+      <circle cx="436" cy="23.5" r="4.5" fill="#1C2023"/>
+      <circle cx="435.5" cy="23" r="3.6" fill="#6F777C" stroke="#252A2E" stroke-width="0.8"/>
+      <circle cx="435" cy="22.5" r="1.4" fill="#A5AEB3"/>
+
+      <!-- South rainwater gutter & crisp top-left eave highlights -->
+      <rect x="212" y="42.5" width="300" height="2.8" fill="#464E53" stroke="#1E2225" stroke-width="0.8"/>
+      <line x1="213" y1="5" x2="511" y2="5" stroke="#9AA3A8" stroke-width="1" opacity="0.72"/>
+      <!-- Worn yellow-black corner clearance tab on south eave -->
+      <rect x="213" y="41" width="9" height="3" fill="#C69334"/>
+      <rect x="502" y="41" width="9" height="3" fill="#C69334"/>
+    </g>
+
+    <!-- CENTRAL CARGO TRANSFER BAY: Pallet Crates, Canvas Sacks, Fuel Drums & Hand Sack Truck -->
+    <g id="freight-cluster-center">
+      <!-- Wooden pallet + strapped supply crate + canvas sacks -->
+      <rect x="525" y="16" width="40" height="23" rx="1" fill="#1A1712" opacity="0.4"/>
+      <rect x="522" y="13" width="40" height="23" rx="1" fill="#6A543B" stroke="#2D2317" stroke-width="1"/>
+      <rect x="524" y="15" width="22" height="19" rx="1" fill="url(#crateWood)" stroke="#322618" stroke-width="1"/>
+      <line x1="526" y1="17" x2="544" y2="32" stroke="#4E3C27" stroke-width="2"/>
+      <rect x="524" y="15" width="3" height="3" fill="#32383E"/><rect x="543" y="15" width="3" height="3" fill="#32383E"/>
+      <!-- Stacked canvas sacks beside crate -->
+      <rect x="548" y="15" width="12" height="8" rx="3" fill="#A6997B" stroke="#4E4635" stroke-width="0.9"/>
+      <rect x="549" y="25" width="11" height="8" rx="3" fill="#9A8D70" stroke="#4E4635" stroke-width="0.9"/>
+      <line x1="551" y1="19" x2="557" y2="19" stroke="#7A4230" stroke-width="1.2" opacity="0.75"/>
+
+      <!-- Two steel fuel/water drums (rusted red-oxide & olive) -->
+      <circle cx="580" cy="21" r="7.5" fill="#181510" opacity="0.38" transform="translate(2,2)"/>
+      <circle cx="580" cy="21" r="7" fill="#7D3E2D" stroke="#281611" stroke-width="1.1"/>
+      <circle cx="580" cy="21" r="5.2" fill="none" stroke="#A65E47" stroke-width="0.9" opacity="0.7"/>
+      <circle cx="578" cy="19" r="1.2" fill="#231B18"/>
+      <circle cx="595" cy="27" r="7.5" fill="#181510" opacity="0.38" transform="translate(2,2)"/>
+      <circle cx="595" cy="27" r="7" fill="#525D49" stroke="#1E231B" stroke-width="1.1"/>
+      <circle cx="595" cy="27" r="5.2" fill="none" stroke="#7E8A72" stroke-width="0.9" opacity="0.65"/>
+      <circle cx="597" cy="25" r="1.2" fill="#20241D"/>
+
+      <!-- Angled 2-wheel hand sack truck -->
+      <g transform="translate(615,16) rotate(14)">
+        <rect x="2" y="3" width="16" height="22" rx="2" fill="#1A1712" opacity="0.34"/>
+        <rect x="1" y="18" width="14" height="6" rx="0.8" fill="#535D66" stroke="#1E2328" stroke-width="1"/>
+        <rect x="-2" y="14" width="3.5" height="8" rx="1.2" fill="#1E2226"/>
+        <rect x="14.5" y="14" width="3.5" height="8" rx="1.2" fill="#1E2226"/>
+        <rect x="2" y="2" width="2.4" height="17" fill="#7D3B31" stroke="#2B1612" stroke-width="0.7"/>
+        <rect x="11.6" y="2" width="2.4" height="17" fill="#7D3B31" stroke="#2B1612" stroke-width="0.7"/>
+        <rect x="3" y="7" width="10" height="2" fill="#464E56"/>
+        <rect x="3" y="12" width="10" height="2" fill="#464E56"/>
+      </g>
+    </g>
+
+    <!-- EAST FREIGHT LEAN-TO AWNING / 货运雨棚 (x=648..796, y=5..43) -->
+    <g id="east-awning">
+      <polygon points="654,12 802,12 805,47 653,49" fill="#181410" opacity="0.33"/>
+      <polygon points="656,43 804,43 804,51 656,51" fill="#181410" opacity="0.19"/>
+      <!-- Peeking timber pallet & crate corner under south eave -->
+      <rect x="668" y="39" width="34" height="7" fill="#6F593E" stroke="#2E2418" stroke-width="0.9"/>
+      <rect x="712" y="40" width="24" height="6" fill="#4E5845" stroke="#1F241B" stroke-width="0.9"/>
+
+      <!-- Olive-zinc corrugated shed awning roof -->
+      <rect x="648" y="5" width="148" height="38" fill="url(#awningOlive)" stroke="#21261E" stroke-width="1.2"/>
+      <!-- Corrugated ribs -->
+      <g stroke="#292F25" stroke-width="1.3" opacity="0.65">
+        <line x1="654" y1="6" x2="654" y2="42"/><line x1="660" y1="6" x2="660" y2="42"/><line x1="666" y1="6" x2="666" y2="42"/>
+        <line x1="672" y1="6" x2="672" y2="42"/><line x1="678" y1="6" x2="678" y2="42"/><line x1="684" y1="6" x2="684" y2="42"/>
+        <line x1="690" y1="6" x2="690" y2="42"/><line x1="696" y1="6" x2="696" y2="42"/><line x1="702" y1="6" x2="702" y2="42"/>
+        <line x1="708" y1="6" x2="708" y2="42"/><line x1="714" y1="6" x2="714" y2="42"/><line x1="720" y1="6" x2="720" y2="42"/>
+        <line x1="726" y1="6" x2="726" y2="42"/><line x1="732" y1="6" x2="732" y2="42"/><line x1="738" y1="6" x2="738" y2="42"/>
+        <line x1="744" y1="6" x2="744" y2="42"/><line x1="750" y1="6" x2="750" y2="42"/><line x1="756" y1="6" x2="756" y2="42"/>
+        <line x1="762" y1="6" x2="762" y2="42"/><line x1="768" y1="6" x2="768" y2="42"/><line x1="774" y1="6" x2="774" y2="42"/>
+        <line x1="780" y1="6" x2="780" y2="42"/><line x1="786" y1="6" x2="786" y2="42"/><line x1="792" y1="6" x2="792" y2="42"/>
+      </g>
+      <!-- Patched tin sheet & rust streaks -->
+      <rect x="708" y="13" width="38" height="22" fill="#68716A" stroke="#2D322D" stroke-width="0.8" opacity="0.72"/>
+      <polygon points="664,9 682,11 679,32 660,29" fill="url(#rustStreak)"/>
+      <polygon points="758,18 784,21 778,40 753,37" fill="url(#rustStreak)"/>
+      <!-- Timber fascia & ridge flashing -->
+      <rect x="648" y="5" width="148" height="4" fill="#6B563D" stroke="#2A2117" stroke-width="0.9"/>
+      <rect x="648" y="40" width="148" height="3" fill="#463827" stroke="#231B12" stroke-width="0.8"/>
+      <line x1="650" y1="6" x2="794" y2="6" stroke="#9B8669" stroke-width="0.9" opacity="0.6"/>
+    </g>
+
+    <!-- EAST DISPATCH BAY: 4-Wheel Cargo Trolley, Signal Relay Cabinet & Bollard -->
+    <g id="east-cart-and-utility">
+      <!-- 4-wheel steel-framed baggage/freight trolley -->
+      <rect x="812" y="20" width="48" height="22" rx="1.5" fill="#1A1712" opacity="0.4"/>
+      <line x1="856" y1="28" x2="870" y2="30" stroke="#2B3136" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="870" y1="26" x2="870" y2="34" stroke="#1B1F23" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="812" y="14.5" width="6.5" height="2.8" rx="0.9" fill="#1C2024"/>
+      <rect x="812" y="38.5" width="6.5" height="2.8" rx="0.9" fill="#1C2024"/>
+      <rect x="846" y="14.5" width="6.5" height="2.8" rx="0.9" fill="#1C2024"/>
+      <rect x="846" y="38.5" width="6.5" height="2.8" rx="0.9" fill="#1C2024"/>
+      <rect x="808" y="16" width="48" height="23" rx="1.5" fill="#434B52" stroke="#1D2226" stroke-width="1.2"/>
+      <rect x="811" y="18.5" width="42" height="18" fill="#745F45"/>
+      <line x1="811" y1="24" x2="853" y2="24" stroke="#473928" stroke-width="0.9"/>
+      <line x1="811" y1="30" x2="853" y2="30" stroke="#473928" stroke-width="0.9"/>
+      <rect x="815" y="20" width="19" height="14" rx="1" fill="url(#crateWood)" stroke="#322618" stroke-width="0.9"/>
+      <rect x="822" y="20" width="3.5" height="14" fill="#823C2F" opacity="0.8"/>
+      <rect x="837" y="21" width="12" height="12" rx="1.5" fill="#68725D" stroke="#282E23" stroke-width="0.9"/>
+
+      <!-- Riveted signal/switchgear relay box & mooring bollard -->
+      <rect x="880" y="18" width="21" height="16" rx="1" fill="#1B1813" opacity="0.4"/>
+      <rect x="877" y="15" width="21" height="16" rx="1" fill="#46504B" stroke="#1E2320" stroke-width="1.2"/>
+      <line x1="878" y1="16" x2="897" y2="16" stroke="#8C9791" stroke-width="0.9"/>
+      <rect x="881" y="19" width="13" height="8" fill="#5A6660" stroke="#282F2B" stroke-width="0.8"/>
+      <circle cx="912" cy="24" r="5.5" fill="#1B1813" opacity="0.4" transform="translate(2.5,2.5)"/>
+      <circle cx="912" cy="24" r="5" fill="#32383D" stroke="#191C1F" stroke-width="1"/>
+      <circle cx="912" cy="24" r="2.4" fill="#C4943A"/>
+    </g>
+  </g>
+</svg>

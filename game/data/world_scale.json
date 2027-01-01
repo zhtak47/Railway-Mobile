@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "notes": "全工程统一空间、速度与视觉比例尺。所有 Blender 烘焙图集、Godot 轨道渲染与模拟物理均以本文件为准。",
+  "viewport": {
+    "base_width": 1280,
+    "base_height": 720,
+    "camera_default_zoom": 0.92,
+    "visible_world_width_approx": 1390,
+    "visible_cars_approx": 3.5
+  },
+  "units_and_speed": {
+    "pixels_per_world_unit": 1.0,
+    "blender_pixels_per_meter": 16.7,
+    "world_units_per_kmh_sec": 2.4,
+    "simulation_fixed_hz": 60,
+    "throttle_notches_kmh": [-45, -28, -14, 0, 18, 37, 55, 73, 82, 92],
+    "coupling_max_speed_kmh": 25.0,
+    "coupling_contact_distance": 18.0,
+    "fortress_buffer_max_kmh": 50.0
+  },
+  "track_visuals": {
+    "ballast_width_px": 56,
+    "sleeper_width_px": 34,
+    "sleeper_spacing_px": 14,
+    "rail_gauge_px": 18,
+    "rail_thickness_px": 3.0,
+    "bridge_deck_width_px": 72,
+    "turnout_clearance_radius": 60
+  },
+  "z_layers": {
+    "terrain_base": 0,
+    "terrain_patches_and_river": 10,
+    "roads": 15,
+    "track_ballast_and_rails": 20,
+    "bridges": 25,
+    "turnout_indicators_and_zones": 30,
+    "shadows": 40,
+    "ground_enemies_and_buildings": 50,
+    "train_bodies": 60,
+    "train_turrets": 70,
+    "projectiles_and_smoke": 80,
+    "air_shadows": 85,
+    "air_units": 95,
+    "world_ui_and_markers": 110
+  }
+}

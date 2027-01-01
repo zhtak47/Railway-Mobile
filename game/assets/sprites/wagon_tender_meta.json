@@ -1,0 +1,24 @@
+{
+  "id": "wagon_tender",
+  "source_model": "procedural:wagon_tender",
+  "directions": 64,
+  "grid": [
+    8,
+    8
+  ],
+  "cell_size": [
+    192,
+    192
+  ],
+  "anchor": [
+    96,
+    96
+  ],
+  "ortho_scale": 11.5,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "wagon_tender_body.png",
+  "shadow_sheet": "wagon_tender_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural wagon, project asset."
+}

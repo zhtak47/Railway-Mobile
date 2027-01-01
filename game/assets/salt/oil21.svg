@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="152" viewBox="0 0 300 152">
+  <defs>
+    <linearGradient id="platConc" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#8C867B"/>
+      <stop offset="55%" stop-color="#746E64"/>
+      <stop offset="100%" stop-color="#58534B"/>
+    </linearGradient>
+    <linearGradient id="deckSteel" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#58636C"/>
+      <stop offset="55%" stop-color="#3E474F"/>
+      <stop offset="100%" stop-color="#272E34"/>
+    </linearGradient>
+    <linearGradient id="grateDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#363E45"/>
+      <stop offset="100%" stop-color="#1E2328"/>
+    </linearGradient>
+    <linearGradient id="cyanRoofL" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#83B2C4"/>
+      <stop offset="55%" stop-color="#527D91"/>
+      <stop offset="100%" stop-color="#375869"/>
+    </linearGradient>
+    <linearGradient id="cyanRoofR" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#588599"/>
+      <stop offset="55%" stop-color="#395B6C"/>
+      <stop offset="100%" stop-color="#233B47"/>
+    </linearGradient>
+    <linearGradient id="cyanCyl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8DBAC9"/>
+      <stop offset="28%" stop-color="#5A8699"/>
+      <stop offset="72%" stop-color="#345666"/>
+      <stop offset="100%" stop-color="#1D333E"/>
+    </linearGradient>
+    <radialGradient id="cyanDome" cx="0.35" cy="0.32" r="0.68">
+      <stop offset="0%" stop-color="#9AC6D4"/>
+      <stop offset="48%" stop-color="#4D788C"/>
+      <stop offset="100%" stop-color="#213844"/>
+    </radialGradient>
+    <linearGradient id="pipeSteel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8D98A1"/>
+      <stop offset="45%" stop-color="#5D6770"/>
+      <stop offset="100%" stop-color="#2C333A"/>
+    </linearGradient>
+    <linearGradient id="pipeCopper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C89F66"/>
+      <stop offset="50%" stop-color="#916C3C"/>
+      <stop offset="100%" stop-color="#4F391D"/>
+    </linearGradient>
+    <linearGradient id="armCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#84B1C2"/>
+      <stop offset="55%" stop-color="#4A7385"/>
+      <stop offset="100%" stop-color="#284350"/>
+    </linearGradient>
+    <linearGradient id="hazYel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5B749"/>
+      <stop offset="100%" stop-color="#9A721E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- GROUND CONTACT & CAST SHADOWS -->
+  <g id="ground-shadows">
+    <polygon points="16,18 106,18 112,40 286,40 296,52 296,126 16,126 10,118" fill="#171410" opacity="0.28"/>
+    <polygon points="18,22 104,22 108,44 282,44 292,56 292,130 20,130 14,122" fill="#13110E" opacity="0.34"/>
+    <!-- Loading arm cast shadows -->
+    <polygon points="132,124 148,124 166,149 144,149" fill="#13110E" opacity="0.32"/>
+    <polygon points="212,124 228,124 206,149 188,149" fill="#13110E" opacity="0.32"/>
+  </g>
+
+  <!-- STEPPED CONCRETE & MOTTLED STEEL PLATFORM -->
+  <g id="steel-platform">
+    <!-- Outer concrete footing -->
+    <polygon points="12,12 102,12 108,34 278,34 288,44 288,122 12,122 8,116 8,18" fill="url(#platConc)" stroke="#38342D" stroke-width="1.3"/>
+    <line x1="12" y1="13.2" x2="101" y2="13.2" stroke="#BDB6A8" stroke-width="0.9" opacity="0.6"/>
+    <line x1="108" y1="35.2" x2="277" y2="35.2" stroke="#BDB6A8" stroke-width="0.9" opacity="0.55"/>
+
+    <!-- West & East access steel stairs -->
+    <g fill="#464F57" stroke="#1E2328" stroke-width="0.8">
+      <rect x="3" y="54" width="7" height="24" rx="1"/>
+      <line x1="3" y1="59" x2="10" y2="59"/>
+      <line x1="3" y1="64" x2="10" y2="64"/>
+      <line x1="3" y1="69" x2="10" y2="69"/>
+      <line x1="3" y1="74" x2="10" y2="74"/>
+      <rect x="288" y="68" width="9" height="28" rx="1"/>
+      <line x1="288" y1="74" x2="297" y2="74"/>
+      <line x1="288" y1="80" x2="297" y2="80"/>
+      <line x1="288" y1="86" x2="297" y2="86"/>
+      <line x1="288" y1="92" x2="297" y2="92"/>
+    </g>
+
+    <!-- Main steel plate deck -->
+    <polygon points="15,38 274,38 282,46 282,118 15,118" fill="url(#deckSteel)" stroke="#1D2329" stroke-width="1.1"/>
+    <!-- Recessed sump grating pit on right-lower bay -->
+    <rect x="196" y="72" width="44" height="38" rx="1.5" fill="url(#grateDark)" stroke="#181C20" stroke-width="1"/>
+    <g stroke="#4D5760" stroke-width="0.9" opacity="0.75">
+      <line x1="202" y1="72" x2="202" y2="110"/>
+      <line x1="208" y1="72" x2="208" y2="110"/>
+      <line x1="214" y1="72" x2="214" y2="110"/>
+      <line x1="220" y1="72" x2="220" y2="110"/>
+      <line x1="226" y1="72" x2="226" y2="110"/>
+      <line x1="232" y1="72" x2="232" y2="110"/>
+    </g>
+    <!-- Steel plate expansion seams -->
+    <g stroke="#21272D" stroke-width="0.9">
+      <line x1="106" y1="38" x2="106" y2="118"/>
+      <line x1="158" y1="38" x2="158" y2="118"/>
+      <line x1="242" y1="38" x2="242" y2="118"/>
+      <line x1="15" y1="90" x2="196" y2="90"/>
+    </g>
+    <g stroke="#77848F" stroke-width="0.7" opacity="0.45">
+      <line x1="107" y1="39" x2="107" y2="117"/>
+      <line x1="159" y1="39" x2="159" y2="117"/>
+      <line x1="243" y1="39" x2="243" y2="117"/>
+    </g>
+
+    <!-- Mottled rust, oil stains & salt crust weathering -->
+    <g id="deck-weathering">
+      <polygon points="112,92 146,91 154,108 118,113" fill="#6E3524" opacity="0.34"/>
+      <polygon points="246,96 278,92 280,115 250,116" fill="#6B3222" opacity="0.32"/>
+      <polygon points="164,41 196,40 190,56 162,53" fill="#783A27" opacity="0.28"/>
+      <!-- Oil spill rings -->
+      <ellipse cx="136" cy="105" rx="14" ry="8" fill="#181B1E" opacity="0.36"/>
+      <ellipse cx="218" cy="104" rx="13" ry="7" fill="#181B1E" opacity="0.34"/>
+      <!-- Chalky salt dust drifts -->
+      <polygon points="15,102 48,98 42,116 15,116" fill="#ABA08D" opacity="0.28"/>
+      <polygon points="262,40 280,46 280,68 268,58" fill="#ABA08D" opacity="0.26"/>
+    </g>
+
+    <!-- Trackside south hazard curb & steel bumpers -->
+    <rect x="14" y="116" width="268" height="6" fill="url(#hazYel)" stroke="#262015" stroke-width="0.9"/>
+    <g fill="#22262A">
+      <polygon points="20,116 28,116 24,122 16,122"/>
+      <polygon points="36,116 44,116 40,122 32,122"/>
+      <polygon points="52,116 60,116 56,122 48,122"/>
+      <polygon points="68,116 76,116 72,122 64,122"/>
+      <polygon points="84,116 92,116 88,122 80,122"/>
+      <polygon points="100,116 108,116 104,122 96,122"/>
+      <polygon points="164,116 172,116 168,122 160,122"/>
+      <polygon points="180,116 188,116 184,122 176,122"/>
+      <polygon points="244,116 252,116 248,122 240,122"/>
+      <polygon points="260,116 268,116 264,122 256,122"/>
+    </g>
+    <!-- Guard bollards -->
+    <g fill="#4E5861" stroke="#1A1F24" stroke-width="0.9">
+      <circle cx="114" cy="119" r="3.2"/>
+      <circle cx="154" cy="119" r="3.2"/>
+      <circle cx="196" cy="119" r="3.2"/>
+      <circle cx="238" cy="119" r="3.2"/>
+    </g>
+  </g>
+
+  <!-- BLUE-CYAN PUMP HOUSE (LEFT BAY) -->
+  <g id="pump-house">
+    <!-- Cast shadow of pump house onto steel deck -->
+    <polygon points="22,22 104,22 104,104 22,104" fill="#14181C" opacity="0.45"/>
+    <!-- Left & Right roof slopes -->
+    <rect x="16" y="16" width="84" height="82" rx="2" fill="#233742" stroke="#152128" stroke-width="1.3"/>
+    <polygon points="17,17 58,17 58,97 17,97" fill="url(#cyanRoofL)"/>
+    <polygon points="58,17 99,17 99,97 58,97" fill="url(#cyanRoofR)"/>
+    <!-- Corrugated roof ribs -->
+    <g stroke="#1F323C" stroke-width="1" opacity="0.55">
+      <line x1="17" y1="26" x2="99" y2="26"/>
+      <line x1="17" y1="36" x2="99" y2="36"/>
+      <line x1="17" y1="46" x2="99" y2="46"/>
+      <line x1="17" y1="56" x2="99" y2="56"/>
+      <line x1="17" y1="66" x2="99" y2="66"/>
+      <line x1="17" y1="76" x2="99" y2="76"/>
+      <line x1="17" y1="86" x2="99" y2="86"/>
+    </g>
+    <!-- Central ridge cap & top highlight -->
+    <rect x="55" y="16" width="6" height="82" fill="#3B5C6D" stroke="#1A2A33" stroke-width="0.9"/>
+    <line x1="57" y1="17" x2="57" y2="97" stroke="#A6CFD9" stroke-width="1" opacity="0.7"/>
+    <line x1="18" y1="17.5" x2="98" y2="17.5" stroke="#B6DCE6" stroke-width="1" opacity="0.55"/>
+
+    <!-- Rust patches on eaves & vents -->
+    <polygon points="18,74 38,80 34,96 18,96" fill="#7D3B28" opacity="0.45"/>
+    <polygon points="78,20 98,18 98,42 84,36" fill="#733625" opacity="0.4"/>
+
+    <!-- Louvered roof vent monitor & twin exhaust stacks -->
+    <rect x="24" y="28" width="24" height="32" rx="1.5" fill="#2A3E4A" stroke="#17232A" stroke-width="1"/>
+    <g stroke="#7CA3B5" stroke-width="1.2">
+      <line x1="27" y1="33" x2="45" y2="33"/>
+      <line x1="27" y1="39" x2="45" y2="39"/>
+      <line x1="27" y1="45" x2="45" y2="45"/>
+      <line x1="27" y1="51" x2="45" y2="51"/>
+    </g>
+    <!-- Exhaust stacks with soot rings -->
+    <circle cx="80" cy="36" r="9.5" fill="#282E33" opacity="0.45"/>
+    <circle cx="78" cy="34" r="8" fill="#46525C" stroke="#1B2126" stroke-width="1.2"/>
+    <circle cx="78" cy="34" r="4.8" fill="#181C20"/>
+    <circle cx="80" cy="66" r="9.5" fill="#282E33" opacity="0.45"/>
+    <circle cx="78" cy="64" r="8" fill="#46525C" stroke="#1B2126" stroke-width="1.2"/>
+    <circle cx="78" cy="64" r="4.8" fill="#181C20"/>
+    <!-- Electric junction box on south wall -->
+    <rect x="30" y="96" width="24" height="7" rx="1" fill="#4B565E" stroke="#1B2024" stroke-width="0.9"/>
+    <circle cx="36" cy="99.5" r="1.4" fill="#D94532"/>
+    <circle cx="42" cy="99.5" r="1.4" fill="#5BC47B"/>
+  </g>
+
+  <!-- SURGE BUFFER VESSELS, VERTICAL EXPANSION DRUM & PIPELINES -->
+  <g id="pipes-and-vessels">
+    <!-- Twin horizontal blue-cyan surge/filter tanks -->
+    <g id="surge-vessels">
+      <rect x="115" y="45" width="76" height="20" rx="8" fill="#16191D" opacity="0.4"/>
+      <rect x="112" y="42" width="76" height="19" rx="8" fill="url(#cyanCyl)" stroke="#192B36" stroke-width="1.1"/>
+      <line x1="120" y1="45" x2="180" y2="45" stroke="#B7DCE6" stroke-width="1" opacity="0.65"/>
+      <!-- Saddle straps -->
+      <rect x="128" y="42" width="4" height="19" fill="#2B343B"/>
+      <rect x="168" y="42" width="4" height="19" fill="#2B343B"/>
+      <!-- Top hatch & pressure dial -->
+      <circle cx="150" cy="51.5" r="4.2" fill="#3B4750" stroke="#1B2228" stroke-width="0.9"/>
+      <circle cx="150" cy="51.5" r="2.2" fill="#D8D3C6"/>
+
+      <rect x="115" y="68" width="76" height="20" rx="8" fill="#16191D" opacity="0.4"/>
+      <rect x="112" y="65" width="76" height="19" rx="8" fill="url(#cyanCyl)" stroke="#192B36" stroke-width="1.1"/>
+      <line x1="120" y1="68" x2="180" y2="68" stroke="#B7DCE6" stroke-width="1" opacity="0.65"/>
+      <rect x="128" y="65" width="4" height="19" fill="#2B343B"/>
+      <rect x="168" y="65" width="4" height="19" fill="#2B343B"/>
+      <circle cx="150" cy="74.5" r="4.2" fill="#3B4750" stroke="#1B2228" stroke-width="0.9"/>
+    </g>
+
+    <!-- Right-side vertical blue-cyan expansion drum -->
+    <g id="expansion-drum">
+      <circle cx="264" cy="72" r="20.5" fill="#15181C" opacity="0.44"/>
+      <circle cx="261" cy="69" r="19.5" fill="url(#cyanDome)" stroke="#192B36" stroke-width="1.2"/>
+      <circle cx="261" cy="69" r="15.2" fill="none" stroke="#2D4B59" stroke-width="1"/>
+      <path d="M245,62 A17,17 0 0,1 271,52" fill="none" stroke="#C1E4ED" stroke-width="1.2" opacity="0.7"/>
+      <circle cx="261" cy="69" r="5.5" fill="#3D4A54" stroke="#1B2228" stroke-width="1"/>
+      <circle cx="255" cy="63" r="1.3" fill="#D5CEC0"/>
+      <circle cx="267" cy="63" r="1.3" fill="#D5CEC0"/>
+      <circle cx="255" cy="75" r="1.3" fill="#D5CEC0"/>
+      <circle cx="267" cy="75" r="1.3" fill="#D5CEC0"/>
+    </g>
+
+    <!-- Main manifold pipe rack (from pump house across deck to arms & drum) -->
+    <g id="pipe-network">
+      <!-- Pipe shadows -->
+      <line x1="99" y1="53" x2="114" y2="53" stroke="#14181C" stroke-width="5.5" opacity="0.45"/>
+      <line x1="99" y1="76" x2="114" y2="76" stroke="#14181C" stroke-width="5.5" opacity="0.45"/>
+      <line x1="99" y1="95" x2="262" y2="95" stroke="#14181C" stroke-width="6" opacity="0.45"/>
+      <line x1="99" y1="106" x2="240" y2="106" stroke="#14181C" stroke-width="5" opacity="0.45"/>
+
+      <!-- Main blue-cyan transfer header -->
+      <rect x="99" y="90" width="164" height="6.5" rx="2" fill="url(#cyanCyl)" stroke="#192B36" stroke-width="0.9"/>
+      <rect x="258" y="86" width="6" height="10" fill="#3E4952" stroke="#1B2227" stroke-width="0.8"/>
+      <!-- Secondary steel return header -->
+      <rect x="99" y="101" width="138" height="5.5" rx="2" fill="url(#pipeSteel)" stroke="#1D2227" stroke-width="0.9"/>
+      <!-- Copper/ochre steam purge line -->
+      <rect x="188" y="54" width="56" height="4.2" rx="1.5" fill="url(#pipeCopper)" stroke="#332411" stroke-width="0.8"/>
+      <rect x="100" y="50" width="14" height="5" fill="url(#pipeSteel)" stroke="#1C2126" stroke-width="0.8"/>
+      <rect x="100" y="73" width="14" height="5" fill="url(#pipeSteel)" stroke="#1C2126" stroke-width="0.8"/>
+      <!-- Cross risers into arm pedestals -->
+      <rect x="131" y="90" width="6" height="24" fill="url(#cyanCyl)" stroke="#192B36" stroke-width="0.9"/>
+      <rect x="213" y="90" width="6" height="24" fill="url(#cyanCyl)" stroke="#192B36" stroke-width="0.9"/>
+
+      <!-- Pipe flanges & red/brass handwheel valves -->
+      <g fill="#39434B" stroke="#191F24" stroke-width="0.8">
+        <rect x="118" y="89" width="3" height="8.5"/>
+        <rect x="172" y="89" width="3" height="8.5"/>
+        <rect x="234" y="89" width="3" height="8.5"/>
+      </g>
+      <!-- Handwheel 1 -->
+      <circle cx="145" cy="93.2" r="4.5" fill="none" stroke="#C43B2B" stroke-width="1.8"/>
+      <circle cx="145" cy="93.2" r="1.4" fill="#D9A03B"/>
+      <!-- Handwheel 2 -->
+      <circle cx="188" cy="93.2" r="4.5" fill="none" stroke="#C43B2B" stroke-width="1.8"/>
+      <circle cx="188" cy="93.2" r="1.4" fill="#D9A03B"/>
+      <!-- Handwheel 3 -->
+      <circle cx="164" cy="103.8" r="4" fill="none" stroke="#D49B38" stroke-width="1.6"/>
+      <circle cx="164" cy="103.8" r="1.2" fill="#2A3138"/>
+    </g>
+  </g>
+
+  <!-- ARTICULATED LOADING ARMS REACHING SOUTH TOWARD TRACK 21 -->
+  <g id="loading-arms">
+    <!-- Loading Arm 1 (Left-center, reaching down-right) -->
+    <g id="arm-left">
+      <circle cx="134" cy="113" r="8.5" fill="url(#cyanDome)" stroke="#182933" stroke-width="1.1"/>
+      <rect x="128" y="103" width="12" height="7" rx="1.5" fill="#2E3840" stroke="#171C20" stroke-width="0.9"/>
+      <!-- Primary swivel boom -->
+      <polygon points="130,113 139,111 153,132 145,135" fill="url(#armCyan)" stroke="#192A34" stroke-width="1"/>
+      <line x1="132" y1="114" x2="147" y2="132" stroke="#B6DCE6" stroke-width="0.9" opacity="0.65"/>
+      <!-- Swivel elbow joint -->
+      <circle cx="149" cy="133.5" r="4.5" fill="#46535E" stroke="#1A2026" stroke-width="1"/>
+      <circle cx="149" cy="133.5" r="1.8" fill="#D49B38"/>
+      <!-- Secondary drop arm & nozzle coupler -->
+      <polygon points="146,135 153,133 158,145 151,147" fill="url(#armCyan)" stroke="#192A34" stroke-width="1"/>
+      <rect x="149" y="143" width="11" height="5.5" rx="1.5" fill="#2D353C" stroke="#161A1E" stroke-width="0.9"/>
+      <circle cx="154.5" cy="145.8" r="1.8" fill="#C43B2B"/>
+      <!-- Flexible rubber jumper hose -->
+      <path d="M135,119 Q129,138 148,145" fill="none" stroke="#1F2429" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M135,119 Q129,138 148,145" fill="none" stroke="#4D5760" stroke-width="0.7" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- Loading Arm 2 (Right-center, reaching down-left) -->
+    <g id="arm-right">
+      <circle cx="216" cy="113" r="8.5" fill="url(#cyanDome)" stroke="#182933" stroke-width="1.1"/>
+      <rect x="210" y="103" width="12" height="7" rx="1.5" fill="#2E3840" stroke="#171C20" stroke-width="0.9"/>
+      <!-- Primary swivel boom -->
+      <polygon points="212,111 221,113 207,135 199,132" fill="url(#armCyan)" stroke="#192A34" stroke-width="1"/>
+      <line x1="214" y1="113" x2="201" y2="132" stroke="#B6DCE6" stroke-width="0.9" opacity="0.65"/>
+      <!-- Swivel elbow joint -->
+      <circle cx="203" cy="133.5" r="4.5" fill="#46535E" stroke="#1A2026" stroke-width="1"/>
+      <circle cx="203" cy="133.5" r="1.8" fill="#D49B38"/>
+      <!-- Secondary drop arm & nozzle coupler -->
+      <polygon points="199,133 206,135 201,147 194,145" fill="url(#armCyan)" stroke="#192A34" stroke-width="1"/>
+      <rect x="192" y="143" width="11" height="5.5" rx="1.5" fill="#2D353C" stroke="#161A1E" stroke-width="0.9"/>
+      <circle cx="197.5" cy="145.8" r="1.8" fill="#C43B2B"/>
+      <!-- Flexible rubber jumper hose -->
+      <path d="M217,119 Q223,138 204,145" fill="none" stroke="#1F2429" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M217,119 Q223,138 204,145" fill="none" stroke="#4D5760" stroke-width="0.7" stroke-linecap="round" opacity="0.7"/>
+    </g>
+  </g>
+</svg>

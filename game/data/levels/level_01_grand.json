@@ -1,0 +1,2695 @@
+{
+  "start_hour": 6.0,
+  "day_seconds": 1200,
+  "schema_version": "1.0",
+  "id": "level_01_beginning",
+  "title": "松川谷地 · 三峰油料抢运",
+  "briefing": "先在 D 站卸客，到 P 站接挂油罐车。倒车退出油库，驶往 F 站三峰基地，进站时速须低于 50 公里。按 Tab 查看沿线的八项订单。",
+  "reference_source": "原版 Rail of War Level 1 (The Beginning) 全线小地图与实况流程对照",
+  "budget": 2400,
+  "player_budget_multiplier": 2,
+  "default_loco": "loco_saddle",
+  "freight_example": {
+    "loco": "loco_foundry",
+    "cars": [
+      {
+        "wagon_id": "wagon_coal",
+        "turrets": []
+      },
+      {
+        "wagon_id": "wagon_guard",
+        "turrets": [
+          "turret_flak"
+        ]
+      },
+      {
+        "wagon_id": "wagon_parcel",
+        "turrets": []
+      },
+      {
+        "wagon_id": "wagon_mail",
+        "turrets": []
+      },
+      {
+        "wagon_id": "wagon_brake",
+        "turrets": []
+      }
+    ]
+  },
+  "suggested_starter_loadout": [
+    {
+      "wagon_id": "wagon_1slot",
+      "turrets": [
+        "turret_cannon"
+      ]
+    },
+    {
+      "wagon_id": "wagon_1slot",
+      "turrets": [
+        "turret_flak"
+      ]
+    }
+  ],
+  "mandatory_start_cars": [
+    {
+      "instance_id": "car_pax_01",
+      "wagon_id": "mission_passenger",
+      "position_hint": "tail"
+    }
+  ],
+  "expected_pickup_weight": 2400,
+  "map_size": [
+    88200,
+    10800
+  ],
+  "turnout_clearance_radius": 60,
+  "terrain": {
+    "rivers": [
+      {
+        "id": "white",
+        "width": 825,
+        "points": [
+          [
+            24690,
+            0
+          ],
+          [
+            24930,
+            1290
+          ],
+          [
+            25680,
+            2940
+          ],
+          [
+            25830,
+            4410
+          ],
+          [
+            25260,
+            6030
+          ],
+          [
+            24840,
+            7560
+          ],
+          [
+            25590,
+            9300
+          ],
+          [
+            25770,
+            10800
+          ]
+        ]
+      },
+      {
+        "id": "east",
+        "width": 594,
+        "points": [
+          [
+            61200,
+            0
+          ],
+          [
+            60810,
+            1530
+          ],
+          [
+            59820,
+            3300
+          ],
+          [
+            60180,
+            4590
+          ],
+          [
+            61050,
+            6630
+          ],
+          [
+            60720,
+            7950
+          ],
+          [
+            59580,
+            9450
+          ],
+          [
+            59250,
+            10800
+          ]
+        ]
+      }
+    ],
+    "bridges": [
+      {
+        "id": "br_e_mill",
+        "style": "wooden_trestle",
+        "edge_id": "e_mill",
+        "s_range": [
+          4119,
+          5283
+        ]
+      },
+      {
+        "id": "br_e_quarry",
+        "style": "concrete",
+        "edge_id": "e_quarry",
+        "s_range": [
+          4440,
+          5673
+        ]
+      },
+      {
+        "id": "br_e_reed",
+        "style": "wooden_trestle",
+        "edge_id": "e_reed",
+        "s_range": [
+          4260,
+          5406
+        ]
+      },
+      {
+        "id": "br_e_wharf",
+        "style": "wooden_trestle",
+        "edge_id": "e_wharf",
+        "s_range": [
+          5013,
+          6222
+        ]
+      },
+      {
+        "id": "br_e_tower",
+        "style": "concrete",
+        "edge_id": "e_tower",
+        "s_range": [
+          9894,
+          10827
+        ]
+      },
+      {
+        "id": "br_e_foundry",
+        "style": "concrete",
+        "edge_id": "e_foundry",
+        "s_range": [
+          5547,
+          6468
+        ]
+      },
+      {
+        "id": "br_e_freight_fast",
+        "style": "concrete",
+        "edge_id": "e_freight_fast",
+        "s_range": [
+          5646,
+          6609
+        ]
+      },
+      {
+        "id": "br_e_fields",
+        "style": "wooden_trestle",
+        "edge_id": "e_fields",
+        "s_range": [
+          9366,
+          10407
+        ]
+      },
+      {
+        "id": "br_e_airbase",
+        "style": "wooden_trestle",
+        "edge_id": "e_airbase",
+        "s_range": [
+          8382,
+          9384
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "kind": "forest",
+        "ellipse": [
+          4050,
+          1920,
+          2850,
+          1290
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          13260,
+          1260,
+          2220,
+          840
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          18900,
+          9450,
+          2880,
+          1050
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          29250,
+          2205,
+          2400,
+          690
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          31140,
+          7920,
+          1800,
+          720
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          37200,
+          1155,
+          3600,
+          840
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          44100,
+          9300,
+          5100,
+          1305
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          53520,
+          5550,
+          2400,
+          780
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          65580,
+          8040,
+          2190,
+          720
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          72330,
+          1500,
+          2580,
+          960
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          79200,
+          9300,
+          4200,
+          1305
+        ]
+      },
+      {
+        "kind": "forest",
+        "ellipse": [
+          81000,
+          1170,
+          2520,
+          690
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          7500,
+          7050,
+          2790,
+          1200
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          16140,
+          3660,
+          1680,
+          1005
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          22380,
+          5220,
+          1485,
+          825
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          33720,
+          4800,
+          2070,
+          900
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          39060,
+          8430,
+          2460,
+          1170
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          46590,
+          2160,
+          1860,
+          1110
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          55860,
+          7950,
+          1860,
+          870
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          67620,
+          5130,
+          1620,
+          1080
+        ]
+      },
+      {
+        "kind": "sand_hill",
+        "ellipse": [
+          76200,
+          2955,
+          3600,
+          1320
+        ]
+      },
+      {
+        "kind": "rocky_crater",
+        "ellipse": [
+          41280,
+          5790,
+          3060,
+          2250
+        ]
+      },
+      {
+        "kind": "rocky_crater",
+        "ellipse": [
+          15750,
+          8370,
+          2025,
+          1344
+        ]
+      },
+      {
+        "kind": "rocky_crater",
+        "ellipse": [
+          28950,
+          3060,
+          1125,
+          678
+        ]
+      },
+      {
+        "kind": "rocky_crater",
+        "ellipse": [
+          49950,
+          1575,
+          1335,
+          735
+        ]
+      },
+      {
+        "kind": "rocky_crater",
+        "ellipse": [
+          74400,
+          8280,
+          1950,
+          1305
+        ]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "n_start",
+      "type": "end",
+      "pos": [
+        240,
+        4500
+      ],
+      "label": "西出库口"
+    },
+    {
+      "id": "sw_west_top",
+      "type": "junction",
+      "pos": [
+        8880,
+        2250
+      ],
+      "trunk": "e_start",
+      "branches": [
+        "e_west_outer",
+        "e_west_loop"
+      ],
+      "default_branch": 1,
+      "label": "西回环入口岔"
+    },
+    {
+      "id": "sw_west_merge",
+      "type": "junction",
+      "pos": [
+        13950,
+        5910
+      ],
+      "trunk": "e_west_neck",
+      "branches": [
+        "e_west_outer",
+        "e_west_loop"
+      ],
+      "default_branch": 1,
+      "label": "西回环汇合岔"
+    },
+    {
+      "id": "sw_river_split",
+      "type": "junction",
+      "pos": [
+        17160,
+        5160
+      ],
+      "trunk": "e_west_neck",
+      "branches": [
+        "e_river_north",
+        "e_river_south"
+      ],
+      "default_branch": 0,
+      "label": "河谷双桥分岔"
+    },
+    {
+      "id": "sw_crater_top",
+      "type": "junction",
+      "pos": [
+        37560,
+        4440
+      ],
+      "trunk": "e_crater_arc",
+      "branches": [
+        "e_north_bank",
+        "e_south_bank"
+      ],
+      "default_branch": 0,
+      "label": "乱石高地北汇合岔"
+    },
+    {
+      "id": "sw_east_split",
+      "type": "junction",
+      "pos": [
+        46800,
+        5460
+      ],
+      "trunk": "e_crater_arc",
+      "branches": [
+        "e_depot_north",
+        "e_depot_south"
+      ],
+      "default_branch": 0,
+      "label": "东中双线分岔"
+    },
+    {
+      "id": "sw_east_merge",
+      "type": "junction",
+      "pos": [
+        74040,
+        5220
+      ],
+      "trunk": "e_east_neck",
+      "branches": [
+        "e_ridge_exit",
+        "e_plain_exit"
+      ],
+      "default_branch": 0,
+      "label": "新仓咽喉汇合岔"
+    },
+    {
+      "id": "sw_fort_split",
+      "type": "junction",
+      "pos": [
+        79560,
+        5220
+      ],
+      "trunk": "e_east_neck",
+      "branches": [
+        "e_fort_line",
+        "e_yard_entry"
+      ],
+      "default_branch": 1,
+      "label": "三峰 / 浦山分岔"
+    },
+    {
+      "id": "sw_yard_1",
+      "type": "junction",
+      "pos": [
+        82800,
+        7740
+      ],
+      "trunk": "e_yard_entry",
+      "branches": [
+        "e_yard_t1",
+        "e_yard_lead_2"
+      ],
+      "default_branch": 1,
+      "label": "油库 1 道分岔"
+    },
+    {
+      "id": "sw_yard_2",
+      "type": "junction",
+      "pos": [
+        84300,
+        8220
+      ],
+      "trunk": "e_yard_lead_2",
+      "branches": [
+        "e_yard_t2",
+        "e_yard_t3"
+      ],
+      "default_branch": 0,
+      "label": "油库 2/3 道分岔"
+    },
+    {
+      "id": "n_fort_buf",
+      "type": "buffer",
+      "pos": [
+        87720,
+        2160
+      ],
+      "max_arrival_kmh": 50,
+      "label": "三峰要塞终点止挡"
+    },
+    {
+      "id": "n_yard_buf_1",
+      "type": "buffer",
+      "pos": [
+        87720,
+        6750
+      ],
+      "max_arrival_kmh": 25,
+      "label": "油库 1 道止挡"
+    },
+    {
+      "id": "n_yard_buf_2",
+      "type": "buffer",
+      "pos": [
+        87720,
+        8100
+      ],
+      "max_arrival_kmh": 25,
+      "label": "油库 2 道止挡"
+    },
+    {
+      "id": "n_yard_buf_3",
+      "type": "buffer",
+      "pos": [
+        87720,
+        9450
+      ],
+      "max_arrival_kmh": 25,
+      "label": "油库 3 道止挡"
+    },
+    {
+      "id": "sw_north_fork",
+      "type": "junction",
+      "pos": [
+        20790,
+        3210
+      ],
+      "label": "青松林道岔",
+      "trunk": "e_river_north",
+      "branches": [
+        "e_mill",
+        "e_quarry"
+      ],
+      "default_branch": 1
+    },
+    {
+      "id": "sw_north_join",
+      "type": "junction",
+      "pos": [
+        33300,
+        2730
+      ],
+      "label": "青松林东岔",
+      "trunk": "e_north_bank",
+      "branches": [
+        "e_mill",
+        "e_quarry"
+      ],
+      "default_branch": 1
+    },
+    {
+      "id": "sw_south_fork",
+      "type": "junction",
+      "pos": [
+        20580,
+        7470
+      ],
+      "label": "芦南里分岔",
+      "trunk": "e_river_south",
+      "branches": [
+        "e_reed",
+        "e_wharf"
+      ],
+      "default_branch": 0
+    },
+    {
+      "id": "sw_south_join",
+      "type": "junction",
+      "pos": [
+        33450,
+        7590
+      ],
+      "label": "芦南里东岔",
+      "trunk": "e_south_bank",
+      "branches": [
+        "e_reed",
+        "e_wharf"
+      ],
+      "default_branch": 0
+    },
+    {
+      "id": "sw_ridge",
+      "type": "junction",
+      "pos": [
+        51150,
+        3300
+      ],
+      "label": "龙岩外岔",
+      "trunk": "e_depot_north",
+      "branches": [
+        "e_tower",
+        "e_works_lead"
+      ],
+      "default_branch": 1
+    },
+    {
+      "id": "sw_ridge_e",
+      "type": "junction",
+      "pos": [
+        69960,
+        3150
+      ],
+      "label": "龙岩东岔",
+      "trunk": "e_ridge_exit",
+      "branches": [
+        "e_tower",
+        "e_works_exit"
+      ],
+      "default_branch": 1
+    },
+    {
+      "id": "sw_works",
+      "type": "junction",
+      "pos": [
+        54300,
+        3780
+      ],
+      "label": "铸钢厂西岔",
+      "trunk": "e_works_lead",
+      "branches": [
+        "e_foundry",
+        "e_freight_fast"
+      ],
+      "default_branch": 1
+    },
+    {
+      "id": "sw_works_e",
+      "type": "junction",
+      "pos": [
+        66150,
+        3660
+      ],
+      "label": "铸钢厂东岔",
+      "trunk": "e_works_exit",
+      "branches": [
+        "e_foundry",
+        "e_freight_fast"
+      ],
+      "default_branch": 1
+    },
+    {
+      "id": "sw_plain",
+      "type": "junction",
+      "pos": [
+        51300,
+        7410
+      ],
+      "label": "南坪西岔",
+      "trunk": "e_depot_south",
+      "branches": [
+        "e_fields",
+        "e_airbase"
+      ],
+      "default_branch": 0
+    },
+    {
+      "id": "sw_plain_e",
+      "type": "junction",
+      "pos": [
+        69780,
+        7440
+      ],
+      "label": "南坪东岔",
+      "trunk": "e_plain_exit",
+      "branches": [
+        "e_fields",
+        "e_airbase"
+      ],
+      "default_branch": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_start",
+      "from": "n_start",
+      "to": "sw_west_top",
+      "label": "营站出库",
+      "points": [
+        [
+          240,
+          4500
+        ],
+        [
+          3750,
+          4500
+        ],
+        [
+          5490,
+          3780
+        ],
+        [
+          6960,
+          2670
+        ],
+        [
+          8880,
+          2250
+        ]
+      ]
+    },
+    {
+      "id": "e_west_outer",
+      "from": "sw_west_top",
+      "to": "sw_west_merge",
+      "label": "北部外绕 · 不卸客",
+      "points": [
+        [
+          8880,
+          2250
+        ],
+        [
+          10770,
+          2310
+        ],
+        [
+          12390,
+          3150
+        ],
+        [
+          13260,
+          4650
+        ],
+        [
+          13950,
+          5910
+        ]
+      ]
+    },
+    {
+      "id": "e_west_loop",
+      "from": "sw_west_top",
+      "to": "sw_west_merge",
+      "label": "西南旅客回环 D",
+      "points": [
+        [
+          8880,
+          2250
+        ],
+        [
+          10050,
+          2820
+        ],
+        [
+          10350,
+          4170
+        ],
+        [
+          9540,
+          5310
+        ],
+        [
+          7860,
+          5520
+        ],
+        [
+          5640,
+          4890
+        ],
+        [
+          3660,
+          5460
+        ],
+        [
+          2430,
+          7050
+        ],
+        [
+          3090,
+          8700
+        ],
+        [
+          5670,
+          9360
+        ],
+        [
+          8760,
+          9240
+        ],
+        [
+          11430,
+          8520
+        ],
+        [
+          12840,
+          7260
+        ],
+        [
+          13950,
+          5910
+        ]
+      ]
+    },
+    {
+      "id": "e_west_neck",
+      "from": "sw_west_merge",
+      "to": "sw_river_split",
+      "label": "渡口引线",
+      "points": [
+        [
+          13950,
+          5910
+        ],
+        [
+          15330,
+          5700
+        ],
+        [
+          17160,
+          5160
+        ]
+      ]
+    },
+    {
+      "id": "e_river_north",
+      "from": "sw_river_split",
+      "to": "sw_north_fork",
+      "label": "北山干线",
+      "points": [
+        [
+          17160,
+          5160
+        ],
+        [
+          18870,
+          4170
+        ],
+        [
+          20790,
+          3210
+        ]
+      ]
+    },
+    {
+      "id": "e_river_south",
+      "from": "sw_river_split",
+      "to": "sw_south_fork",
+      "label": "南岸干线",
+      "points": [
+        [
+          17160,
+          5160
+        ],
+        [
+          18750,
+          6360
+        ],
+        [
+          20580,
+          7470
+        ]
+      ]
+    },
+    {
+      "id": "e_mill",
+      "from": "sw_north_fork",
+      "to": "sw_north_join",
+      "label": "木材厂高架线",
+      "points": [
+        [
+          20790,
+          3210
+        ],
+        [
+          22710,
+          1800
+        ],
+        [
+          24810,
+          1185
+        ],
+        [
+          27900,
+          1095
+        ],
+        [
+          30750,
+          1605
+        ],
+        [
+          33300,
+          2730
+        ]
+      ]
+    },
+    {
+      "id": "e_quarry",
+      "from": "sw_north_fork",
+      "to": "sw_north_join",
+      "label": "石场钢桥线",
+      "points": [
+        [
+          20790,
+          3210
+        ],
+        [
+          23100,
+          3780
+        ],
+        [
+          25860,
+          3840
+        ],
+        [
+          28380,
+          4410
+        ],
+        [
+          30840,
+          4050
+        ],
+        [
+          33300,
+          2730
+        ]
+      ]
+    },
+    {
+      "id": "e_north_bank",
+      "from": "sw_north_join",
+      "to": "sw_crater_top",
+      "label": "北岸高坡",
+      "points": [
+        [
+          33300,
+          2730
+        ],
+        [
+          35250,
+          3180
+        ],
+        [
+          37560,
+          4440
+        ]
+      ]
+    },
+    {
+      "id": "e_reed",
+      "from": "sw_south_fork",
+      "to": "sw_south_join",
+      "label": "苇荡便线",
+      "points": [
+        [
+          20580,
+          7470
+        ],
+        [
+          22500,
+          6570
+        ],
+        [
+          24630,
+          6300
+        ],
+        [
+          27660,
+          6420
+        ],
+        [
+          30300,
+          5910
+        ],
+        [
+          33450,
+          7590
+        ]
+      ]
+    },
+    {
+      "id": "e_wharf",
+      "from": "sw_south_fork",
+      "to": "sw_south_join",
+      "label": "渔港栈桥线",
+      "points": [
+        [
+          20580,
+          7470
+        ],
+        [
+          22260,
+          8880
+        ],
+        [
+          25140,
+          9450
+        ],
+        [
+          28410,
+          9690
+        ],
+        [
+          31470,
+          9210
+        ],
+        [
+          33450,
+          7590
+        ]
+      ]
+    },
+    {
+      "id": "e_south_bank",
+      "from": "sw_south_join",
+      "to": "sw_crater_top",
+      "label": "南岸斜坡",
+      "points": [
+        [
+          33450,
+          7590
+        ],
+        [
+          35430,
+          6480
+        ],
+        [
+          37560,
+          4440
+        ]
+      ]
+    },
+    {
+      "id": "e_crater_arc",
+      "from": "sw_crater_top",
+      "to": "sw_east_split",
+      "label": "陨坑外环",
+      "points": [
+        [
+          37560,
+          4440
+        ],
+        [
+          39210,
+          2820
+        ],
+        [
+          41310,
+          2460
+        ],
+        [
+          43200,
+          3450
+        ],
+        [
+          44700,
+          4830
+        ],
+        [
+          46800,
+          5460
+        ]
+      ]
+    },
+    {
+      "id": "e_depot_north",
+      "from": "sw_east_split",
+      "to": "sw_ridge",
+      "label": "龙岩兵站",
+      "points": [
+        [
+          46800,
+          5460
+        ],
+        [
+          48600,
+          4560
+        ],
+        [
+          51150,
+          3300
+        ]
+      ]
+    },
+    {
+      "id": "e_depot_south",
+      "from": "sw_east_split",
+      "to": "sw_plain",
+      "label": "南坪兵站",
+      "points": [
+        [
+          46800,
+          5460
+        ],
+        [
+          48810,
+          6720
+        ],
+        [
+          51300,
+          7410
+        ]
+      ]
+    },
+    {
+      "id": "e_tower",
+      "from": "sw_ridge",
+      "to": "sw_ridge_e",
+      "label": "龙岩巡哨线",
+      "points": [
+        [
+          51150,
+          3300
+        ],
+        [
+          53250,
+          1770
+        ],
+        [
+          56610,
+          1005
+        ],
+        [
+          61620,
+          1260
+        ],
+        [
+          63480,
+          780
+        ],
+        [
+          66660,
+          900
+        ],
+        [
+          69960,
+          3150
+        ]
+      ]
+    },
+    {
+      "id": "e_works_lead",
+      "from": "sw_ridge",
+      "to": "sw_works",
+      "label": "钢厂联络线",
+      "points": [
+        [
+          51150,
+          3300
+        ],
+        [
+          52650,
+          3480
+        ],
+        [
+          54300,
+          3780
+        ]
+      ]
+    },
+    {
+      "id": "e_foundry",
+      "from": "sw_works",
+      "to": "sw_works_e",
+      "label": "铸钢厂内线",
+      "points": [
+        [
+          54300,
+          3780
+        ],
+        [
+          56220,
+          3030
+        ],
+        [
+          59430,
+          2715
+        ],
+        [
+          62550,
+          2970
+        ],
+        [
+          64710,
+          2520
+        ],
+        [
+          66150,
+          3660
+        ]
+      ]
+    },
+    {
+      "id": "e_freight_fast",
+      "from": "sw_works",
+      "to": "sw_works_e",
+      "label": "北方直达线",
+      "points": [
+        [
+          54300,
+          3780
+        ],
+        [
+          56550,
+          4410
+        ],
+        [
+          59250,
+          4830
+        ],
+        [
+          62100,
+          4800
+        ],
+        [
+          64440,
+          4440
+        ],
+        [
+          66150,
+          3660
+        ]
+      ]
+    },
+    {
+      "id": "e_works_exit",
+      "from": "sw_works_e",
+      "to": "sw_ridge_e",
+      "label": "钢厂出站线",
+      "points": [
+        [
+          66150,
+          3660
+        ],
+        [
+          68070,
+          3360
+        ],
+        [
+          69960,
+          3150
+        ]
+      ]
+    },
+    {
+      "id": "e_ridge_exit",
+      "from": "sw_ridge_e",
+      "to": "sw_east_merge",
+      "label": "龙岩回线",
+      "points": [
+        [
+          69960,
+          3150
+        ],
+        [
+          72120,
+          4140
+        ],
+        [
+          74040,
+          5220
+        ]
+      ]
+    },
+    {
+      "id": "e_fields",
+      "from": "sw_plain",
+      "to": "sw_plain_e",
+      "label": "瑞谷粮仓线",
+      "points": [
+        [
+          51300,
+          7410
+        ],
+        [
+          53790,
+          6570
+        ],
+        [
+          57150,
+          6750
+        ],
+        [
+          60060,
+          6270
+        ],
+        [
+          63390,
+          6900
+        ],
+        [
+          66720,
+          6390
+        ],
+        [
+          69780,
+          7440
+        ]
+      ]
+    },
+    {
+      "id": "e_airbase",
+      "from": "sw_plain",
+      "to": "sw_plain_e",
+      "label": "南坪机场线",
+      "points": [
+        [
+          51300,
+          7410
+        ],
+        [
+          53700,
+          9000
+        ],
+        [
+          57270,
+          9810
+        ],
+        [
+          60600,
+          9390
+        ],
+        [
+          64920,
+          9600
+        ],
+        [
+          67950,
+          8910
+        ],
+        [
+          69780,
+          7440
+        ]
+      ]
+    },
+    {
+      "id": "e_plain_exit",
+      "from": "sw_plain_e",
+      "to": "sw_east_merge",
+      "label": "南坪回线",
+      "points": [
+        [
+          69780,
+          7440
+        ],
+        [
+          71880,
+          6330
+        ],
+        [
+          74040,
+          5220
+        ]
+      ]
+    },
+    {
+      "id": "e_east_neck",
+      "from": "sw_east_merge",
+      "to": "sw_fort_split",
+      "label": "新仓咽喉牵出线",
+      "points": [
+        [
+          74040,
+          5220
+        ],
+        [
+          76560,
+          5220
+        ],
+        [
+          79560,
+          5220
+        ]
+      ]
+    },
+    {
+      "id": "e_fort_line",
+      "from": "sw_fort_split",
+      "to": "n_fort_buf",
+      "label": "三峰到达线",
+      "points": [
+        [
+          79560,
+          5220
+        ],
+        [
+          81300,
+          3960
+        ],
+        [
+          83040,
+          2520
+        ],
+        [
+          84990,
+          2160
+        ],
+        [
+          87720,
+          2160
+        ]
+      ]
+    },
+    {
+      "id": "e_yard_entry",
+      "from": "sw_fort_split",
+      "to": "sw_yard_1",
+      "label": "浦山储油站进库线",
+      "points": [
+        [
+          79560,
+          5220
+        ],
+        [
+          81120,
+          6240
+        ],
+        [
+          82800,
+          7740
+        ]
+      ]
+    },
+    {
+      "id": "e_yard_t1",
+      "from": "sw_yard_1",
+      "to": "n_yard_buf_1",
+      "label": "油库 1 道 · 补给金",
+      "points": [
+        [
+          82800,
+          7740
+        ],
+        [
+          84330,
+          6870
+        ],
+        [
+          85920,
+          6750
+        ],
+        [
+          87720,
+          6750
+        ]
+      ]
+    },
+    {
+      "id": "e_yard_lead_2",
+      "from": "sw_yard_1",
+      "to": "sw_yard_2",
+      "label": "油库 2/3 道咽喉",
+      "points": [
+        [
+          82800,
+          7740
+        ],
+        [
+          83580,
+          8040
+        ],
+        [
+          84300,
+          8220
+        ]
+      ]
+    },
+    {
+      "id": "e_yard_t2",
+      "from": "sw_yard_2",
+      "to": "n_yard_buf_2",
+      "label": "油库 2 道 · 接油 P",
+      "points": [
+        [
+          84300,
+          8220
+        ],
+        [
+          85620,
+          8100
+        ],
+        [
+          86820,
+          8100
+        ],
+        [
+          87720,
+          8100
+        ]
+      ]
+    },
+    {
+      "id": "e_yard_t3",
+      "from": "sw_yard_2",
+      "to": "n_yard_buf_3",
+      "label": "油库 3 道 · 尽头线",
+      "points": [
+        [
+          84300,
+          8220
+        ],
+        [
+          85770,
+          9300
+        ],
+        [
+          86820,
+          9450
+        ],
+        [
+          87720,
+          9450
+        ]
+      ]
+    }
+  ],
+  "player_spawn": {
+    "edge_id": "e_start",
+    "head_s": 540,
+    "max_head_s": 720,
+    "dir": 1
+  },
+  "zones": [
+    {
+      "id": "z_pax_drop",
+      "type": "dropoff",
+      "label": "D · 客车留置点",
+      "edge_id": "e_west_loop",
+      "s_range": [
+        17990,
+        18520
+      ],
+      "trigger": "pass_through",
+      "max_speed_kmh": 95,
+      "target_car_id": "car_pax_01"
+    },
+    {
+      "id": "z_oil_yard",
+      "type": "pickup_area",
+      "label": "P · 浦山库 2 道取油点",
+      "edge_id": "e_yard_t2",
+      "s_range": [
+        2952,
+        3158
+      ]
+    },
+    {
+      "id": "z_fortress",
+      "type": "finish_buffer",
+      "label": "三峰要塞签收止挡",
+      "node_id": "n_fort_buf",
+      "max_speed_kmh": 50
+    }
+  ],
+  "bonuses": [
+    {
+      "id": "b_crater_repair",
+      "kind": "repair",
+      "label": "B · 战地抢修",
+      "edge_id": "e_crater_arc",
+      "s": 5232
+    },
+    {
+      "id": "b_north_repair",
+      "kind": "repair",
+      "label": "B · 北线抢修",
+      "edge_id": "e_ridge_exit",
+      "s": 2796
+    },
+    {
+      "id": "b_south_repair",
+      "kind": "repair",
+      "label": "B · 南线抢修",
+      "edge_id": "e_plain_exit",
+      "s": 3048
+    },
+    {
+      "id": "b_yard_cash",
+      "kind": "cash",
+      "amount": 500,
+      "label": "B · 油库补给金",
+      "edge_id": "e_yard_t1",
+      "s": 4257
+    }
+  ],
+  "static_consists": [
+    {
+      "id": "sc_oil_01",
+      "edge_id": "e_yard_t2",
+      "head_s": 3096,
+      "dir": 1,
+      "cars": [
+        {
+          "instance_id": "car_oil_01",
+          "wagon_id": "mission_oil_tank"
+        }
+      ]
+    }
+  ],
+  "manifest": [
+    {
+      "id": "m_drop_pax",
+      "label": "驶入西南折返线，在 D 点放下列尾客车",
+      "kind": "dropoff_car",
+      "car_instance_id": "car_pax_01",
+      "zone_id": "z_pax_drop",
+      "required": true
+    },
+    {
+      "id": "m_pick_oil",
+      "label": "进入浦山储油站 2 道，低速接挂 P 点油罐车",
+      "kind": "couple_car",
+      "car_instance_id": "car_oil_01",
+      "zone_id": "z_oil_yard",
+      "required": true
+    },
+    {
+      "id": "m_deliver_fort",
+      "label": "带油罐车倒出清岔改走要塞线，以 < 50 km/h 碰止挡",
+      "kind": "arrive_buffer",
+      "zone_id": "z_fortress",
+      "carry_cars": [
+        "car_oil_01"
+      ],
+      "max_speed_kmh": 50,
+      "required": true
+    }
+  ],
+  "enemies": [
+    {
+      "id": "old_quarry",
+      "enemy_id": "enemy_bunker",
+      "pos": [
+        7676,
+        2606
+      ]
+    },
+    {
+      "id": "west_road",
+      "enemy_id": "enemy_gun_truck",
+      "trigger_x": 8970,
+      "waypoints": [
+        [
+          10071,
+          4583
+        ],
+        [
+          9551,
+          5053
+        ]
+      ]
+    },
+    {
+      "id": "crater_post",
+      "enemy_id": "enemy_bunker",
+      "pos": [
+        43037,
+        3545
+      ]
+    },
+    {
+      "id": "depot_patrol",
+      "enemy_id": "enemy_light_tank",
+      "trigger_x": 73800,
+      "waypoints": [
+        [
+          76600,
+          4840
+        ],
+        [
+          76200,
+          5380
+        ]
+      ]
+    },
+    {
+      "id": "east_guard",
+      "enemy_id": "enemy_bunker",
+      "pos": [
+        79943,
+        5617
+      ]
+    },
+    {
+      "id": "oil_patrol",
+      "enemy_id": "enemy_light_tank",
+      "trigger_x": 80790,
+      "waypoints": [
+        [
+          85281,
+          8865
+        ],
+        [
+          85001,
+          8755
+        ]
+      ]
+    },
+    {
+      "id": "fort_sweep",
+      "enemy_id": "enemy_fighter",
+      "trigger_event": "CAR_COUPLED:car_oil_01",
+      "waypoints": [
+        [
+          88140,
+          750
+        ],
+        [
+          84840,
+          7260
+        ],
+        [
+          78810,
+          2700
+        ],
+        [
+          75060,
+          2100
+        ]
+      ]
+    }
+  ],
+  "grand": true,
+  "landmarks": [
+    {
+      "id": "home",
+      "kind": "camp",
+      "label": "鹤原驻地",
+      "side": -1,
+      "edge_id": "e_start",
+      "s": 624,
+      "pos": [
+        864,
+        4515
+      ]
+    },
+    {
+      "id": "road0",
+      "kind": "crossing",
+      "label": "营前道口",
+      "side": 1,
+      "edge_id": "e_start",
+      "s": 5745,
+      "pos": [
+        5764,
+        3595
+      ]
+    },
+    {
+      "id": "passenger",
+      "kind": "station",
+      "label": "柳津站 D",
+      "side": -1,
+      "edge_id": "e_west_loop",
+      "s": 18222,
+      "pos": [
+        6989,
+        9394
+      ]
+    },
+    {
+      "id": "stone",
+      "kind": "depot",
+      "label": "砾山整备站",
+      "side": -1,
+      "edge_id": "e_crater_arc",
+      "s": 4668,
+      "pos": [
+        41486,
+        2497
+      ]
+    },
+    {
+      "id": "silo",
+      "kind": "depot",
+      "label": "东岘整备所",
+      "side": 1,
+      "edge_id": "e_east_neck",
+      "s": 1812,
+      "pos": [
+        75852,
+        5220
+      ]
+    },
+    {
+      "id": "road1",
+      "kind": "crossing",
+      "label": "南坪道口",
+      "side": 1,
+      "edge_id": "e_depot_south",
+      "s": 2328,
+      "pos": [
+        48766,
+        6701
+      ]
+    },
+    {
+      "id": "road2",
+      "kind": "crossing",
+      "label": "车场道口",
+      "side": 1,
+      "edge_id": "e_freight_fast",
+      "s": 7659,
+      "pos": [
+        61835,
+        4818
+      ]
+    },
+    {
+      "id": "road3",
+      "kind": "crossing",
+      "label": "东岘道口",
+      "side": 1,
+      "edge_id": "e_east_neck",
+      "s": 3873,
+      "pos": [
+        77913,
+        5220
+      ]
+    },
+    {
+      "id": "fort",
+      "kind": "fort",
+      "label": "三峰基地终点",
+      "side": -1,
+      "edge_id": "e_fort_line",
+      "s": 8681,
+      "pos": [
+        87259,
+        2153
+      ]
+    },
+    {
+      "id": "yard",
+      "kind": "yard",
+      "label": "浦山库 P",
+      "side": 1,
+      "edge_id": "e_yard_t2",
+      "s": 2906,
+      "pos": [
+        87200,
+        8100
+      ]
+    },
+    {
+      "id": "timber",
+      "kind": "mill",
+      "label": "青松木材厂",
+      "side": 1,
+      "edge_id": "e_mill",
+      "s": 9366,
+      "pos": [
+        29569,
+        1313
+      ]
+    },
+    {
+      "id": "survey",
+      "kind": "mine",
+      "label": "石泉采石场",
+      "side": -1,
+      "edge_id": "e_quarry",
+      "s": 7830,
+      "pos": [
+        28476,
+        4413
+      ]
+    },
+    {
+      "id": "reed",
+      "kind": "station",
+      "label": "芦浦小站",
+      "side": 1,
+      "edge_id": "e_reed",
+      "s": 11034,
+      "pos": [
+        31235,
+        6269
+      ]
+    },
+    {
+      "id": "pilot",
+      "kind": "dock",
+      "label": "沙津渡口",
+      "side": -1,
+      "edge_id": "e_wharf",
+      "s": 7053,
+      "pos": [
+        27029,
+        9657
+      ]
+    },
+    {
+      "id": "relay",
+      "kind": "tower",
+      "label": "烽山中继站",
+      "side": 1,
+      "edge_id": "e_tower",
+      "s": 17415,
+      "pos": [
+        67691,
+        1454
+      ]
+    },
+    {
+      "id": "steel",
+      "kind": "factory",
+      "label": "千里马铸钢厂",
+      "side": 1,
+      "edge_id": "e_foundry",
+      "s": 9144,
+      "pos": [
+        63252,
+        2848
+      ]
+    },
+    {
+      "id": "grain",
+      "kind": "farm",
+      "label": "瑞谷粮仓",
+      "side": 1,
+      "edge_id": "e_fields",
+      "s": 13656,
+      "pos": [
+        64667,
+        6720
+      ]
+    },
+    {
+      "id": "airmail",
+      "kind": "airfield",
+      "label": "南坪机场",
+      "side": -1,
+      "edge_id": "e_airbase",
+      "s": 15381,
+      "pos": [
+        66038,
+        9471
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "timber",
+      "title": "木材厂停靠",
+      "detail": "在木材厂停稳 3 秒",
+      "reward_text": "$560",
+      "kind": "stop",
+      "radius": 152,
+      "cash": 560,
+      "repair": 0,
+      "fuel": 0,
+      "edge_id": "e_mill",
+      "s": 9366,
+      "pos": [
+        29569,
+        1313
+      ],
+      "hold": 3
+    },
+    {
+      "id": "survey",
+      "title": "采石场验线",
+      "detail": "以不超过 32 km/h 过标",
+      "reward_text": "$310 + 修复22",
+      "kind": "slow",
+      "radius": 102,
+      "cash": 310,
+      "repair": 22,
+      "fuel": 0,
+      "edge_id": "e_quarry",
+      "s": 7830,
+      "pos": [
+        28476,
+        4413
+      ],
+      "limit": 32
+    },
+    {
+      "id": "reed",
+      "title": "芦浦收件",
+      "detail": "沿芦苇线收齐 3 只邮袋",
+      "reward_text": "$400 + 能源18%",
+      "kind": "collect",
+      "radius": 102,
+      "cash": 400,
+      "repair": 0,
+      "fuel": 18,
+      "edge_id": "e_reed",
+      "s": 11034,
+      "pos": [
+        31235,
+        6269
+      ],
+      "points": [
+        {
+          "edge_id": "e_reed",
+          "s": 2310,
+          "pos": [
+            22680,
+            6521
+          ]
+        },
+        {
+          "edge_id": "e_reed",
+          "s": 6264,
+          "pos": [
+            26613,
+            6410
+          ]
+        },
+        {
+          "edge_id": "e_reed",
+          "s": 11034,
+          "pos": [
+            31235,
+            6269
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilot",
+      "title": "码头赶渡",
+      "detail": "进线后 48 秒内抵达码头",
+      "reward_text": "$620",
+      "kind": "sprint",
+      "radius": 102,
+      "cash": 620,
+      "repair": 0,
+      "fuel": 0,
+      "edge_id": "e_wharf",
+      "s": 7053,
+      "pos": [
+        27029,
+        9657
+      ],
+      "seconds": 48
+    },
+    {
+      "id": "relay",
+      "title": "龙岩巡哨",
+      "detail": "经过龙岩 3 座检查哨",
+      "reward_text": "$520 + 修复25",
+      "kind": "collect",
+      "radius": 102,
+      "cash": 520,
+      "repair": 25,
+      "fuel": 0,
+      "edge_id": "e_tower",
+      "s": 17415,
+      "pos": [
+        67691,
+        1454
+      ],
+      "points": [
+        {
+          "edge_id": "e_tower",
+          "s": 3459,
+          "pos": [
+            54046,
+            1474
+          ]
+        },
+        {
+          "edge_id": "e_tower",
+          "s": 9336,
+          "pos": [
+            59867,
+            1171
+          ]
+        },
+        {
+          "edge_id": "e_tower",
+          "s": 17415,
+          "pos": [
+            67691,
+            1454
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "title": "铸钢厂停靠",
+      "detail": "在铸钢厂停稳 4 秒",
+      "reward_text": "$690",
+      "kind": "stop",
+      "radius": 152,
+      "cash": 690,
+      "repair": 0,
+      "fuel": 0,
+      "edge_id": "e_foundry",
+      "s": 9144,
+      "pos": [
+        63252,
+        2848
+      ],
+      "hold": 4
+    },
+    {
+      "id": "grain",
+      "title": "粮仓过磅",
+      "detail": "以不超过 25 km/h 过磅",
+      "reward_text": "$420 + 能源25%",
+      "kind": "slow",
+      "radius": 102,
+      "cash": 420,
+      "repair": 0,
+      "fuel": 25,
+      "edge_id": "e_fields",
+      "s": 13656,
+      "pos": [
+        64667,
+        6720
+      ],
+      "limit": 25
+    },
+    {
+      "id": "airmail",
+      "title": "机场快递",
+      "detail": "进线后 93 秒内抵达机场",
+      "reward_text": "$790",
+      "kind": "sprint",
+      "radius": 102,
+      "cash": 790,
+      "repair": 0,
+      "fuel": 0,
+      "edge_id": "e_airbase",
+      "s": 15381,
+      "pos": [
+        66038,
+        9471
+      ],
+      "seconds": 93
+    }
+  ],
+  "waves": {
+    "e_start": [
+      [
+        1,
+        4490,
+        [
+          5079,
+          4026
+        ],
+        [
+          1,
+          9,
+          3,
+          10
+        ]
+      ]
+    ],
+    "e_west_loop": [
+      [
+        2,
+        1696,
+        [
+          10348,
+          3588
+        ],
+        [
+          3,
+          6,
+          8,
+          4
+        ]
+      ],
+      [
+        3,
+        9092,
+        [
+          4332,
+          5121
+        ],
+        [
+          11,
+          2,
+          5,
+          4
+        ]
+      ],
+      [
+        4,
+        20722,
+        [
+          9909,
+          9024
+        ],
+        [
+          9,
+          2,
+          11,
+          5
+        ]
+      ]
+    ],
+    "e_west_neck": [
+      [
+        5,
+        942,
+        [
+          15330,
+          5700
+        ],
+        [
+          17,
+          4,
+          19,
+          10
+        ]
+      ]
+    ],
+    "e_river_north": [
+      [
+        6,
+        994,
+        [
+          18411,
+          4425
+        ],
+        [
+          49,
+          57,
+          52,
+          60
+        ]
+      ]
+    ],
+    "e_mill": [
+      [
+        7,
+        3036,
+        [
+          23730,
+          1398
+        ],
+        [
+          25,
+          7,
+          23,
+          29
+        ]
+      ]
+    ],
+    "e_quarry": [
+      [
+        7,
+        3000,
+        [
+          24174,
+          3816
+        ],
+        [
+          25,
+          7,
+          23,
+          29
+        ]
+      ]
+    ],
+    "e_reed": [
+      [
+        7,
+        4438,
+        [
+          25239,
+          6312
+        ],
+        [
+          49,
+          9,
+          3,
+          20
+        ]
+      ]
+    ],
+    "e_wharf": [
+      [
+        7,
+        4558,
+        [
+          24990,
+          9431
+        ],
+        [
+          49,
+          9,
+          3,
+          20
+        ]
+      ]
+    ],
+    "e_north_bank": [
+      [
+        8,
+        1101,
+        [
+          34827,
+          3037
+        ],
+        [
+          25,
+          7,
+          23,
+          29
+        ]
+      ]
+    ],
+    "e_south_bank": [
+      [
+        8,
+        1106,
+        [
+          34830,
+          6877
+        ],
+        [
+          25,
+          7,
+          23,
+          29
+        ]
+      ]
+    ],
+    "e_crater_arc": [
+      [
+        9,
+        1443,
+        [
+          38856,
+          3063
+        ],
+        [
+          41,
+          12,
+          27,
+          2
+        ]
+      ],
+      [
+        10,
+        8419,
+        [
+          44868,
+          4914
+        ],
+        [
+          10,
+          5,
+          4,
+          9
+        ]
+      ]
+    ],
+    "e_depot_north": [
+      [
+        11,
+        1153,
+        [
+          48237,
+          4740
+        ],
+        [
+          57,
+          51,
+          54,
+          61
+        ]
+      ]
+    ],
+    "e_depot_south": [
+      [
+        11,
+        1136,
+        [
+          48108,
+          6344
+        ],
+        [
+          25,
+          19,
+          29,
+          21
+        ]
+      ]
+    ],
+    "e_tower": [
+      [
+        12,
+        2529,
+        [
+          53598,
+          1631
+        ],
+        [
+          25,
+          18,
+          9,
+          24
+        ]
+      ],
+      [
+        13,
+        12653,
+        [
+          63555,
+          774
+        ],
+        [
+          33,
+          7,
+          20,
+          10
+        ]
+      ]
+    ],
+    "e_foundry": [
+      [
+        12,
+        1899,
+        [
+          56496,
+          2977
+        ],
+        [
+          25,
+          18,
+          9,
+          24
+        ]
+      ]
+    ],
+    "e_freight_fast": [
+      [
+        12,
+        1883,
+        [
+          56550,
+          4410
+        ],
+        [
+          25,
+          18,
+          9,
+          24
+        ]
+      ],
+      [
+        13,
+        7979,
+        [
+          62610,
+          4756
+        ],
+        [
+          33,
+          7,
+          20,
+          10
+        ]
+      ]
+    ],
+    "e_fields": [
+      [
+        12,
+        4515,
+        [
+          56112,
+          6709
+        ],
+        [
+          57,
+          17,
+          23,
+          10
+        ]
+      ]
+    ],
+    "e_airbase": [
+      [
+        12,
+        4664,
+        [
+          55842,
+          9620
+        ],
+        [
+          57,
+          17,
+          23,
+          10
+        ]
+      ]
+    ],
+    "e_ridge_exit": [
+      [
+        14,
+        1041,
+        [
+          71322,
+          3759
+        ],
+        [
+          33,
+          21,
+          18,
+          12
+        ]
+      ]
+    ],
+    "e_plain_exit": [
+      [
+        14,
+        1030,
+        [
+          71082,
+          6750
+        ],
+        [
+          33,
+          21,
+          18,
+          12
+        ]
+      ]
+    ],
+    "e_east_neck": [
+      [
+        15,
+        2876,
+        [
+          77361,
+          5220
+        ],
+        [
+          49,
+          57,
+          52,
+          60
+        ]
+      ]
+    ],
+    "e_fort_line": [
+      [
+        16,
+        2174,
+        [
+          81659,
+          3653
+        ],
+        [
+          50,
+          18,
+          58,
+          26
+        ]
+      ],
+      [
+        17,
+        5845,
+        [
+          84879,
+          2169
+        ],
+        [
+          10,
+          2,
+          3,
+          8
+        ]
+      ]
+    ]
+  },
+  "route_scale": 3.0
+}

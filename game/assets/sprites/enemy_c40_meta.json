@@ -1,0 +1,75 @@
+{
+  "id": "enemy_c40",
+  "source_model": "procedural:enemy_c40",
+  "livery": "US",
+  "directions": 32,
+  "grid": [
+    8,
+    4
+  ],
+  "portrait_rect": [
+    21,
+    43,
+    125,
+    96
+  ],
+  "cell_size": [
+    176,
+    176
+  ],
+  "anchor": [
+    88,
+    88
+  ],
+  "ortho_scale": 10.5389,
+  "camera_pitch_deg": 0.0,
+  "godot_angle_formula": "frame = int(round(fposmod(angle, TAU) / TAU * directions)) % directions",
+  "body_sheet": "enemy_c40_body.png",
+  "shadow_sheet": "enemy_c40_shadow.png",
+  "turret_mount_offsets": [],
+  "attribution": "Original procedural hard-surface model (project asset, Phase C).",
+  "animation": {
+    "pivot": [
+      -0.392,
+      0.0
+    ],
+    "muzzle": 61.404,
+    "dual": true,
+    "twin": false,
+    "aux": [
+      {
+        "pivot": [
+          -35.629,
+          27.388
+        ],
+        "muzzle": 24.632,
+        "dual": false
+      },
+      {
+        "pivot": [
+          -35.629,
+          -27.388
+        ],
+        "muzzle": 24.632,
+        "dual": false
+      },
+      {
+        "pivot": [
+          15.139,
+          27.388
+        ],
+        "muzzle": 24.632,
+        "dual": false
+      },
+      {
+        "pivot": [
+          15.139,
+          -27.388
+        ],
+        "muzzle": 24.632,
+        "dual": false
+      }
+    ],
+    "file": "enemy_c40_parts.png"
+  }
+}
